@@ -2,7 +2,7 @@
 
 **EpiModel** provides tools for simulating mathematical models of infectious disease. Epidemic model classes include deterministic compartmental models, stochastic individual contact models, and stochastic network models. Disease types include SI, SIR, and SIS epidemics with and without demography, with tools available for expansion to model complex epidemic processes. 
 
-<p align="center">
+<p align="right">
   <img src="http://statnet.org/EpiModel/movie.gif" alt="Network"/>
 </p>
 
