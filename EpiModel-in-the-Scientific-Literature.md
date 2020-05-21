@@ -30,11 +30,11 @@
 
 16. Goodreau SM, Stansfield SE, Murphy JT, Peebles KC, Gottlieb GS, Abernethy NF, Herbeck JT, Mittler JE. Relational concurrency, stages of infection, and the evolution of HIV set point viral load. _Virus Evolution._ 2018; 4(2): vey032. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/30483403)
 
-17. Goldstein ND, Jenness SM, Tuttle D, Power M, Paul DA, Eppes SC. Evaluating a neonatal intensive care unit HRSA surveillance programme using agent-based network modeling. _Journal of Hospital Infection._ 2018; 100(3): 337-43.  [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/29751022)
+17. Goldstein ND, Jenness SM, Tuttle D, Power M, Paul DA, Eppes SC. Evaluating a neonatal intensive care unit HRSA surveillance programme using agent-based network modeling. _Journal of Hospital Infection._ 2018; 100(3): 337-43. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/29751022)
 
 18. Hamilton DT, Goodreau SM, Jenness SM, Sullivan PS, Wang LY, Dunville RL, Barrios LC, Rosenberg ES. Potential Impact of HIV Preexposure Prophylaxis Among Black and White Adolescent Sexual Minority Males: A Modeling Study. _American Journal of Public Health._ 2018; 108(S4): S284–S291. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/30383415)
 
-19. Haeussler K, Hout AV, Baio G. A dynamic Bayesian Markov model for health economic evaluations of interventions against infectious diseases. _arXiv._ arXiv:1512.06881. [[LINK]](https://arxiv.org/abs/1512.06881). 
+19. Haeussler K, den Hout A van, Baio G. A dynamic Bayesian Markov model for health economic evaluations of interventions in infectious disease. _BMC Medical Research Methodology._ 2018;18(1):82. [[LINK]](https://doi.org/10.1186/s12874-018-0541-7)
 
 20. Everton SF, Schroeder R. Plagues, Pagans, and Christians: Differential Survival, Social Networks, and the Rise of Christianity. _Journal for the Scientific Study of Religion._ 2019; DOI: 10.1111/jssr.12631. [[LINK]](https://doi.org/10.1111/jssr.12631)
 
@@ -52,7 +52,7 @@
 
 27. Weiss KM, Jones J, Katz DA, Gift TL, Bernstein K, Workowski K, Rosenberg E, Jenness SM. Epidemiological Impact of Expedited Partner Therapy for Men Who Have Sex with Men: A Modeling Study. _Sexually Transmitted Diseases._ 2019; 46(11): 697–705. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31644497)
 
-28. Mittler JE, Murphy JT, Stansfield SE, Peebles KC, Gottlieb GS, Abernethy NF, Reid MC, Goodreau SM, Herbeck JT. Large benefits to youth-focused HIV treatment-as-prevention efforts in generalized heterosexual populations: An agent-based simulation model. PLoS Comput Biol. 2019 Dec 17;15(12):e1007561. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31846456)
+28. Mittler JE, Murphy JT, Stansfield SE, Peebles KC, Gottlieb GS, Abernethy NF, Reid MC, Goodreau SM, Herbeck JT. Large benefits to youth-focused HIV treatment-as-prevention efforts in generalized heterosexual populations: An agent-based simulation model. _PLoS Comput Biol._ 2019;15(12):e1007561. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31846456)
 
 29. Amirpour Haredasht S, Tavornpanich S, Jansen MD, Lyngstad TM, Yatabe T, Brun E, Martínez-López B. A stochastic network-based model to simulate the spread of pancreas disease (PD) in the Norwegian salmon industry based on the observed vessel movements and seaway distance between marine farms. _Prev Vet Med._ 2019; 167: 174-181. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/30055856)
 
@@ -62,25 +62,25 @@
 
 32. Maloney KM, Driggers RA, Sarkar S, Anderson E, Malik A, Jenness SM. Expanded Choices with Greater HIV Prevention Benefits: A Mathematical Model of Long-Acting Injectable and Daily-Oral Pre-Exposure Prophylaxis. _medRxiv._ 2019; DOI: 10.1101/19012443. [[LINK]](https://doi.org/10.1101/19012443)
 
-33. Almeshal AM, Almazrouee AI, Alenizi MR, Alhajeri SN. Forecasting the Spread of COVID-19 in Kuwait Using Compartmental and Logistic Regression Models. Applied Sciences. 2020;10(10):3402. [[LINK]](https://www.mdpi.com/2076-3417/10/10/3402)
+33. Almeshal AM, Almazrouee AI, Alenizi MR, Alhajeri SN. Forecasting the Spread of COVID-19 in Kuwait Using Compartmental and Logistic Regression Models. _Applied Sciences._ 2020;10(10):3402. [[LINK]](https://www.mdpi.com/2076-3417/10/10/3402)
 
 34. Wang LY, Hamilton DT, Rosenberg ES, Aslam MV, Sullivan PS, Katz DA, Dunville RL, Barrios LC, Goodreau SM. Cost-Effectiveness of Pre-Exposure Prophylaxis Among Adolescent Sexual Minority Males. _J Adolesc Health._ 2019; pii: S1054-139X(19)30415-X. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31757626)
 
 35. Amusan O, Thompson AF, Aderinola TB, Alese BK. Modelling Malicious Attack in Social Networks. _Network and Communication Technologies._ 2020; 5(1): 37-43. [[LINK]](http://www.ccsenet.org/journal/index.php/nct/article/view/0/41983)
 
-36. Jenness SM, Johnson JA, Hoover KW, Smith DK, Delaney K. Modeling an Integrated HIV Prevention and Care Continuum to Achieve the 2030 Ending the HIV Epidemic Goals. _medRxiv._ [[LINK]](https://doi.org/10.1101/2020.03.02.20030254).
+36. Jenness SM, Johnson JA, Hoover KW, Smith DK, Delaney K. Modeling an Integrated HIV Prevention and Care Continuum to Achieve the 2030 Ending the HIV Epidemic Goals. _medRxiv._ 2020; DOI: 10.1101/2020.03.02.20030254. [[LINK]](https://doi.org/10.1101/2020.03.02.20030254).
 
-37. Baker E, Challenor P, Eames M. Predicting the Output From a Stochastic Computer Model When a Deterministic Approximation is Available. Journal of Computational and Graphical Statistics. Published online April 2, 2020. [[LINK]](http://arxiv.org/abs/1902.01290)
+37. Baker E, Challenor P, Eames M. Predicting the Output From a Stochastic Computer Model When a Deterministic Approximation is Available. _Journal of Computational and Graphical Statistics._ 2020:1-12. [[LINK]](https://amstat.tandfonline.com/doi/abs/10.1080/10618600.2020.1750416#.XsaEmBNKhTY) 
 
-38. Ghosh P, Basheer S, Paul S, Chakrabarti P, Sarkar J. Increased Detection coupled with Social Distancing and Health Capacity Planning Reduce the Burden of COVID-19 Cases and Fatalities: A Proof of Concept Study using a Stochastic Computational Simulation Model. medRxiv. Published online April 7, 2020. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.05.20054775v1)
+38. Ghosh P, Basheer S, Paul S, Chakrabarti P, Sarkar J. Increased Detection coupled with Social Distancing and Health Capacity Planning Reduce the Burden of COVID-19 Cases and Fatalities: A Proof of Concept Study using a Stochastic Computational Simulation Model. _medRxiv._ 2020; DOI: 10.1101/2020.04.05.20054775. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.05.20054775v1)
 
-39. Yap WA, Raja DB. Time-variant strategies for optimizing the performance of non-pharmaceutical interventions (NPIs) in protecting lives and livelihoods during the COVID-19 pandemic. medRxiv. Published online April 17, 2020. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.13.20063248v1)
+39. Yap WA, Raja DB. Time-variant strategies for optimizing the performance of non-pharmaceutical interventions (NPIs) in protecting lives and livelihoods during the COVID-19 pandemic. _medRxiv._ 2020; DOI: 10.1101/2020.04.13.20063248. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.13.20063248v1)
 
-40. Yu X. Modeling Return of the Epidemic: Impact of Population Structure, Asymptomatic Infection, Case Importation and Personal Contacts. medRxiv. Published online May 1, 2020. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.26.20081109v1)
+40. Yu X. Modeling Return of the Epidemic: Impact of Population Structure, Asymptomatic Infection, Case Importation and Personal Contacts. _medRxiv._ 2020; DOI: 10.1101/2020.04.26.20081109. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.26.20081109v1)
 
-41. Bhutta ZA, Harari O, Park JJ, et al. Evaluation of effects of public health interventions on COVID-19 transmission for Pakistan: A mathematical simulation study. medRxiv. Published online May 5, 2020. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.30.20086447v1)
+41. Bhutta ZA, Harari O, Park JJ, et al. Evaluation of effects of public health interventions on COVID-19 transmission for Pakistan: A mathematical simulation study. _medRxiv._ 2020; DOI: 10.1101/2020.04.30.20086447. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.30.20086447v1)
 
-42. Earnest R, Rönn MM, Bellerose M, et al. Population-Level Benefits of Extragenital Gonorrhea Screening among Men Who Have Sex with Men: An Exploratory Modeling Analysis. Sexually Transmitted Diseases. 2020;Publish Ahead of Print. [[LINK]](https://journals.lww.com/stdjournal/Abstract/9000/Population_Level_Benefits_of_Extragenital.97934.aspx)
+42. Earnest R, Rönn MM, Bellerose M, et al. Population-Level Benefits of Extragenital Gonorrhea Screening among Men Who Have Sex with Men: An Exploratory Modeling Analysis. _Sexually Transmitted Diseases._ 2020; Publish Ahead of Print. DOI: 10.1097/OLQ.0000000000001189. [[LINK]](https://journals.lww.com/stdjournal/Abstract/9000/Population_Level_Benefits_of_Extragenital.97934.aspx)
 
 
 
