@@ -82,6 +82,7 @@
 
 42. Earnest R, Rönn MM, Bellerose M, et al. Population-Level Benefits of Extragenital Gonorrhea Screening among Men Who Have Sex with Men: An Exploratory Modeling Analysis. _Sexually Transmitted Diseases._ 2020; Publish Ahead of Print. DOI: 10.1097/OLQ.0000000000001189. [[LINK]](https://journals.lww.com/stdjournal/Abstract/9000/Population_Level_Benefits_of_Extragenital.97934.aspx)
 
+43. Nguemdjo UK, Meno F, Dongfack A, Ventelou B. Simulating the progression of the COVID-19 disease in Cameroon using SIR models. _medRxiv._ 2020; DOI: 2020.05.18.20105551. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.18.20105551v1)
 
 
 
