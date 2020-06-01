@@ -84,6 +84,7 @@
 
 43. Nguemdjo UK, Meno F, Dongfack A, Ventelou B. Simulating the progression of the COVID-19 disease in Cameroon using SIR models. _medRxiv._ 2020; DOI: 2020.05.18.20105551. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.18.20105551v1)
 
+44. Turk PJ, Chou S-H, Kowalkowski MA, et al. Modeling COVID-19 latent prevalence to assess a public health intervention at a state and regional scale. _medRxiv._ 2020; DOI: 10.1101/2020.04.14.20063420 [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.14.20063420v2)
 
 
 
