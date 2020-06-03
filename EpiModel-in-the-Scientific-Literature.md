@@ -84,7 +84,12 @@
 
 43. Nguemdjo UK, Meno F, Dongfack A, Ventelou B. Simulating the progression of the COVID-19 disease in Cameroon using SIR models. _medRxiv._ 2020; DOI: 2020.05.18.20105551. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.18.20105551v1)
 
-44. Turk PJ, Chou S-H, Kowalkowski MA, et al. Modeling COVID-19 latent prevalence to assess a public health intervention at a state and regional scale. _medRxiv._ 2020; DOI: 10.1101/2020.04.14.20063420 [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.14.20063420v2)
+44. Turk PJ, Chou S-H, Kowalkowski MA, et al. Modeling COVID-19 latent prevalence to assess a public health intervention at a state and regional scale. _medRxiv._ 2020; DOI: 10.1101/2020.04.14.20063420. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.14.20063420v2)
+
+45. Al-Khani AM, Khalifa MA, AlMazrou A, Saquib N. The SARS-CoV-2 pandemic course in Saudi Arabia: A dynamic epidemiological model. _medRxiv._ 2020; DOI: 10.1101/2020.06.01.20119800. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.06.01.20119800v1)
+
+46. Bhavani DSD, Rani DTS, Rapolu T, Nutakki B. A Time-Dependent SEIRD Model for Forecasting the COVID-19 Transmission Dynamics. _medRxiv._ 2020; DOI: 10.1101/2020.05.29.20113571. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.29.20113571v1)
+
 
 
 
