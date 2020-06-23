@@ -80,7 +80,7 @@
 
 41. Bhutta ZA, Harari O, Park JJ, et al. Evaluation of effects of public health interventions on COVID-19 transmission for Pakistan: A mathematical simulation study. _medRxiv._ 2020; DOI: 10.1101/2020.04.30.20086447. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.30.20086447v1)
 
-42. Earnest R, Rönn MM, Bellerose M, et al. Population-Level Benefits of Extragenital Gonorrhea Screening among Men Who Have Sex with Men: An Exploratory Modeling Analysis. _Sexually Transmitted Diseases._ 2020; Publish Ahead of Print. DOI: 10.1097/OLQ.0000000000001189. [[LINK]](https://journals.lww.com/stdjournal/Abstract/9000/Population_Level_Benefits_of_Extragenital.97934.aspx)
+42. Earnest R, Rönn MM, Bellerose M, et al. Population-Level Benefits of Extragenital Gonorrhea Screening among Men Who Have Sex with Men: An Exploratory Modeling Analysis. _Sexually Transmitted Diseases._ 2020; Published Ahead of Print. DOI: 10.1097/OLQ.0000000000001189. [[LINK]](https://journals.lww.com/stdjournal/Abstract/9000/Population_Level_Benefits_of_Extragenital.97934.aspx)
 
 43. Nguemdjo UK, Meno F, Dongfack A, Ventelou B. Simulating the progression of the COVID-19 disease in Cameroon using SIR models. _medRxiv._ 2020; DOI: 2020.05.18.20105551. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.18.20105551v1)
 
@@ -90,8 +90,7 @@
 
 46. Bhavani DSD, Rani DTS, Rapolu T, Nutakki B. A Time-Dependent SEIRD Model for Forecasting the COVID-19 Transmission Dynamics. _medRxiv._ 2020; DOI: 10.1101/2020.05.29.20113571. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.29.20113571v1)
 
-
-
+47. Churches T, Jorm L. “COVOID”: A flexible, freely available stochastic individual contact model for exploring COVID-19 intervention and control strategies. _JMIR Public Health Surveill._ 2020; Published Ahead of Print. DOI:10.2196/18965. [[LINK]](https://preprints.jmir.org/preprint/18965/accepted)
 
 
 
