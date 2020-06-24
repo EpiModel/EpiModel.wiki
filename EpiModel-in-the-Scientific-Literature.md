@@ -92,6 +92,7 @@
 
 47. Churches T, Jorm L. “COVOID”: A flexible, freely available stochastic individual contact model for exploring COVID-19 intervention and control strategies. _JMIR Public Health Surveill._ 2020; Published Ahead of Print. DOI:10.2196/18965. [[LINK]](https://preprints.jmir.org/preprint/18965/accepted)
 
+48. Lopman B, Liu C, Guillou AL, Lash TL, Isakov A, Jenness S. A model of COVID-19 transmission and control on university campuses. _medRxiv._ 2020; DOI:10.1101/2020.06.23.20138677. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.06.23.20138677v2)
 
 
 
