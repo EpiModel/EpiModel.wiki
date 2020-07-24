@@ -30,7 +30,7 @@
 
 16. Goodreau SM, Stansfield SE, Murphy JT, Peebles KC, Gottlieb GS, Abernethy NF, Herbeck JT, Mittler JE. Relational concurrency, stages of infection, and the evolution of HIV set point viral load. _Virus Evolution._ 2018; 4(2): vey032. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/30483403)
 
-17. Goldstein ND, Jenness SM, Tuttle D, Power M, Paul DA, Eppes SC. Evaluating a neonatal intensive care unit HRSA surveillance programme using agent-based network modeling. _Journal of Hospital Infection._ 2018; 100(3): 337-43. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/29751022)
+17. Goldstein ND, Jenness SM, Tuttle D, Power M, Paul DA, Eppes SC. Evaluating a neonatal intensive care unit MRSA surveillance programme using agent-based network modeling. _Journal of Hospital Infection._ 2018; 100(3): 337-43. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/29751022)
 
 18. Hamilton DT, Goodreau SM, Jenness SM, Sullivan PS, Wang LY, Dunville RL, Barrios LC, Rosenberg ES. Potential Impact of HIV Preexposure Prophylaxis Among Black and White Adolescent Sexual Minority Males: A Modeling Study. _American Journal of Public Health._ 2018; 108(S4): S284–S291. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/30383415)
 
