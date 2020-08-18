@@ -94,4 +94,4 @@
 
 48. Lopman B, Liu C, Guillou AL, Lash TL, Isakov A, Jenness S. A model of COVID-19 transmission and control on university campuses. _medRxiv._ 2020; DOI: 10.1101/2020.06.23.20138677. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.06.23.20138677v2)
 
-49. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2020; DOI:10.1016/j.jadohealth.2020.06.041. [[LINK]](https://www.sciencedirect.com/science/article/pii/S1054139X20303748)
+49. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2020; DOI: 10.1016/j.jadohealth.2020.06.041. [[LINK]](https://www.sciencedirect.com/science/article/pii/S1054139X20303748)
