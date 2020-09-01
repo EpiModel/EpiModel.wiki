@@ -82,7 +82,7 @@
 
 42. Earnest R, Rönn MM, Bellerose M, et al. Population-Level Benefits of Extragenital Gonorrhea Screening among Men Who Have Sex with Men: An Exploratory Modeling Analysis. _Sexually Transmitted Diseases._ 2020; Published Ahead of Print. DOI: 10.1097/OLQ.0000000000001189. [[LINK]](https://journals.lww.com/stdjournal/Abstract/9000/Population_Level_Benefits_of_Extragenital.97934.aspx)
 
-43. Nguemdjo UK, Meno F, Dongfack A, Ventelou B. Simulating the progression of the COVID-19 disease in Cameroon using SIR models. _medRxiv._ 2020; DOI: 2020.05.18.20105551. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.18.20105551v1)
+43. Nguemdjo UK, Meno F, Dongfack A, Ventelou B. Simulating the progression of the COVID-19 disease in Cameroon using SIR models. _PLOS ONE._ 2020; DOI: 10.1371/journal.pone.0237832. [[LINK]](https://doi.org/10.1371/journal.pone.0237832)
 
 44. Turk PJ, Chou S-H, Kowalkowski MA, et al. Modeling COVID-19 latent prevalence to assess a public health intervention at a state and regional scale. _medRxiv._ 2020; DOI: 10.1101/2020.04.14.20063420. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.14.20063420v2)
 
@@ -95,3 +95,10 @@
 48. Lopman B, Liu C, Guillou AL, Lash TL, Isakov A, Jenness S. A model of COVID-19 transmission and control on university campuses. _medRxiv._ 2020; DOI: 10.1101/2020.06.23.20138677. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.06.23.20138677v2)
 
 49. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2020; DOI: 10.1016/j.jadohealth.2020.06.041. [[LINK]](https://www.sciencedirect.com/science/article/pii/S1054139X20303748)
+
+50. López-Abente J, Valor-Suárez C, Lopez-Abente G. Massive Application of the COVID-19 Diagnostic Test. Simulation of Its Effect on the Evolution of the Epidemic in Spain. _SSRN._ Published online 2020. DOI: 10.2139/ssrn.3583498. [[LINK]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3583498)
+
+51. DeFries R, Agarwala M, Baquie S, et al. Post-lockdown spread of COVID-19 from cities to vulnerable forest-fringe villages in central India. _Current Science._ 2020; 119(1):52-58. DOI: 10.18520/cs/v119/i1/52-58. [[LINK]](https://www.currentscience.ac.in/Volumes/119/01/0052.pdf)
+
+
+
