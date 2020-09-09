@@ -76,7 +76,7 @@
 
 39. Yap WA, Raja DB. Time-variant strategies for optimizing the performance of non-pharmaceutical interventions (NPIs) in protecting lives and livelihoods during the COVID-19 pandemic. _medRxiv._ 2020; DOI: 10.1101/2020.04.13.20063248. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.13.20063248v1)
 
-40. Yu X. Modeling Return of the Epidemic: Impact of Population Structure, Asymptomatic Infection, Case Importation and Personal Contacts. _medRxiv._ 2020; DOI: 10.1101/2020.04.26.20081109. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.26.20081109v1)
+40. Yu X. Modeling return of the epidemic: Impact of population structure, asymptomatic infection, case importation and personal contacts. _Travel Medicine and Infectious Disease._ 2020; 37:101858. DOI: 10.1016/j.tmaid.2020.101858 [[LINK]](https://www.sciencedirect.com/science/article/pii/S1477893920303549?via%3Dihub)
 
 41. Bhutta ZA, Harari O, Park JJ, et al. Evaluation of effects of public health interventions on COVID-19 transmission for Pakistan: A mathematical simulation study. _medRxiv._ 2020; DOI: 10.1101/2020.04.30.20086447. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.30.20086447v1)
 
@@ -100,5 +100,6 @@
 
 51. DeFries R, Agarwala M, Baquie S, et al. Post-lockdown spread of COVID-19 from cities to vulnerable forest-fringe villages in central India. _Current Science._ 2020; 119(1):52-58. DOI: 10.18520/cs/v119/i1/52-58. [[LINK]](https://www.currentscience.ac.in/Volumes/119/01/0052.pdf)
 
+52. Jenness SM, Willebrand KS, Malik AA, Lopman BA, Omer SB. Modeling Dynamic Network Strategies for SARS-CoV-2 Control on a Cruise Ship. _medRxiv._ 2020; DOI: 10.1101/2020.08.26.20182766 [[LINK]](https://www.medrxiv.org/content/10.1101/2020.08.26.20182766v1)
 
 
