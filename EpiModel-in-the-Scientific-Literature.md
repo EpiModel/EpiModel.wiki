@@ -96,10 +96,13 @@
 
 49. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2020; DOI: 10.1016/j.jadohealth.2020.06.041. [[LINK]](https://www.sciencedirect.com/science/article/pii/S1054139X20303748)
 
-50. López-Abente J, Valor-Suárez C, Lopez-Abente G. Massive Application of the COVID-19 Diagnostic Test. Simulation of Its Effect on the Evolution of the Epidemic in Spain. _SSRN._ Published online 2020. DOI: 10.2139/ssrn.3583498. [[LINK]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3583498)
-
+50. López-Abente J, Valor-Suarez C, López-Abente G. Massive application of the SARS-CoV-2 diagnostic test. Simulation of its effect on the evolution of the epidemic in Spain. _Epidemiology & Infection._ 2020: Published online undefined/ed:1-12. DOI:10.1017/S0950268820002289. [[LINK]](https://www.cambridge.org/core/journals/epidemiology-and-infection/article/massive-application-of-the-sarscov2-diagnostic-test-simulation-of-its-effect-on-the-evolution-of-the-epidemic-in-spain/0070788CB43152A75C0EA1767761657C)
+ 
 51. DeFries R, Agarwala M, Baquie S, et al. Post-lockdown spread of COVID-19 from cities to vulnerable forest-fringe villages in central India. _Current Science._ 2020; 119(1):52-58. DOI: 10.18520/cs/v119/i1/52-58. [[LINK]](https://www.currentscience.ac.in/Volumes/119/01/0052.pdf)
 
-52. Jenness SM, Willebrand KS, Malik AA, Lopman BA, Omer SB. Modeling Dynamic Network Strategies for SARS-CoV-2 Control on a Cruise Ship. _medRxiv._ 2020; DOI: 10.1101/2020.08.26.20182766 [[LINK]](https://www.medrxiv.org/content/10.1101/2020.08.26.20182766v1)
+52. Jenness SM, Willebrand KS, Malik AA, Lopman BA, Omer SB. Modeling Dynamic Network Strategies for SARS-CoV-2 Control on a Cruise Ship. _medRxiv._ 2020; DOI: 10.1101/2020.08.26.20182766. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.08.26.20182766v1)
+
+53. Jenness SM, Guillou AL, Chandra C, et al. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. _medRxiv._ 2020; DOI:10.1101/2020.09.30.20204529. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.09.30.20204529v1)
+
 
 
