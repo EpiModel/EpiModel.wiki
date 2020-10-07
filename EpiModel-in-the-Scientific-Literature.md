@@ -60,7 +60,7 @@
 
 31. Weiss KM, Jones JS, Anderson EJ, Gift T, Chesson H, Bernstein K, Workowski K, Tuite A, Rosenberg ES, Sullivan PS, Jenness SM. Optimizing Coverage versus Frequency for Sexually Transmitted Infection Screening of Men Who Have Sex with Men. _Open Forum Infectious Diseases._ 2019; 6(10): ofz405. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31667198)
 
-32. Maloney KM, Driggers RA, Sarkar S, Anderson E, Malik A, Jenness SM. Expanded Choices with Greater HIV Prevention Benefits: A Mathematical Model of Long-Acting Injectable and Daily-Oral Pre-Exposure Prophylaxis. _medRxiv._ 2019; DOI: 10.1101/19012443. [[LINK]](https://doi.org/10.1101/19012443)
+32. 1. Maloney KM, Driggers RA, Sarkar S, Anderson E, Malik A, Jenness SM. Projected Impact of Concurrently Available Long-Acting Injectable and Daily-Oral HIV Pre-Exposure Prophylaxis. _Journal of Infectious Diseases._ Published online 2020; DOI:10.1093/infdis/jiaa552 [[LINK]](https://academic.oup.com/jid/advance-article-abstract/doi/10.1093/infdis/jiaa552/5901097?redirectedFrom=fulltext)
 
 33. Almeshal AM, Almazrouee AI, Alenizi MR, Alhajeri SN. Forecasting the Spread of COVID-19 in Kuwait Using Compartmental and Logistic Regression Models. _Applied Sciences._ 2020;10(10):3402. [[LINK]](https://www.mdpi.com/2076-3417/10/10/3402)
 
@@ -76,7 +76,7 @@
 
 39. Yap WA, Raja DB. Time-variant strategies for optimizing the performance of non-pharmaceutical interventions (NPIs) in protecting lives and livelihoods during the COVID-19 pandemic. _medRxiv._ 2020; DOI: 10.1101/2020.04.13.20063248. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.13.20063248v1)
 
-40. Yu X. Modeling return of the epidemic: Impact of population structure, asymptomatic infection, case importation and personal contacts. _Travel Medicine and Infectious Disease._ 2020; 37:101858. DOI: 10.1016/j.tmaid.2020.101858 [[LINK]](https://www.sciencedirect.com/science/article/pii/S1477893920303549?via%3Dihub)
+40. Yu X. Modeling return of the epidemic: Impact of population structure, asymptomatic infection, case importation and personal contacts. _Travel Medicine and Infectious Disease._ 2020; 37:101858. [[LINK]](https://www.sciencedirect.com/science/article/pii/S1477893920303549?via%3Dihub)
 
 41. Bhutta ZA, Harari O, Park JJ, et al. Evaluation of effects of public health interventions on COVID-19 transmission for Pakistan: A mathematical simulation study. _medRxiv._ 2020; DOI: 10.1101/2020.04.30.20086447. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.30.20086447v1)
 
@@ -86,7 +86,7 @@
 
 44. Turk PJ, Chou S-H, Kowalkowski MA, et al. Modeling COVID-19 latent prevalence to assess a public health intervention at a state and regional scale. _medRxiv._ 2020; DOI: 10.1101/2020.04.14.20063420. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.14.20063420v2)
 
-45. Al-Khani AM, Khalifa MA, AlMazrou A, Saquib N. The SARS-CoV-2 pandemic course in Saudi Arabia: A dynamic epidemiological model. _medRxiv._ 2020; DOI: 10.1101/2020.06.01.20119800. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.06.01.20119800v1)
+45. 1. Al-Khani AM, Khalifa MA, Almazrou A, Saquib N. The SARS-CoV-2 pandemic course in Saudi Arabia: A dynamic epidemiological model. _Infectious Disease Modelling._ 2020;5:766-771. [[LINK]](https://www.sciencedirect.com/science/article/pii/S2468042720300518?via%3Dihub)
 
 46. Bhavani DSD, Rani DTS, Rapolu T, Nutakki B. A Time-Dependent SEIRD Model for Forecasting the COVID-19 Transmission Dynamics. _medRxiv._ 2020; DOI: 10.1101/2020.05.29.20113571. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.29.20113571v1)
 
