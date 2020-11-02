@@ -104,5 +104,6 @@
 
 53. Jenness SM, Guillou AL, Chandra C, et al. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. _medRxiv._ 2020; DOI:10.1101/2020.09.30.20204529. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.09.30.20204529v1)
 
+54. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. The HIV/STI Epidemic Potential of Dynamic Sexual Networks of Men Who Have Sex With Men in Atlanta and San Francisco. _medRxiv._ 2020; DOI:10.1101/2020.10.12.20211540. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.10.12.20211540v1)
 
 
