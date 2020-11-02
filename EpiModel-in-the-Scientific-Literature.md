@@ -106,4 +106,4 @@
 
 54. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. The HIV/STI Epidemic Potential of Dynamic Sexual Networks of Men Who Have Sex With Men in Atlanta and San Francisco. _medRxiv._ 2020; DOI:10.1101/2020.10.12.20211540. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.10.12.20211540v1)
 
-
+55. Adeiza SS, Shuaibu Bello A, Shuaibu MG, Abdulraheem U. COVID -19 in a Nigerian University: Modelling the Spread of SARS-CoV-2 on an Average University Campus. _Social Science Research Network._ 2020; DOI:10.2139/ssrn.3701542. [[LINK]](https://papers.ssrn.com/abstract=3701542) 
