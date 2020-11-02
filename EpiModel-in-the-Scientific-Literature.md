@@ -60,7 +60,7 @@
 
 31. Weiss KM, Jones JS, Anderson EJ, Gift T, Chesson H, Bernstein K, Workowski K, Tuite A, Rosenberg ES, Sullivan PS, Jenness SM. Optimizing Coverage versus Frequency for Sexually Transmitted Infection Screening of Men Who Have Sex with Men. _Open Forum Infectious Diseases._ 2019; 6(10): ofz405. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31667198)
 
-32. 1. Maloney KM, Driggers RA, Sarkar S, Anderson E, Malik A, Jenness SM. Projected Impact of Concurrently Available Long-Acting Injectable and Daily-Oral HIV Pre-Exposure Prophylaxis. _Journal of Infectious Diseases._ Published online 2020; DOI:10.1093/infdis/jiaa552 [[LINK]](https://academic.oup.com/jid/advance-article-abstract/doi/10.1093/infdis/jiaa552/5901097?redirectedFrom=fulltext)
+32. 1. Maloney KM, Driggers RA, Sarkar S, Anderson E, Malik A, Jenness SM. Projected Impact of Concurrently Available Long-Acting Injectable and Daily-Oral HIV Pre-Exposure Prophylaxis. _Journal of Infectious Diseases._ Published online 2020; DOI: 10.1093/infdis/jiaa552 [[LINK]](https://academic.oup.com/jid/advance-article-abstract/doi/10.1093/infdis/jiaa552/5901097?redirectedFrom=fulltext)
 
 33. Almeshal AM, Almazrouee AI, Alenizi MR, Alhajeri SN. Forecasting the Spread of COVID-19 in Kuwait Using Compartmental and Logistic Regression Models. _Applied Sciences._ 2020;10(10):3402. [[LINK]](https://www.mdpi.com/2076-3417/10/10/3402)
 
@@ -90,20 +90,20 @@
 
 46. Bhavani DSD, Rani DTS, Rapolu T, Nutakki B. A Time-Dependent SEIRD Model for Forecasting the COVID-19 Transmission Dynamics. _medRxiv._ 2020; DOI: 10.1101/2020.05.29.20113571. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.29.20113571v1)
 
-47. Churches T, Jorm L. “COVOID”: A flexible, freely available stochastic individual contact model for exploring COVID-19 intervention and control strategies. _JMIR Public Health Surveill._ 2020; Published Ahead of Print. DOI:10.2196/18965. [[LINK]](https://preprints.jmir.org/preprint/18965/accepted)
+47. Churches T, Jorm L. “COVOID”: A flexible, freely available stochastic individual contact model for exploring COVID-19 intervention and control strategies. _JMIR Public Health Surveill._ 2020; Published Ahead of Print. DOI: 10.2196/18965. [[LINK]](https://preprints.jmir.org/preprint/18965/accepted)
 
 48. Lopman B, Liu C, Guillou AL, Lash TL, Isakov A, Jenness S. A model of COVID-19 transmission and control on university campuses. _medRxiv._ 2020; DOI: 10.1101/2020.06.23.20138677. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.06.23.20138677v2)
 
 49. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2020; DOI: 10.1016/j.jadohealth.2020.06.041. [[LINK]](https://www.sciencedirect.com/science/article/pii/S1054139X20303748)
 
-50. López-Abente J, Valor-Suarez C, López-Abente G. Massive application of the SARS-CoV-2 diagnostic test. Simulation of its effect on the evolution of the epidemic in Spain. _Epidemiology & Infection._ 2020: Published online undefined/ed:1-12. DOI:10.1017/S0950268820002289. [[LINK]](https://www.cambridge.org/core/journals/epidemiology-and-infection/article/massive-application-of-the-sarscov2-diagnostic-test-simulation-of-its-effect-on-the-evolution-of-the-epidemic-in-spain/0070788CB43152A75C0EA1767761657C)
+50. López-Abente J, Valor-Suarez C, López-Abente G. Massive application of the SARS-CoV-2 diagnostic test. Simulation of its effect on the evolution of the epidemic in Spain. _Epidemiology & Infection._ 2020: Published online undefined/ed:1-12. DOI: 10.1017/S0950268820002289. [[LINK]](https://www.cambridge.org/core/journals/epidemiology-and-infection/article/massive-application-of-the-sarscov2-diagnostic-test-simulation-of-its-effect-on-the-evolution-of-the-epidemic-in-spain/0070788CB43152A75C0EA1767761657C)
  
 51. DeFries R, Agarwala M, Baquie S, et al. Post-lockdown spread of COVID-19 from cities to vulnerable forest-fringe villages in central India. _Current Science._ 2020; 119(1):52-58. DOI: 10.18520/cs/v119/i1/52-58. [[LINK]](https://www.currentscience.ac.in/Volumes/119/01/0052.pdf)
 
 52. Jenness SM, Willebrand KS, Malik AA, Lopman BA, Omer SB. Modeling Dynamic Network Strategies for SARS-CoV-2 Control on a Cruise Ship. _medRxiv._ 2020; DOI: 10.1101/2020.08.26.20182766. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.08.26.20182766v1)
 
-53. Jenness SM, Guillou AL, Chandra C, et al. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. _medRxiv._ 2020; DOI:10.1101/2020.09.30.20204529. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.09.30.20204529v1)
+53. Jenness SM, Guillou AL, Chandra C, et al. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. _medRxiv._ 2020; DOI: 10.1101/2020.09.30.20204529. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.09.30.20204529v1)
 
-54. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. The HIV/STI Epidemic Potential of Dynamic Sexual Networks of Men Who Have Sex With Men in Atlanta and San Francisco. _medRxiv._ 2020; DOI:10.1101/2020.10.12.20211540. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.10.12.20211540v1)
+54. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. The HIV/STI Epidemic Potential of Dynamic Sexual Networks of Men Who Have Sex With Men in Atlanta and San Francisco. _medRxiv._ 2020; DOI: 10.1101/2020.10.12.20211540. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.10.12.20211540v1)
 
-55. Adeiza SS, Shuaibu Bello A, Shuaibu MG, Abdulraheem U. COVID -19 in a Nigerian University: Modelling the Spread of SARS-CoV-2 on an Average University Campus. _Social Science Research Network._ 2020; DOI:10.2139/ssrn.3701542. [[LINK]](https://papers.ssrn.com/abstract=3701542) 
+55. Adeiza SS, Shuaibu Bello A, Shuaibu MG, Abdulraheem U. COVID -19 in a Nigerian University: Modelling the Spread of SARS-CoV-2 on an Average University Campus. _Social Science Research Network._ 2020; DOI: 10.2139/ssrn.3701542. [[LINK]](https://papers.ssrn.com/abstract=3701542) 
