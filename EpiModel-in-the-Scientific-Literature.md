@@ -108,4 +108,4 @@
 
 55. Adeiza SS, Shuaibu Bello A, Shuaibu MG, Abdulraheem U. COVID -19 in a Nigerian University: Modelling the Spread of SARS-CoV-2 on an Average University Campus. _Social Science Research Network._ 2020; DOI: 10.2139/ssrn.3701542. [[LINK]](https://papers.ssrn.com/abstract=3701542) 
 
-56. Vermeer W, Hjorth A, Jenness SM, Brown CH, Wilensky U. Leveraging Modularity During Replication of High-Fidelity Models: Lessons from Replicating an Agent-Based Model for HIV Prevention. _JASSS._ 2020; DOI: 10.18564/jasss.4352. [[LINK]](http://jasss.soc.surrey.ac.uk/23/4/7.html)  
+56. Vermeer W, Hjorth A, Jenness SM, Brown CH, Wilensky U. Leveraging Modularity During Replication of High-Fidelity Models: Lessons from Replicating an Agent-Based Model for HIV Prevention. _Journal of Artificial Societies and Social Simulation._ 2020; DOI: 10.18564/jasss.4352. [[LINK]](http://jasss.soc.surrey.ac.uk/23/4/7.html)  
