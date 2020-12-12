@@ -112,4 +112,4 @@
 
 57. Fang Z, Zhao P, Xu M, Xu S, Hu T, Fang X. Statistical modeling of computer malware propagation dynamics in cyberspace. _Journal of Applied Statistics_. 2020; DOI: 10.1080/02664763.2020.1845621. [[LINK]](https://www.tandfonline.com/eprint/IFXPQK5VEVA3CZGBXKZJ/full?target=10.1080/02664763.2020.1845621)
 
-
+58. Wang Y, Li B, Gouripeddi R, Facelli JC. Human Activity Pattern Implications for Modeling SARS-CoV-2 Transmission. _Computer Methods and Programs in Biomedicine._ 2020;105896. DOI: 10.1016/j.cmpb.2020.105896. [[LINK]](https://www.sciencedirect.com/science/article/pii/S0169260720317296)
