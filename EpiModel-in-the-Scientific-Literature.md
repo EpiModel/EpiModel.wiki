@@ -116,5 +116,8 @@
 
 59. Ogunbiyi N, Basukoski A, Chaussalet T. Investigating the Diffusion of Workload-Induced Stress—A Simulation Approach. _Information._ 2020; DOI: 10.3390/info12010011. [[LINK]](https://www.mdpi.com/2078-2489/12/1/11)
 
-60. Stansfield SE, Herbeck JT, Gottlieb GS, Abernethy NF, Murphy JT, Mittler JE, et al. Test-and-Treat Coverage and HIV Virulence Evolution among Men who have Sex with Men. _Virus Evolution._ 2021; [[LINK]](https://doi.org/10.1093/ve/veab011)
+60. Stansfield SE, Herbeck JT, Gottlieb GS, Abernethy NF, Murphy JT, Mittler JE, et al. Test-and-Treat Coverage and HIV Virulence Evolution among Men who have Sex with Men. _Virus Evolution._ 2021; DOI: [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33633867/)
+
+61. Lee HS, Thakur KK, Pham-Thanh L, Dao TD, Bui AN, Bui VN, et al. A stochastic network-based model to simulate farm-level transmission of African swine fever virus in Vietnam. _PLoS One._ 2021; DOI: 10.1371/journal.pone.0247770. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33657173/)
+
 
