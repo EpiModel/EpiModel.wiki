@@ -92,7 +92,7 @@
 
 47. Churches T, Jorm L. “COVOID”: A flexible, freely available stochastic individual contact model for exploring COVID-19 intervention and control strategies. _JMIR Public Health Surveill._ 2020; Published Ahead of Print. DOI: 10.2196/18965. [[LINK]](https://preprints.jmir.org/preprint/18965/accepted)
 
-48. Lopman B, Liu CY, Le Guillou A, Handel A, Lash TL, Isakov AP, et al. A modeling study to inform screening and testing interventions for the control of SARS-CoV-2 on university campuses. Scientific Reports. 2021 Mar 15;11(1):5900. [[LINK]](https://www.nature.com/articles/s41598-021-85252-z)
+48. Lopman B, Liu CY, Le Guillou A, Handel A, Lash TL, Isakov AP, et al. A modeling study to inform screening and testing interventions for the control of SARS-CoV-2 on university campuses. _Scientific Reports._ 2021 Mar 15;11(1):5900. [[LINK]](https://www.nature.com/articles/s41598-021-85252-z)
 
 49. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2020; DOI: 10.1016/j.jadohealth.2020.06.041. [[LINK]](https://www.sciencedirect.com/science/article/pii/S1054139X20303748)
 
