@@ -124,3 +124,4 @@
 
 63. Bhattacharyya R, Banerjee S, Mohammed S, Baladandayuthapani V. Network-based Modeling of COVID-19 Dynamics: Early Pandemic Spread in India. _medRxiv._ 2021 Mar 20;2021.03.16.21253772. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.16.21253772v1)
 
+64. Peebles K, Mittler JE, Goodreau SM, Murphy JT, Reid MC, Abernethy N, et al. Risk compensation after HIV-1 vaccination may accelerate viral adaptation and reduce cost-effectiveness: a modeling study. _Sci Rep._ 2021 Mar 24;11(1):6798. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33762616/)
