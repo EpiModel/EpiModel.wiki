@@ -128,4 +128,4 @@
 
 65. Lovick S, Dite GS, Allman R. The health effects in the US of quarantine policies based on predicted individual risk of severe COVID-19 outcomes. _medRxiv._ 2021 Mar 26;2021.03.21.21254065. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.21.21254065v1)
 
-66. Kauk J, Kreysa H, Schweinberger SR. Understanding and countering the spread of conspiracy theories in social networks: Evidence from epidemiological models of Twitter data. _SocArXiv._ 2021. [[LINK]] (https://osf.io/preprints/socarxiv/4jxu2/)
+66. Kauk J, Kreysa H, Schweinberger SR. Understanding and countering the spread of conspiracy theories in social networks: Evidence from epidemiological models of Twitter data. _SocArXiv._ 2021. [[LINK]](https://osf.io/preprints/socarxiv/4jxu2/)
