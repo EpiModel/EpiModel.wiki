@@ -129,3 +129,6 @@
 65. Lovick S, Dite GS, Allman R. The health effects in the US of quarantine policies based on predicted individual risk of severe COVID-19 outcomes. _medRxiv._ 2021 Mar 26;2021.03.21.21254065. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.21.21254065v1)
 
 66. Kauk J, Kreysa H, Schweinberger SR. Understanding and countering the spread of conspiracy theories in social networks: Evidence from epidemiological models of Twitter data. _SocArXiv._ 2021. [[LINK]](https://osf.io/preprints/socarxiv/4jxu2/)
+
+67. Katz DA, Hamilton DT, Rosenthal EM, Wang LY, Dunville RL, Aslam M, et al. Effects of condom use on HIV transmission among adolescent sexual minority males in the United States: a mixed epidemiology and epidemic modeling study. _Sex Transm Dis._ 2021. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34091584/)
+
