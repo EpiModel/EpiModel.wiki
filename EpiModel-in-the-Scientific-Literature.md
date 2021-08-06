@@ -132,4 +132,7 @@
 
 67. Katz DA, Hamilton DT, Rosenthal EM, Wang LY, Dunville RL, Aslam M, et al. Effects of condom use on HIV transmission among adolescent sexual minority males in the United States: a mixed epidemiology and epidemic modeling study. _Sex Transm Dis._ 2021. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34091584/)
 
-68. Hu Y, Guo J, Li G, Lu X, Li X, Zhang Y, et al. Role of efficient testing and contact tracing in mitigating the COVID-19 pandemic: a network modelling study. BMJ Open. 2021 Jul 7;11(7):e045886. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34233974/)
+68. Hu Y, Guo J, Li G, Lu X, Li X, Zhang Y, et al. Role of efficient testing and contact tracing in mitigating the COVID-19 pandemic: a network modeling study. _BMJ Open._ 2021 Jul 7;11(7):e045886. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34233974/)
+
+69. Wheatley MM, Knowlton G, Kao SY, Jenness SM, Enns E. Cost-Effectiveness of Interventions to Improve HIV Pre-Exposure Prophylaxis Initiation, Adherence, and Persistence among Men Who Have Sex with Men. _medRxiv._ 2021. [[LINK]](https://doi.org/10.1101/2021.07.22.21260930)
+
