@@ -60,7 +60,7 @@
 
 31. Weiss KM, Jones JS, Anderson EJ, Gift T, Chesson H, Bernstein K, Workowski K, Tuite A, Rosenberg ES, Sullivan PS, Jenness SM. Optimizing Coverage versus Frequency for Sexually Transmitted Infection Screening of Men Who Have Sex with Men. _Open Forum Infectious Diseases._ 2019; 6(10): ofz405. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31667198)
 
-32. Maloney KM, Driggers RA, Sarkar S, Anderson E, Malik A, Jenness SM. Projected Impact of Concurrently Available Long-Acting Injectable and Daily-Oral HIV Pre-Exposure Prophylaxis. _Journal of Infectious Diseases._ 2020; DOI: 10.1093/infdis/jiaa552 [[LINK]](https://academic.oup.com/jid/advance-article-abstract/doi/10.1093/infdis/jiaa552/5901097?redirectedFrom=fulltext)
+32. Maloney KM, Driggers R, Sarkar S, Anderson EA, Malik AA, Jenness SM. Projected Impact of Concurrently Available Long-Acting Injectable and Daily-Oral HIV Pre-Exposure Prophylaxis. _Journal of Infectious Diseases._ 2021; 223(1): 72–82. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32882043/)
 
 33. Almeshal AM, Almazrouee AI, Alenizi MR, Alhajeri SN. Forecasting the Spread of COVID-19 in Kuwait Using Compartmental and Logistic Regression Models. _Applied Sciences._ 2020;10(10):3402. [[LINK]](https://www.mdpi.com/2076-3417/10/10/3402)
 
