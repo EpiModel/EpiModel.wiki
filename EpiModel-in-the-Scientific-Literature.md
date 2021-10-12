@@ -84,7 +84,7 @@
 
 43. Nguemdjo UK, Meno F, Dongfack A, Ventelou B. Simulating the progression of the COVID-19 disease in Cameroon using SIR models. _PLOS ONE._ 2020; DOI: 10.1371/journal.pone.0237832. [[LINK]](https://doi.org/10.1371/journal.pone.0237832)
 
-44. Turk PJ, Chou S-H, Kowalkowski MA, et al. Modeling COVID-19 latent prevalence to assess a public health intervention at a state and regional scale. _medRxiv._ 2020; DOI: 10.1101/2020.04.14.20063420. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.14.20063420v2)
+44. Turk PJ, Chou S-H, Kowalkowski MA, et al. Modeling COVID-19 latent prevalence to assess a public health intervention at a state and regional scale. _JMIR Public Health Surveill_ 2020; 6(2): e19353. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32427104/)
 
 45. Al-Khani AM, Khalifa MA, Almazrou A, Saquib N. The SARS-CoV-2 pandemic course in Saudi Arabia: A dynamic epidemiological model. _Infectious Disease Modelling._ 2020;5:766-771. [[LINK]](https://www.sciencedirect.com/science/article/pii/S2468042720300518?via%3Dihub)
 
