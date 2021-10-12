@@ -64,11 +64,11 @@
 
 33. Almeshal AM, Almazrouee AI, Alenizi MR, Alhajeri SN. Forecasting the Spread of COVID-19 in Kuwait Using Compartmental and Logistic Regression Models. _Applied Sciences._ 2020;10(10):3402. [[LINK]](https://www.mdpi.com/2076-3417/10/10/3402)
 
-34. Wang LY, Hamilton DT, Rosenberg ES, Aslam MV, Sullivan PS, Katz DA, Dunville RL, Barrios LC, Goodreau SM. Cost-Effectiveness of Pre-Exposure Prophylaxis Among Adolescent Sexual Minority Males. _J Adolesc Health._ 2019; pii: S1054-139X(19)30415-X. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31757626)
+34. Wang LY, Hamilton DT, Rosenberg ES, Aslam MV, Sullivan PS, Katz DA, Dunville RL, Barrios LC, Goodreau SM. Cost-Effectiveness of Pre-Exposure Prophylaxis Among Adolescent Sexual Minority Males. _J Adolesc Health._ 2020; 66(1): 100-106. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31757626)
 
 35. Amusan O, Thompson AF, Aderinola TB, Alese BK. Modelling Malicious Attack in Social Networks. _Network and Communication Technologies._ 2020; 5(1): 37-43. [[LINK]](http://www.ccsenet.org/journal/index.php/nct/article/view/0/41983)
 
-36. Jenness SM, Johnson JA, Hoover KW, Smith DK, Delaney K. Modeling an Integrated HIV Prevention and Care Continuum to Achieve the 2030 Ending the HIV Epidemic Goals. _medRxiv._ 2020; DOI: 10.1101/2020.03.02.20030254. [[LINK]](https://doi.org/10.1101/2020.03.02.20030254)
+36. Jenness SM, Johnson JA, Hoover KW, Smith DK, Delaney K. Modeling an Integrated HIV Prevention and Care Continuum to Achieve the Ending the HIV Epidemic Goals. _AIDS._ 2020; 34(14): 2103–2113. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32910062/)
 
 37. Baker E, Challenor P, Eames M. Predicting the Output From a Stochastic Computer Model When a Deterministic Approximation is Available. _Journal of Computational and Graphical Statistics._ 2020:1-12. [[LINK]](https://amstat.tandfonline.com/doi/abs/10.1080/10618600.2020.1750416#.XsaEmBNKhTY) 
 
@@ -80,7 +80,7 @@
 
 41. Bhutta ZA, Harari O, Park JJ, et al. Evaluation of effects of public health interventions on COVID-19 transmission for Pakistan: A mathematical simulation study. _medRxiv._ 2020; DOI: 10.1101/2020.04.30.20086447. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.30.20086447v1)
 
-42. Earnest R, Rönn MM, Bellerose M, et al. Population-Level Benefits of Extragenital Gonorrhea Screening among Men Who Have Sex with Men: An Exploratory Modeling Analysis. _Sexually Transmitted Diseases._ 2020; Published Ahead of Print. DOI: 10.1097/OLQ.0000000000001189. [[LINK]](https://journals.lww.com/stdjournal/Abstract/9000/Population_Level_Benefits_of_Extragenital.97934.aspx)
+42. Earnest R, Rönn MM, Bellerose M, Gift TL, Berruti AA, Hsu KK, Testa C, Zhu L, Malyuta Y, Menzies NA, Salomon JA. Population-level Benefits of Extragenital Gonorrhea Screening Among Men Who Have Sex With Men: An Exploratory Modeling Analysis. _Sexually Transmitted Diseases._ 2020; 2020; 47(7): 484-490. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32355108/)
 
 43. Nguemdjo UK, Meno F, Dongfack A, Ventelou B. Simulating the progression of the COVID-19 disease in Cameroon using SIR models. _PLOS ONE._ 2020; DOI: 10.1371/journal.pone.0237832. [[LINK]](https://doi.org/10.1371/journal.pone.0237832)
 
