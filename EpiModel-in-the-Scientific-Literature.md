@@ -100,11 +100,11 @@
  
 51. DeFries R, Agarwala M, Baquie S, et al. Post-lockdown spread of COVID-19 from cities to vulnerable forest-fringe villages in central India. _Current Science._ 2020; 119(1):52-58. DOI: 10.18520/cs/v119/i1/52-58. [[LINK]](https://www.currentscience.ac.in/Volumes/119/01/0052.pdf)
 
-52. Jenness SM, Willebrand KS, Malik AA, Lopman BA, Omer S. Dynamic Network Strategies for SARS-CoV-2 Control on a Cruise Ship. Epidemics. 2021; 37: 100488. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34438256/)
+52. Jenness SM, Willebrand KS, Malik AA, Lopman BA, Omer S. Dynamic Network Strategies for SARS-CoV-2 Control on a Cruise Ship. _Epidemics._ 2021; 37: 100488. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34438256/)
 
-53. Jenness SM, Le Guillou A, Chandra C, Mann L, Sanchez T, Westreich D, Marcus JL. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. Journal of Infectious Diseases. 2021; 223(6): 1019–28. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33507308/)
+53. Jenness SM, Le Guillou A, Chandra C, Mann L, Sanchez T, Westreich D, Marcus JL. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. _Journal of Infectious Diseases._ 2021; 223(6): 1019–28. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33507308/)
 
-54. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. HIV and Sexually Transmitted Infection Epidemic Potential of Networks of Men Who Have Sex with Men in Two Cities. Epidemiology. 2021 Jun 7; [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34172692/)
+54. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. HIV and Sexually Transmitted Infection Epidemic Potential of Networks of Men Who Have Sex with Men in Two Cities. _Epidemiology._ 2021 Jun 7; [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34172692/)
 
 55. Adeiza SS, Shuaibu Bello A, Shuaibu MG, Abdulraheem U. COVID -19 in a Nigerian University: Modelling the Spread of SARS-CoV-2 on an Average University Campus. _Social Science Research Network._ 2020; DOI: 10.2139/ssrn.3701542. [[LINK]](https://papers.ssrn.com/abstract=3701542) 
 
@@ -120,7 +120,7 @@
 
 61. Lee HS, Thakur KK, Pham-Thanh L, Dao TD, Bui AN, Bui VN, et al. A stochastic network-based model to simulate farm-level transmission of African swine fever virus in Vietnam. _PLoS One._ 2021; DOI: 10.1371/journal.pone.0247770. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33657173/)
 
-62. Le Guillou A, Buchbinder S, Scott H, Liu A, Havlir D, Scheer S, Jenness SM. Population Impact and Efficiency of Improvements to HIV PrEP Under Conditions of High ART Coverage among San Francisco Men Who Have Sex with Men. Journal of Acquired Immune Deficiency Syndrome. 2021. Online ahead of print. DOI: 10.1097/QAI.0000000000002781. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34354011/)
+62. Le Guillou A, Buchbinder S, Scott H, Liu A, Havlir D, Scheer S, Jenness SM. Population Impact and Efficiency of Improvements to HIV PrEP Under Conditions of High ART Coverage among San Francisco Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndrome._ 2021. Online ahead of print. DOI: 10.1097/QAI.0000000000002781. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34354011/)
 
 63. Bhattacharyya R, Banerjee S, Mohammed S, Baladandayuthapani V. Network-based Modeling of COVID-19 Dynamics: Early Pandemic Spread in India. _medRxiv._ 2021 Mar 20;2021.03.16.21253772. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.16.21253772v1)
 
