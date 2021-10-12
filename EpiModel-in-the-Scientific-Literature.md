@@ -60,77 +60,77 @@
 
 31. Weiss KM, Jones JS, Anderson EJ, Gift T, Chesson H, Bernstein K, Workowski K, Tuite A, Rosenberg ES, Sullivan PS, Jenness SM. Optimizing Coverage versus Frequency for Sexually Transmitted Infection Screening of Men Who Have Sex with Men. _Open Forum Infectious Diseases._ 2019; 6(10): ofz405. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31667198)
 
-32. Maloney KM, Driggers R, Sarkar S, Anderson EA, Malik AA, Jenness SM. Projected Impact of Concurrently Available Long-Acting Injectable and Daily-Oral HIV Pre-Exposure Prophylaxis. _Journal of Infectious Diseases._ 2021; 223(1): 72–82. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32882043/)
+32. Almeshal AM, Almazrouee AI, Alenizi MR, Alhajeri SN. Forecasting the Spread of COVID-19 in Kuwait Using Compartmental and Logistic Regression Models. _Applied Sciences._ 2020;10(10):3402. [[LINK]](https://www.mdpi.com/2076-3417/10/10/3402)
 
-33. Almeshal AM, Almazrouee AI, Alenizi MR, Alhajeri SN. Forecasting the Spread of COVID-19 in Kuwait Using Compartmental and Logistic Regression Models. _Applied Sciences._ 2020;10(10):3402. [[LINK]](https://www.mdpi.com/2076-3417/10/10/3402)
+33. Wang LY, Hamilton DT, Rosenberg ES, Aslam MV, Sullivan PS, Katz DA, Dunville RL, Barrios LC, Goodreau SM. Cost-Effectiveness of Pre-Exposure Prophylaxis Among Adolescent Sexual Minority Males. _J Adolesc Health._ 2020; 66(1): 100-106. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31757626)
 
-34. Wang LY, Hamilton DT, Rosenberg ES, Aslam MV, Sullivan PS, Katz DA, Dunville RL, Barrios LC, Goodreau SM. Cost-Effectiveness of Pre-Exposure Prophylaxis Among Adolescent Sexual Minority Males. _J Adolesc Health._ 2020; 66(1): 100-106. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/31757626)
+34. Amusan O, Thompson AF, Aderinola TB, Alese BK. Modelling Malicious Attack in Social Networks. _Network and Communication Technologies._ 2020; 5(1): 37-43. [[LINK]](http://www.ccsenet.org/journal/index.php/nct/article/view/0/41983)
 
-35. Amusan O, Thompson AF, Aderinola TB, Alese BK. Modelling Malicious Attack in Social Networks. _Network and Communication Technologies._ 2020; 5(1): 37-43. [[LINK]](http://www.ccsenet.org/journal/index.php/nct/article/view/0/41983)
+35. Jenness SM, Johnson JA, Hoover KW, Smith DK, Delaney K. Modeling an Integrated HIV Prevention and Care Continuum to Achieve the Ending the HIV Epidemic Goals. _AIDS._ 2020; 34(14): 2103–2113. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32910062/)
 
-36. Jenness SM, Johnson JA, Hoover KW, Smith DK, Delaney K. Modeling an Integrated HIV Prevention and Care Continuum to Achieve the Ending the HIV Epidemic Goals. _AIDS._ 2020; 34(14): 2103–2113. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32910062/)
+36. Baker E, Challenor P, Eames M. Predicting the Output From a Stochastic Computer Model When a Deterministic Approximation is Available. _Journal of Computational and Graphical Statistics._ 2020: 1-12. [[LINK]](https://amstat.tandfonline.com/doi/abs/10.1080/10618600.2020.1750416#.XsaEmBNKhTY) 
 
-37. Baker E, Challenor P, Eames M. Predicting the Output From a Stochastic Computer Model When a Deterministic Approximation is Available. _Journal of Computational and Graphical Statistics._ 2020:1-12. [[LINK]](https://amstat.tandfonline.com/doi/abs/10.1080/10618600.2020.1750416#.XsaEmBNKhTY) 
+37. Ghosh P, Basheer S, Paul S, Chakrabarti P, Sarkar J. Increased Detection coupled with Social Distancing and Health Capacity Planning Reduce the Burden of COVID-19 Cases and Fatalities: A Proof of Concept Study using a Stochastic Computational Simulation Model. _medRxiv._ 2020; DOI: 10.1101/2020.04.05.20054775. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.05.20054775v1)
 
-38. Ghosh P, Basheer S, Paul S, Chakrabarti P, Sarkar J. Increased Detection coupled with Social Distancing and Health Capacity Planning Reduce the Burden of COVID-19 Cases and Fatalities: A Proof of Concept Study using a Stochastic Computational Simulation Model. _medRxiv._ 2020; DOI: 10.1101/2020.04.05.20054775. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.05.20054775v1)
+38. Yap WA, Raja DB. Time-variant strategies for optimizing the performance of non-pharmaceutical interventions (NPIs) in protecting lives and livelihoods during the COVID-19 pandemic. _medRxiv._ 2020; DOI: 10.1101/2020.04.13.20063248. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.13.20063248v1)
 
-39. Yap WA, Raja DB. Time-variant strategies for optimizing the performance of non-pharmaceutical interventions (NPIs) in protecting lives and livelihoods during the COVID-19 pandemic. _medRxiv._ 2020; DOI: 10.1101/2020.04.13.20063248. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.13.20063248v1)
+39. Yu X. Modeling return of the epidemic: Impact of population structure, asymptomatic infection, case importation and personal contacts. _Travel Medicine and Infectious Disease._ 2020; 37:101858. [[LINK]](https://www.sciencedirect.com/science/article/pii/S1477893920303549?via%3Dihub)
 
-40. Yu X. Modeling return of the epidemic: Impact of population structure, asymptomatic infection, case importation and personal contacts. _Travel Medicine and Infectious Disease._ 2020; 37:101858. [[LINK]](https://www.sciencedirect.com/science/article/pii/S1477893920303549?via%3Dihub)
+40. Bhutta ZA, Harari O, Park JJ, et al. Evaluation of effects of public health interventions on COVID-19 transmission for Pakistan: A mathematical simulation study. _medRxiv._ 2020; DOI: 10.1101/2020.04.30.20086447. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.30.20086447v1)
 
-41. Bhutta ZA, Harari O, Park JJ, et al. Evaluation of effects of public health interventions on COVID-19 transmission for Pakistan: A mathematical simulation study. _medRxiv._ 2020; DOI: 10.1101/2020.04.30.20086447. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.30.20086447v1)
+41. Earnest R, Rönn MM, Bellerose M, Gift TL, Berruti AA, Hsu KK, Testa C, Zhu L, Malyuta Y, Menzies NA, Salomon JA. Population-level Benefits of Extragenital Gonorrhea Screening Among Men Who Have Sex With Men: An Exploratory Modeling Analysis. _Sexually Transmitted Diseases._ 2020; 2020; 47(7): 484-490. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32355108/)
 
-42. Earnest R, Rönn MM, Bellerose M, Gift TL, Berruti AA, Hsu KK, Testa C, Zhu L, Malyuta Y, Menzies NA, Salomon JA. Population-level Benefits of Extragenital Gonorrhea Screening Among Men Who Have Sex With Men: An Exploratory Modeling Analysis. _Sexually Transmitted Diseases._ 2020; 2020; 47(7): 484-490. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32355108/)
+42. Nguemdjo UK, Meno F, Dongfack A, Ventelou B. Simulating the progression of the COVID-19 disease in Cameroon using SIR models. _PLOS ONE._ 2020; DOI: 10.1371/journal.pone.0237832. [[LINK]](https://doi.org/10.1371/journal.pone.0237832)
 
-43. Nguemdjo UK, Meno F, Dongfack A, Ventelou B. Simulating the progression of the COVID-19 disease in Cameroon using SIR models. _PLOS ONE._ 2020; DOI: 10.1371/journal.pone.0237832. [[LINK]](https://doi.org/10.1371/journal.pone.0237832)
+43. Turk PJ, Chou S-H, Kowalkowski MA, et al. Modeling COVID-19 latent prevalence to assess a public health intervention at a state and regional scale. _JMIR Public Health Surveill_ 2020; 6(2): e19353. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32427104/)
 
-44. Turk PJ, Chou S-H, Kowalkowski MA, et al. Modeling COVID-19 latent prevalence to assess a public health intervention at a state and regional scale. _JMIR Public Health Surveill_ 2020; 6(2): e19353. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32427104/)
+44. Al-Khani AM, Khalifa MA, Almazrou A, Saquib N. The SARS-CoV-2 pandemic course in Saudi Arabia: A dynamic epidemiological model. _Infectious Disease Modelling._ 2020;5:766-771. [[LINK]](https://www.sciencedirect.com/science/article/pii/S2468042720300518?via%3Dihub)
 
-45. Al-Khani AM, Khalifa MA, Almazrou A, Saquib N. The SARS-CoV-2 pandemic course in Saudi Arabia: A dynamic epidemiological model. _Infectious Disease Modelling._ 2020;5:766-771. [[LINK]](https://www.sciencedirect.com/science/article/pii/S2468042720300518?via%3Dihub)
+45. Bhavani DSD, Rani DTS, Rapolu T, Nutakki B. A Time-Dependent SEIRD Model for Forecasting the COVID-19 Transmission Dynamics. _medRxiv._ 2020; DOI: 10.1101/2020.05.29.20113571. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.29.20113571v1)
 
-46. Bhavani DSD, Rani DTS, Rapolu T, Nutakki B. A Time-Dependent SEIRD Model for Forecasting the COVID-19 Transmission Dynamics. _medRxiv._ 2020; DOI: 10.1101/2020.05.29.20113571. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.29.20113571v1)
+46. Churches T, Jorm L. “COVOID”: A flexible, freely available stochastic individual contact model for exploring COVID-19 intervention and control strategies. _JMIR Public Health Surveill._ 2020; 6(3): e18965. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32568729/)
 
-47. Churches T, Jorm L. “COVOID”: A flexible, freely available stochastic individual contact model for exploring COVID-19 intervention and control strategies. _JMIR Public Health Surveill._ 2020; 6(3): e18965. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32568729/)
-
-48. Lopman B, Liu CY, Le Guillou A, Handel A, Lash TL, Isakov AP, et al. A modeling study to inform screening and testing interventions for the control of SARS-CoV-2 on university campuses. _Scientific Reports._ 2021 Mar 15;11(1):5900. [[LINK]](https://www.nature.com/articles/s41598-021-85252-z)
-
-49. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2021; 68(3): 488-496. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32798099/)
-
-50. López-Abente J, Valor-Suarez C, López-Abente G. Massive application of the SARS-CoV-2 diagnostic test: Simulation of its effect on the evolution of the epidemic in Spain. _Epidemiology & Infection._ 2020; 148: e233. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32988429/)
+47. López-Abente J, Valor-Suarez C, López-Abente G. Massive application of the SARS-CoV-2 diagnostic test: Simulation of its effect on the evolution of the epidemic in Spain. _Epidemiology & Infection._ 2020; 148: e233. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32988429/)
  
-51. DeFries R, Agarwala M, Baquie S, et al. Post-lockdown spread of COVID-19 from cities to vulnerable forest-fringe villages in central India. _Current Science._ 2020; 119(1):52-58. DOI: 10.18520/cs/v119/i1/52-58. [[LINK]](https://www.currentscience.ac.in/Volumes/119/01/0052.pdf)
+48. DeFries R, Agarwala M, Baquie S, et al. Post-lockdown spread of COVID-19 from cities to vulnerable forest-fringe villages in central India. _Current Science._ 2020; 119(1):52-58. DOI: 10.18520/cs/v119/i1/52-58. [[LINK]](https://www.currentscience.ac.in/Volumes/119/01/0052.pdf)
 
-52. Jenness SM, Willebrand KS, Malik AA, Lopman BA, Omer S. Dynamic Network Strategies for SARS-CoV-2 Control on a Cruise Ship. _Epidemics._ 2021; 37: 100488. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34438256/)
+49. Adeiza SS, Shuaibu Bello A, Shuaibu MG, Abdulraheem U. COVID -19 in a Nigerian University: Modelling the Spread of SARS-CoV-2 on an Average University Campus. _Social Science Research Network._ 2020; DOI: 10.2139/ssrn.3701542. [[LINK]](https://papers.ssrn.com/abstract=3701542) 
 
-53. Jenness SM, Le Guillou A, Chandra C, Mann L, Sanchez T, Westreich D, Marcus JL. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. _Journal of Infectious Diseases._ 2021; 223(6): 1019–28. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33507308/)
+50. Vermeer W, Hjorth A, Jenness SM, Brown CH, Wilensky U. Leveraging Modularity During Replication of High-Fidelity Models: Lessons from Replicating an Agent-Based Model for HIV Prevention. _Journal of Artificial Societies and Social Simulation._ 2020; DOI: 10.18564/jasss.4352. [[LINK]](http://jasss.soc.surrey.ac.uk/23/4/7.html)
 
-54. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. HIV and Sexually Transmitted Infection Epidemic Potential of Networks of Men Who Have Sex with Men in Two Cities. _Epidemiology._ 2021; [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34172692/)
+51. Fang Z, Zhao P, Xu M, Xu S, Hu T, Fang X. Statistical modeling of computer malware propagation dynamics in cyberspace. _Journal of Applied Statistics_. 2020; DOI: 10.1080/02664763.2020.1845621. [[LINK]](https://www.tandfonline.com/eprint/IFXPQK5VEVA3CZGBXKZJ/full?target=10.1080/02664763.2020.1845621)
 
-55. Adeiza SS, Shuaibu Bello A, Shuaibu MG, Abdulraheem U. COVID -19 in a Nigerian University: Modelling the Spread of SARS-CoV-2 on an Average University Campus. _Social Science Research Network._ 2020; DOI: 10.2139/ssrn.3701542. [[LINK]](https://papers.ssrn.com/abstract=3701542) 
+52. Wang Y, Li B, Gouripeddi R, Facelli JC. Human Activity Pattern Implications for Modeling SARS-CoV-2 Transmission. _Computer Methods and Programs in Biomedicine._ 2020; DOI: 10.1016/j.cmpb.2020.105896. [[LINK]](https://www.sciencedirect.com/science/article/pii/S0169260720317296)
 
-56. Vermeer W, Hjorth A, Jenness SM, Brown CH, Wilensky U. Leveraging Modularity During Replication of High-Fidelity Models: Lessons from Replicating an Agent-Based Model for HIV Prevention. _Journal of Artificial Societies and Social Simulation._ 2020; DOI: 10.18564/jasss.4352. [[LINK]](http://jasss.soc.surrey.ac.uk/23/4/7.html)
+53. Ogunbiyi N, Basukoski A, Chaussalet T. Investigating the Diffusion of Workload-Induced Stress—A Simulation Approach. _Information._ 2020; DOI: 10.3390/info12010011. [[LINK]](https://www.mdpi.com/2078-2489/12/1/11)
 
-57. Fang Z, Zhao P, Xu M, Xu S, Hu T, Fang X. Statistical modeling of computer malware propagation dynamics in cyberspace. _Journal of Applied Statistics_. 2020; DOI: 10.1080/02664763.2020.1845621. [[LINK]](https://www.tandfonline.com/eprint/IFXPQK5VEVA3CZGBXKZJ/full?target=10.1080/02664763.2020.1845621)
+54. Lopman B, Liu CY, Le Guillou A, Handel A, Lash TL, Isakov AP, et al. A modeling study to inform screening and testing interventions for the control of SARS-CoV-2 on university campuses. _Scientific Reports._ 2021 Mar 15;11(1):5900. [[LINK]](https://www.nature.com/articles/s41598-021-85252-z)
 
-58. Wang Y, Li B, Gouripeddi R, Facelli JC. Human Activity Pattern Implications for Modeling SARS-CoV-2 Transmission. _Computer Methods and Programs in Biomedicine._ 2020; DOI: 10.1016/j.cmpb.2020.105896. [[LINK]](https://www.sciencedirect.com/science/article/pii/S0169260720317296)
+55. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2021; 68(3): 488-496. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32798099/)
 
-59. Ogunbiyi N, Basukoski A, Chaussalet T. Investigating the Diffusion of Workload-Induced Stress—A Simulation Approach. _Information._ 2020; DOI: 10.3390/info12010011. [[LINK]](https://www.mdpi.com/2078-2489/12/1/11)
+56. Jenness SM, Willebrand KS, Malik AA, Lopman BA, Omer S. Dynamic Network Strategies for SARS-CoV-2 Control on a Cruise Ship. _Epidemics._ 2021; 37: 100488. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34438256/)
 
-60. Stansfield SE, Herbeck JT, Gottlieb GS, Abernethy NF, Murphy JT, Mittler JE, Goodreau SM. Test-and-Treat Coverage and HIV Virulence Evolution among Men who have Sex with Men. _Virus Evolution._ 2021; 7(1): veab011. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33633867/)
+57. Jenness SM, Le Guillou A, Chandra C, Mann L, Sanchez T, Westreich D, Marcus JL. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. _Journal of Infectious Diseases._ 2021; 223(6): 1019–28. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33507308/)
 
-61. Lee HS, Thakur KK, Pham-Thanh L, Dao TD, Bui AN, Bui VN, et al. A stochastic network-based model to simulate farm-level transmission of African swine fever virus in Vietnam. _PLoS One._ 2021; DOI: 10.1371/journal.pone.0247770. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33657173/)
+58. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. HIV and Sexually Transmitted Infection Epidemic Potential of Networks of Men Who Have Sex with Men in Two Cities. _Epidemiology._ 2021; [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34172692/)
 
-62. Le Guillou A, Buchbinder S, Scott H, Liu A, Havlir D, Scheer S, Jenness SM. Population Impact and Efficiency of Improvements to HIV PrEP Under Conditions of High ART Coverage among San Francisco Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndrome._ 2021. Online ahead of print. DOI: 10.1097/QAI.0000000000002781. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34354011/)
+59. Stansfield SE, Herbeck JT, Gottlieb GS, Abernethy NF, Murphy JT, Mittler JE, Goodreau SM. Test-and-Treat Coverage and HIV Virulence Evolution among Men who have Sex with Men. _Virus Evolution._ 2021; 7(1): veab011. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33633867/)
 
-63. Bhattacharyya R, Banerjee S, Mohammed S, Baladandayuthapani V. Network-based Modeling of COVID-19 Dynamics: Early Pandemic Spread in India. _medRxiv._ 2021 Mar 20;2021.03.16.21253772. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.16.21253772v1)
+60. Lee HS, Thakur KK, Pham-Thanh L, Dao TD, Bui AN, Bui VN, et al. A stochastic network-based model to simulate farm-level transmission of African swine fever virus in Vietnam. _PLoS One._ 2021; DOI: 10.1371/journal.pone.0247770. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33657173/)
 
-64. Peebles K, Mittler JE, Goodreau SM, Murphy JT, Reid MC, Abernethy N, et al. Risk compensation after HIV-1 vaccination may accelerate viral adaptation and reduce cost-effectiveness: a modeling study. _Sci Rep._ 2021; 11(1): 6798. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33762616/)
+61. Le Guillou A, Buchbinder S, Scott H, Liu A, Havlir D, Scheer S, Jenness SM. Population Impact and Efficiency of Improvements to HIV PrEP Under Conditions of High ART Coverage among San Francisco Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndrome._ 2021. Online ahead of print. DOI: 10.1097/QAI.0000000000002781. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34354011/)
 
-65. Lovick S, Dite GS, Allman R. The health effects in the US of quarantine policies based on predicted individual risk of severe COVID-19 outcomes. _medRxiv._ 2021 Mar 26;2021.03.21.21254065. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.21.21254065v1)
+62. Bhattacharyya R, Banerjee S, Mohammed S, Baladandayuthapani V. Network-based Modeling of COVID-19 Dynamics: Early Pandemic Spread in India. _medRxiv._ 2021 Mar 20;2021.03.16.21253772. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.16.21253772v1)
 
-66. Kauk J, Kreysa H, Schweinberger SR. Understanding and countering the spread of conspiracy theories in social networks: Evidence from epidemiological models of Twitter data. _SocArXiv._ 2021. [[LINK]](https://osf.io/preprints/socarxiv/4jxu2/)
+63. Peebles K, Mittler JE, Goodreau SM, Murphy JT, Reid MC, Abernethy N, et al. Risk compensation after HIV-1 vaccination may accelerate viral adaptation and reduce cost-effectiveness: a modeling study. _Sci Rep._ 2021; 11(1): 6798. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33762616/)
 
-67. Jenness SM, Knowlton G, Smith DK, Marcus JL, Anderson EJ, Siegler AJ, Jones J, Sullivan PS, Enns E. A Decision Analytics Model to Optimize Investment in Interventions Targeting the HIV PrEP Cascade of Care. AIDS. 2021; 35(9): 1479–89. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33831910/)
+64. Lovick S, Dite GS, Allman R. The health effects in the US of quarantine policies based on predicted individual risk of severe COVID-19 outcomes. _medRxiv._ 2021 Mar 26;2021.03.21.21254065. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.21.21254065v1)
+
+65. Kauk J, Kreysa H, Schweinberger SR. Understanding and countering the spread of conspiracy theories in social networks: Evidence from epidemiological models of Twitter data. _SocArXiv._ 2021. [[LINK]](https://osf.io/preprints/socarxiv/4jxu2/)
+
+66. Maloney KM, Driggers R, Sarkar S, Anderson EA, Malik AA, Jenness SM. Projected Impact of Concurrently Available Long-Acting Injectable and Daily-Oral HIV Pre-Exposure Prophylaxis. _Journal of Infectious Diseases._ 2021; 223(1): 72–82. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32882043/)
+
+67. Jenness SM, Knowlton G, Smith DK, Marcus JL, Anderson EJ, Siegler AJ, Jones J, Sullivan PS, Enns E. A Decision Analytics Model to Optimize Investment in Interventions Targeting the HIV PrEP Cascade of Care. _AIDS._ 2021; 35(9): 1479–89. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33831910/)
 
 68. Katz DA, Hamilton DT, Rosenthal EM, Wang LY, Dunville RL, Aslam M, Barrios LC, Zlotorzynska M, Sanchez TH, Sullivan PS, Rosenberg ES, Goodreau SM. Effects of condom use on HIV transmission among adolescent sexual minority males in the United States: a mixed epidemiology and epidemic modeling study. _Sex Transm Dis._ 2021. doi: 10.1097/OLQ.0000000000001485. Online ahead of print. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34091584/)
 
