@@ -138,3 +138,5 @@
 
 70. Wheatley MM, Knowlton G, Kao SY, Jenness SM, Enns E. Cost-Effectiveness of Interventions to Improve HIV Pre-Exposure Prophylaxis Initiation, Adherence, and Persistence among Men Who Have Sex with Men. _medRxiv._ 2021. [[LINK]](https://doi.org/10.1101/2021.07.22.21260930)
 
+71. Tran NK, Goldstein ND, Welles SL. Countering the rise of syphilis: A role for doxycycline post-exposure prophylaxis? _Int J STD AIDS._ 2021. doi: 10.1177/09564624211042444. Online ahead of print. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34565255/)
+
