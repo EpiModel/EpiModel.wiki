@@ -90,13 +90,13 @@
 
 46. Bhavani DSD, Rani DTS, Rapolu T, Nutakki B. A Time-Dependent SEIRD Model for Forecasting the COVID-19 Transmission Dynamics. _medRxiv._ 2020; DOI: 10.1101/2020.05.29.20113571. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.05.29.20113571v1)
 
-47. Churches T, Jorm L. “COVOID”: A flexible, freely available stochastic individual contact model for exploring COVID-19 intervention and control strategies. _JMIR Public Health Surveill._ 2020; Published Ahead of Print. DOI: 10.2196/18965. [[LINK]](https://preprints.jmir.org/preprint/18965/accepted)
+47. Churches T, Jorm L. “COVOID”: A flexible, freely available stochastic individual contact model for exploring COVID-19 intervention and control strategies. _JMIR Public Health Surveill._ 2020; 6(3): e18965. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32568729/)
 
 48. Lopman B, Liu CY, Le Guillou A, Handel A, Lash TL, Isakov AP, et al. A modeling study to inform screening and testing interventions for the control of SARS-CoV-2 on university campuses. _Scientific Reports._ 2021 Mar 15;11(1):5900. [[LINK]](https://www.nature.com/articles/s41598-021-85252-z)
 
 49. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2021; 68(3): 488-496. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32798099/)
 
-50. López-Abente J, Valor-Suarez C, López-Abente G. Massive application of the SARS-CoV-2 diagnostic test. Simulation of its effect on the evolution of the epidemic in Spain. _Epidemiology & Infection._ 2020: Published online undefined/ed:1-12. DOI: 10.1017/S0950268820002289. [[LINK]](https://www.cambridge.org/core/journals/epidemiology-and-infection/article/massive-application-of-the-sarscov2-diagnostic-test-simulation-of-its-effect-on-the-evolution-of-the-epidemic-in-spain/0070788CB43152A75C0EA1767761657C)
+50. López-Abente J, Valor-Suarez C, López-Abente G. Massive application of the SARS-CoV-2 diagnostic test: Simulation of its effect on the evolution of the epidemic in Spain. _Epidemiology & Infection._ 2020; 148: e233. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32988429/)
  
 51. DeFries R, Agarwala M, Baquie S, et al. Post-lockdown spread of COVID-19 from cities to vulnerable forest-fringe villages in central India. _Current Science._ 2020; 119(1):52-58. DOI: 10.18520/cs/v119/i1/52-58. [[LINK]](https://www.currentscience.ac.in/Volumes/119/01/0052.pdf)
 
@@ -104,7 +104,7 @@
 
 53. Jenness SM, Le Guillou A, Chandra C, Mann L, Sanchez T, Westreich D, Marcus JL. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. _Journal of Infectious Diseases._ 2021; 223(6): 1019–28. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33507308/)
 
-54. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. HIV and Sexually Transmitted Infection Epidemic Potential of Networks of Men Who Have Sex with Men in Two Cities. _Epidemiology._ 2021 Jun 7; [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34172692/)
+54. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. HIV and Sexually Transmitted Infection Epidemic Potential of Networks of Men Who Have Sex with Men in Two Cities. _Epidemiology._ 2021; [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34172692/)
 
 55. Adeiza SS, Shuaibu Bello A, Shuaibu MG, Abdulraheem U. COVID -19 in a Nigerian University: Modelling the Spread of SARS-CoV-2 on an Average University Campus. _Social Science Research Network._ 2020; DOI: 10.2139/ssrn.3701542. [[LINK]](https://papers.ssrn.com/abstract=3701542) 
 
@@ -116,7 +116,7 @@
 
 59. Ogunbiyi N, Basukoski A, Chaussalet T. Investigating the Diffusion of Workload-Induced Stress—A Simulation Approach. _Information._ 2020; DOI: 10.3390/info12010011. [[LINK]](https://www.mdpi.com/2078-2489/12/1/11)
 
-60. Stansfield SE, Herbeck JT, Gottlieb GS, Abernethy NF, Murphy JT, Mittler JE, et al. Test-and-Treat Coverage and HIV Virulence Evolution among Men who have Sex with Men. _Virus Evolution._ 2021; DOI: 10.1093/ve/veab011 [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33633867/)
+60. Stansfield SE, Herbeck JT, Gottlieb GS, Abernethy NF, Murphy JT, Mittler JE, Goodreau SM. Test-and-Treat Coverage and HIV Virulence Evolution among Men who have Sex with Men. _Virus Evolution._ 2021; 7(1): veab011. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33633867/)
 
 61. Lee HS, Thakur KK, Pham-Thanh L, Dao TD, Bui AN, Bui VN, et al. A stochastic network-based model to simulate farm-level transmission of African swine fever virus in Vietnam. _PLoS One._ 2021; DOI: 10.1371/journal.pone.0247770. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33657173/)
 
@@ -124,15 +124,17 @@
 
 63. Bhattacharyya R, Banerjee S, Mohammed S, Baladandayuthapani V. Network-based Modeling of COVID-19 Dynamics: Early Pandemic Spread in India. _medRxiv._ 2021 Mar 20;2021.03.16.21253772. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.16.21253772v1)
 
-64. Peebles K, Mittler JE, Goodreau SM, Murphy JT, Reid MC, Abernethy N, et al. Risk compensation after HIV-1 vaccination may accelerate viral adaptation and reduce cost-effectiveness: a modeling study. _Sci Rep._ 2021 Mar 24;11(1):6798. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33762616/)
+64. Peebles K, Mittler JE, Goodreau SM, Murphy JT, Reid MC, Abernethy N, et al. Risk compensation after HIV-1 vaccination may accelerate viral adaptation and reduce cost-effectiveness: a modeling study. _Sci Rep._ 2021; 11(1): 6798. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33762616/)
 
 65. Lovick S, Dite GS, Allman R. The health effects in the US of quarantine policies based on predicted individual risk of severe COVID-19 outcomes. _medRxiv._ 2021 Mar 26;2021.03.21.21254065. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.21.21254065v1)
 
 66. Kauk J, Kreysa H, Schweinberger SR. Understanding and countering the spread of conspiracy theories in social networks: Evidence from epidemiological models of Twitter data. _SocArXiv._ 2021. [[LINK]](https://osf.io/preprints/socarxiv/4jxu2/)
 
-67. Katz DA, Hamilton DT, Rosenthal EM, Wang LY, Dunville RL, Aslam M, et al. Effects of condom use on HIV transmission among adolescent sexual minority males in the United States: a mixed epidemiology and epidemic modeling study. _Sex Transm Dis._ 2021. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34091584/)
+67. Jenness SM, Knowlton G, Smith DK, Marcus JL, Anderson EJ, Siegler AJ, Jones J, Sullivan PS, Enns E. A Decision Analytics Model to Optimize Investment in Interventions Targeting the HIV PrEP Cascade of Care. AIDS. 2021; 35(9): 1479–89. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33831910/)
 
-68. Hu Y, Guo J, Li G, Lu X, Li X, Zhang Y, et al. Role of efficient testing and contact tracing in mitigating the COVID-19 pandemic: a network modeling study. _BMJ Open._ 2021 Jul 7;11(7):e045886. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34233974/)
+68. Katz DA, Hamilton DT, Rosenthal EM, Wang LY, Dunville RL, Aslam M, Barrios LC, Zlotorzynska M, Sanchez TH, Sullivan PS, Rosenberg ES, Goodreau SM. Effects of condom use on HIV transmission among adolescent sexual minority males in the United States: a mixed epidemiology and epidemic modeling study. _Sex Transm Dis._ 2021. doi: 10.1097/OLQ.0000000000001485. Online ahead of print. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34091584/)
 
-69. Wheatley MM, Knowlton G, Kao SY, Jenness SM, Enns E. Cost-Effectiveness of Interventions to Improve HIV Pre-Exposure Prophylaxis Initiation, Adherence, and Persistence among Men Who Have Sex with Men. _medRxiv._ 2021. [[LINK]](https://doi.org/10.1101/2021.07.22.21260930)
+69. Hu Y, Guo J, Li G, Lu X, Li X, Zhang Y, et al. Role of efficient testing and contact tracing in mitigating the COVID-19 pandemic: a network modeling study. _BMJ Open._ 2021 Jul 7;11(7):e045886. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34233974/)
+
+70. Wheatley MM, Knowlton G, Kao SY, Jenness SM, Enns E. Cost-Effectiveness of Interventions to Improve HIV Pre-Exposure Prophylaxis Initiation, Adherence, and Persistence among Men Who Have Sex with Men. _medRxiv._ 2021. [[LINK]](https://doi.org/10.1101/2021.07.22.21260930)
 
