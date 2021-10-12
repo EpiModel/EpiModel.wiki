@@ -94,7 +94,7 @@
 
 48. Lopman B, Liu CY, Le Guillou A, Handel A, Lash TL, Isakov AP, et al. A modeling study to inform screening and testing interventions for the control of SARS-CoV-2 on university campuses. _Scientific Reports._ 2021 Mar 15;11(1):5900. [[LINK]](https://www.nature.com/articles/s41598-021-85252-z)
 
-49. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2020; DOI: 10.1016/j.jadohealth.2020.06.041. [[LINK]](https://www.sciencedirect.com/science/article/pii/S1054139X20303748)
+49. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2021; 68(3): 488-496. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32798099/)
 
 50. López-Abente J, Valor-Suarez C, López-Abente G. Massive application of the SARS-CoV-2 diagnostic test. Simulation of its effect on the evolution of the epidemic in Spain. _Epidemiology & Infection._ 2020: Published online undefined/ed:1-12. DOI: 10.1017/S0950268820002289. [[LINK]](https://www.cambridge.org/core/journals/epidemiology-and-infection/article/massive-application-of-the-sarscov2-diagnostic-test-simulation-of-its-effect-on-the-evolution-of-the-epidemic-in-spain/0070788CB43152A75C0EA1767761657C)
  
