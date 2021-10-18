@@ -140,3 +140,4 @@
 
 71. Tran NK, Goldstein ND, Welles SL. Countering the rise of syphilis: A role for doxycycline post-exposure prophylaxis? _Int J STD AIDS._ 2021. doi: 10.1177/09564624211042444. Online ahead of print. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34565255/)
 
+72. Earnest R, Rönn MM, Bellerose M, Menon-Johansson AS, Berruti AA, Chesson HW, Gift TL, Hsu KK, Testa C, Zhu L, Malyuta Y, Menzies NA, Salomon JA. Modeling the Cost-Effectiveness of Express Multisite Gonorrhea Screening Among Men Who Have Sex With Men in the United States. _Sex Transm Dis._ 2021; 48(11): 805-812.
