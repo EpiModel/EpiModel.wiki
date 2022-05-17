@@ -118,7 +118,7 @@
 
 60. Lee HS, Thakur KK, Pham-Thanh L, Dao TD, Bui AN, Bui VN, et al. A stochastic network-based model to simulate farm-level transmission of African swine fever virus in Vietnam. _PLoS One._ 2021; DOI: 10.1371/journal.pone.0247770. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33657173/)
 
-61. Le Guillou A, Buchbinder S, Scott H, Liu A, Havlir D, Scheer S, Jenness SM. Population Impact and Efficiency of Improvements to HIV PrEP Under Conditions of High ART Coverage among San Francisco Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndrome._ 2021; 88(4): 340 - 347. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34354011/)
+61. Le Guillou A, Buchbinder S, Scott H, Liu A, Havlir D, Scheer S, Jenness SM. Population Impact and Efficiency of Improvements to HIV PrEP Under Conditions of High ART Coverage among San Francisco Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndromes._ 2021; 88(4): 340 - 347. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34354011/)
 
 62. Bhattacharyya R, Banerjee S, Mohammed S, Baladandayuthapani V. Network-based Modeling of COVID-19 Dynamics: Early Pandemic Spread in India. _medRxiv._ 2021 Mar 20;2021.03.16.21253772. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.16.21253772v1)
 
@@ -136,7 +136,7 @@
 
 69. Hu Y, Guo J, Li G, Lu X, Li X, Zhang Y, et al. Role of efficient testing and contact tracing in mitigating the COVID-19 pandemic: a network modeling study. _BMJ Open._ 2021 Jul 7;11(7):e045886. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34233974/)
 
-70. Wheatley MM, Knowlton G, Kao SY, Jenness SM, Enns E. Cost-Effectiveness of Interventions to Improve HIV Pre-Exposure Prophylaxis Initiation, Adherence, and Persistence among Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndrome._ 2022; 90(1): 41-49. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/35090155/)
+70. Wheatley MM, Knowlton G, Kao SY, Jenness SM, Enns E. Cost-Effectiveness of Interventions to Improve HIV Pre-Exposure Prophylaxis Initiation, Adherence, and Persistence among Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndromes._ 2022; 90(1): 41-49. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/35090155/)
 
 71. Earnest R, Rönn MM, Bellerose M, Menon-Johansson AS, Berruti AA, Chesson HW, Gift TL, Hsu KK, Testa C, Zhu L, Malyuta Y, Menzies NA, Salomon JA. Modeling the Cost-Effectiveness of Express Multisite Gonorrhea Screening Among Men Who Have Sex With Men in the United States. _Sex Transm Dis._ 2021; 48(11): 805-812. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33993161/)
 
@@ -144,8 +144,8 @@
 
 73. Tran NK, Goldstein ND, Welles SL. Countering the rise of syphilis: A role for doxycycline post-exposure prophylaxis? _International Journal of STD & AIDS._ 2022; 33(1): 18-30. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34565255/)
 
-74. Sahnan D, Goel V, Masud S, Jain C, Goyal V, Chakraborty T. DiVA: A Scalable, Interactive and Customizable Visual Analytics Platform for Information Diffusion on Large Networks. _arXiv._ 2021; DOI: 10.48550/arXiv.2112.06267. [[LINK]] (https://arxiv.org/abs/2112.06267)
+74. Sahnan D, Goel V, Masud S, Jain C, Goyal V, Chakraborty T. DiVA: A Scalable, Interactive and Customizable Visual Analytics Platform for Information Diffusion on Large Networks. _arXiv._ 2021; DOI: 10.48550/arXiv.2112.06267. [[LINK]](https://arxiv.org/abs/2112.06267)
 
-75. AlJohani NI, Mutai K. Effect of non-pharmacological interventions on the COVID-19 epidemic in Saudi Arabia. _Epidemiology and Infection._ 2021; 149: e252. [[LINK]] (https://pubmed.ncbi.nlm.nih.gov/34839841/)
+75. AlJohani NI, Mutai K. Effect of non-pharmacological interventions on the COVID-19 epidemic in Saudi Arabia. _Epidemiology and Infection._ 2021; 149: e252. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34839841/)
 
-76. Zeng P. On the Transmission of COVID-19 and Its Prevention and Control Management. _Discrete Dynamics in Nature and Society._ 2021; DOI: 10.1155/2021/9629816. [[LINK]] (https://www.hindawi.com/journals/ddns/2021/9629816/)
+76. Zeng P. On the Transmission of COVID-19 and Its Prevention and Control Management. _Discrete Dynamics in Nature and Society._ 2021; DOI: 10.1155/2021/9629816. [[LINK]](https://www.hindawi.com/journals/ddns/2021/9629816/)
