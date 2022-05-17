@@ -118,7 +118,7 @@
 
 60. Lee HS, Thakur KK, Pham-Thanh L, Dao TD, Bui AN, Bui VN, et al. A stochastic network-based model to simulate farm-level transmission of African swine fever virus in Vietnam. _PLoS One._ 2021; DOI: 10.1371/journal.pone.0247770. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33657173/)
 
-61. Le Guillou A, Buchbinder S, Scott H, Liu A, Havlir D, Scheer S, Jenness SM. Population Impact and Efficiency of Improvements to HIV PrEP Under Conditions of High ART Coverage among San Francisco Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndrome._ 2021. Online ahead of print. DOI: 10.1097/QAI.0000000000002781. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34354011/)
+61. Le Guillou A, Buchbinder S, Scott H, Liu A, Havlir D, Scheer S, Jenness SM. Population Impact and Efficiency of Improvements to HIV PrEP Under Conditions of High ART Coverage among San Francisco Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndrome._ 2021; 88(4): 340 - 347. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34354011/)
 
 62. Bhattacharyya R, Banerjee S, Mohammed S, Baladandayuthapani V. Network-based Modeling of COVID-19 Dynamics: Early Pandemic Spread in India. _medRxiv._ 2021 Mar 20;2021.03.16.21253772. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.16.21253772v1)
 
@@ -126,20 +126,20 @@
 
 64. Lovick S, Dite GS, Allman R. The health effects in the US of quarantine policies based on predicted individual risk of severe COVID-19 outcomes. _medRxiv._ 2021 Mar 26;2021.03.21.21254065. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.21.21254065v1)
 
-65. Kauk J, Kreysa H, Schweinberger SR. Understanding and countering the spread of conspiracy theories in social networks: Evidence from epidemiological models of Twitter data. _SocArXiv._ 2021. [[LINK]](https://osf.io/preprints/socarxiv/4jxu2/)
+65. Kauk J, Kreysa H, Schweinberger SR. Understanding and countering the spread of conspiracy theories in social networks: Evidence from epidemiological models of Twitter data. _PLoS One._ 2021; 16(8): e0256179. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34383860/)
 
 66. Maloney KM, Driggers R, Sarkar S, Anderson EA, Malik AA, Jenness SM. Projected Impact of Concurrently Available Long-Acting Injectable and Daily-Oral HIV Pre-Exposure Prophylaxis. _Journal of Infectious Diseases._ 2021; 223(1): 72–82. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32882043/)
 
 67. Jenness SM, Knowlton G, Smith DK, Marcus JL, Anderson EJ, Siegler AJ, Jones J, Sullivan PS, Enns E. A Decision Analytics Model to Optimize Investment in Interventions Targeting the HIV PrEP Cascade of Care. _AIDS._ 2021; 35(9): 1479–89. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33831910/)
 
-68. Katz DA, Hamilton DT, Rosenthal EM, Wang LY, Dunville RL, Aslam M, Barrios LC, Zlotorzynska M, Sanchez TH, Sullivan PS, Rosenberg ES, Goodreau SM. Effects of condom use on HIV transmission among adolescent sexual minority males in the United States: a mixed epidemiology and epidemic modeling study. _Sex Transm Dis._ 2021. doi: 10.1097/OLQ.0000000000001485. Online ahead of print. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34091584/)
+68. Katz DA, Hamilton DT, Rosenthal EM, Wang LY, Dunville RL, Aslam M, Barrios LC, Zlotorzynska M, Sanchez TH, Sullivan PS, Rosenberg ES, Goodreau SM. Effects of Condom Use on Human Immunodeficiency Virus Transmission Among Adolescent Sexual Minority Males in the United States: A Mixed Epidemiology and Epidemic Modeling Study. _Sexually Transmitted Diseases._ 2021; 48(12): 973-980. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34091584/)
 
 69. Hu Y, Guo J, Li G, Lu X, Li X, Zhang Y, et al. Role of efficient testing and contact tracing in mitigating the COVID-19 pandemic: a network modeling study. _BMJ Open._ 2021 Jul 7;11(7):e045886. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34233974/)
 
-70. Wheatley MM, Knowlton G, Kao SY, Jenness SM, Enns E. Cost-Effectiveness of Interventions to Improve HIV Pre-Exposure Prophylaxis Initiation, Adherence, and Persistence among Men Who Have Sex with Men. _medRxiv._ 2021. [[LINK]](https://doi.org/10.1101/2021.07.22.21260930)
+70. Wheatley MM, Knowlton G, Kao SY, Jenness SM, Enns E. Cost-Effectiveness of Interventions to Improve HIV Pre-Exposure Prophylaxis Initiation, Adherence, and Persistence among Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndrome._ 2022; 90(1): 41-49. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/35090155/)
 
 71. Earnest R, Rönn MM, Bellerose M, Menon-Johansson AS, Berruti AA, Chesson HW, Gift TL, Hsu KK, Testa C, Zhu L, Malyuta Y, Menzies NA, Salomon JA. Modeling the Cost-Effectiveness of Express Multisite Gonorrhea Screening Among Men Who Have Sex With Men in the United States. _Sex Transm Dis._ 2021; 48(11): 805-812. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33993161/)
 
 72. Hamilton DT, Katz DA, Luo W, Stekler JD, Rosenberg ES, Sullivan PS, Goodreau SM, Cassels S. Effective strategies to promote HIV self-testing for men who have sex with men: Evidence from a mathematical model. _Epidemics._ 2021; 37: 100518. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34775299/)
 
-73. Tran NK, Goldstein ND, Welles SL. Countering the rise of syphilis: A role for doxycycline post-exposure prophylaxis? _Int J STD AIDS._ 2021. doi: 10.1177/09564624211042444. Online ahead of print. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34565255/)
+73. Tran NK, Goldstein ND, Welles SL. Countering the rise of syphilis: A role for doxycycline post-exposure prophylaxis? _International Journal of STD & AIDS._ 2022; 33(1): 18-30. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34565255/)
