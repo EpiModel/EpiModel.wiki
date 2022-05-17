@@ -143,3 +143,9 @@
 72. Hamilton DT, Katz DA, Luo W, Stekler JD, Rosenberg ES, Sullivan PS, Goodreau SM, Cassels S. Effective strategies to promote HIV self-testing for men who have sex with men: Evidence from a mathematical model. _Epidemics._ 2021; 37: 100518. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34775299/)
 
 73. Tran NK, Goldstein ND, Welles SL. Countering the rise of syphilis: A role for doxycycline post-exposure prophylaxis? _International Journal of STD & AIDS._ 2022; 33(1): 18-30. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34565255/)
+
+74. Sahnan D, Goel V, Masud S, Jain C, Goyal V, Chakraborty T. DiVA: A Scalable, Interactive and Customizable Visual Analytics Platform for Information Diffusion on Large Networks. _arXiv._ 2021; DOI: 10.48550/arXiv.2112.06267. [[LINK]] (https://arxiv.org/abs/2112.06267)
+
+75. AlJohani NI, Mutai K. Effect of non-pharmacological interventions on the COVID-19 epidemic in Saudi Arabia. _Epidemiology and Infection._ 2021; 149: e252. [[LINK]] (https://pubmed.ncbi.nlm.nih.gov/34839841/)
+
+76. Zeng P. On the Transmission of COVID-19 and Its Prevention and Control Management. _Discrete Dynamics in Nature and Society._ 2021; DOI: 10.1155/2021/9629816. [[LINK]] (https://www.hindawi.com/journals/ddns/2021/9629816/)
