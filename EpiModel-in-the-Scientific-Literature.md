@@ -153,3 +153,5 @@
 77. Jones J, Le Guillou A, Gift TL, Chesson H, Bernstein K, Delaney K, Lyles C, Berruit A, Sullivan PS, Jenness SM. Effect of Screening and Treatment for Gonorrhea and Chlamydia on HIV Incidence among Men who Have Sex with Men in the United States: A Modeling Analysis. _Sexually Transmitted Diseases._ Epub ahead of print. DOI: 10.1097/OLQ.0000000000001685. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/35921635/)
 
 78. Jenness SM, Le Guillou A, Lyles C, Bernstein KT, Krupinsky K, Enns EA, Sullivan PS, Delaney KP. The Role of HIV Partner Services in the Modern Biomedical HIV Prevention Era: A Network Modeling Study. _Pre-Print:_ DOI: 10.1101/2022.05.20.22275395. [[LINK]](https://doi.org/10.1101/2022.05.20.22275395)
+
+79. Nguyen D, Wakhare T, Jiao J, Myers K, Udiani O, Fefferman NH. Seasonality in multi-host disease systems. Ecological Modelling. 2022; 470:109973. [[LINK]]( https://doi.org/10.1016/j.ecolmodel.2022.109973)
