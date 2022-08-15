@@ -149,3 +149,7 @@
 75. AlJohani NI, Mutai K. Effect of non-pharmacological interventions on the COVID-19 epidemic in Saudi Arabia. _Epidemiology and Infection._ 2021; 149: e252. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34839841/)
 
 76. Zeng P. On the Transmission of COVID-19 and Its Prevention and Control Management. _Discrete Dynamics in Nature and Society._ 2021; DOI: 10.1155/2021/9629816. [[LINK]](https://www.hindawi.com/journals/ddns/2021/9629816/)
+
+77. Jones J, Le Guillou A, Gift TL, Chesson H, Bernstein K, Delaney K, Lyles C, Berruit A, Sullivan PS, Jenness SM. Effect of Screening and Treatment for Gonorrhea and Chlamydia on HIV Incidence among Men who Have Sex with Men in the United States: A Modeling Analysis. _Sexually Transmitted Diseases._ Epub ahead of print. DOI: 10.1097/OLQ.0000000000001685. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/35921635/)
+
+78. Jenness SM, Le Guillou A, Lyles C, Bernstein KT, Krupinsky K, Enns EA, Sullivan PS, Delaney KP. The Role of HIV Partner Services in the Modern Biomedical HIV Prevention Era: A Network Modeling Study. _Pre-Print:_ DOI: 10.1101/2022.05.20.22275395. [[LINK]](https://doi.org/10.1101/2022.05.20.22275395)
