@@ -158,4 +158,6 @@
 
 80. Goodreau SM, Stansfield SE, Mittler JE, Murphy JT, Abernethy NF, Gottlieb GS, Reid MC, Burke JC, Pollock ED, Herbeck JT. Why does age at HIV infection correlate with set point viral load? An evolutionary hypothesis. _Epidemics._ 2022; 41:100629. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36162386/)
 
-81. Spicknall IH, Pollock ED, Clay PA, Oster AM, Charniga K, Masters N, Nakazawa YJ, Rainisch G, Bundlapalli AV, Gift TL. Modeling the impact of sexual networks in the transmission of Monkeypox virus among gay, bisexual, and other men who have sex with men—United States, 2022. MMWR. Morbidity and Mortality Weekly Report. 2022;71. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36048619/)
+81. Spicknall IH, Pollock ED, Clay PA, Oster AM, Charniga K, Masters N, Nakazawa YJ, Rainisch G, Bundlapalli AV, Gift TL. Modeling the impact of sexual networks in the transmission of Monkeypox virus among gay, bisexual, and other men who have sex with men—United States, 2022. _MMWR: Morbidity and Mortality Weekly Report._ 2022;71. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36048619/)
+
+82. Higgins SS, Luna AH, Rabelo AM, Dos Santos RO, Ferreira VC. A structural method to assess the course of the SARS-CoV-2 pandemic in school environments. _Pan American Journal of Public Health._ 2022; 46:e117. [[LINK]](https://europepmc.org/article/med/36060203)
