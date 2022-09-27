@@ -112,7 +112,7 @@
 
 57. Jenness SM, Le Guillou A, Chandra C, Mann L, Sanchez T, Westreich D, Marcus JL. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. _Journal of Infectious Diseases._ 2021; 223(6): 1019–28. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33507308/)
 
-58. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. HIV and Sexually Transmitted Infection Epidemic Potential of Networks of Men Who Have Sex with Men in Two Cities. _Epidemiology._ 2021; [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34172692/)
+58. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. HIV and Sexually Transmitted Infection Epidemic Potential of Networks of Men Who Have Sex with Men in Two Cities. _Epidemiology._ 2021; 32(5):681-9. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34172692/)
 
 59. Stansfield SE, Herbeck JT, Gottlieb GS, Abernethy NF, Murphy JT, Mittler JE, Goodreau SM. Test-and-Treat Coverage and HIV Virulence Evolution among Men who have Sex with Men. _Virus Evolution._ 2021; 7(1): veab011. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33633867/)
 
