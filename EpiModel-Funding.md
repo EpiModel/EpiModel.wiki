@@ -5,6 +5,10 @@ The primary support for the development of these software tools and statistical 
 
 Our applied research projects using EpiModel have received funding from the NIH and Centers for Disease Control and Prevention (CDC):
 
+* [NIH R01 AI174862](https://reporter.nih.gov/project-details/10402179): Cabotegravir PrEP: Actionable Robust Evidence Translation into Practice (CABARET) (PI: Julia Marcus)
+* [NIH R01 DA055502](https://reporter.nih.gov/project-details/10402179): Leveraging Data Synthesis to Identify Optimal and Robust Strategies for HIV Elimination among Substance-Using MSM (PI: Patrick Janulis)
+* [NIH R01 MH128130](https://reporter.nih.gov/project-details/10402695): Sexually Transmitted Infection Responses and Recommendations Under PrEP (STIRRUP) (PI: Samuel Jenness)
+* [NIH R01 MH118973](https://reporter.nih.gov/project-details/10371882): Expedited Partner Therapy and the HIV Prevention Cascade Among MSM in Peru (PI: Jesse Clark)
 * [NIH R21 MH112449](https://projectreporter.nih.gov/project_info_description.cfm?aid=9271672): Modeling Antiretroviral-Based Prevention among MSM in the US (PI: Samuel Jenness)
 * [NIH R21 HD075662](https://projectreporter.nih.gov/project_info_description.cfm?aid=8601779): Using Sexual Network Transmission Models to Explain HIV Disparities Between Black and White MSM (PI: Steven Goodreau)
 * [NIH R01 AI108490](https://projectreporter.nih.gov/project_info_description.cfm?aid=9024415): Integrated Bio-Social Models for HIV Epidemiology (MPIs: Steven Goodreau, Joshua Herbeck, and John Mittler)
