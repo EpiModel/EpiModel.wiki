@@ -161,3 +161,5 @@
 81. Spicknall IH, Pollock ED, Clay PA, Oster AM, Charniga K, Masters N, Nakazawa YJ, Rainisch G, Bundlapalli AV, Gift TL. Modeling the impact of sexual networks in the transmission of Monkeypox virus among gay, bisexual, and other men who have sex with men—United States, 2022. _MMWR: Morbidity and Mortality Weekly Report._ 2022;71. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36048619/)
 
 82. Higgins SS, Luna AH, Rabelo AM, Dos Santos RO, Ferreira VC. A structural method to assess the course of the SARS-CoV-2 pandemic in school environments. _Pan American Journal of Public Health._ 2022; 46:e117. [[LINK]](https://europepmc.org/article/med/36060203)
+
+83. Man I, Georges D, de Carvalho TM, Saraswati LR, Bhandari P, Kataria I, Siddiqui M, Muwonge R, Lucas E, Berkhof J, Sankaranarayanan R, Bogaards JA, Basu P, Baussano I. Evidence-based impact projections of single-dose human papillomavirus vaccination in India: a modelling study. _Lancet Oncol._ 2022; S1470-2045(22)00543-5.  doi: 10.1016/S1470-2045(22)00543-5. Online ahead of print. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36174583/)
