@@ -163,3 +163,17 @@
 82. Higgins SS, Luna AH, Rabelo AM, Dos Santos RO, Ferreira VC. A structural method to assess the course of the SARS-CoV-2 pandemic in school environments. _Pan American Journal of Public Health._ 2022; 46:e117. [[LINK]](https://europepmc.org/article/med/36060203)
 
 83. Man I, Georges D, de Carvalho TM, Saraswati LR, Bhandari P, Kataria I, Siddiqui M, Muwonge R, Lucas E, Berkhof J, Sankaranarayanan R, Bogaards JA, Basu P, Baussano I. Evidence-based impact projections of single-dose human papillomavirus vaccination in India: a modelling study. _Lancet Oncol._ 2022; S1470-2045(22)00543-5.  doi: 10.1016/S1470-2045(22)00543-5. Online ahead of print. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36174583/)
+
+84. Scatá M, La Corte A. A Complex Insight for Quality of Service Based on Spreading Dynamics and Multilayer Networks in a 6G Scenario. _Mathematics._ 2023; 11(2): 423. [[LINK]](https://doi.org/10.3390/math11020423)
+
+85. Jones J, Jenness SM, Le Guillou A, Sullivan PS, Gift TL, Delaney KP, Chesson H. Estimated Number of Incident HIV Infections in Men Who Have Sex With Men Attributable to Gonorrhea and Chlamydia, Per Gonococcal or Chlamydial Infection, in the United States. _Sexually Transmitted Diseases._ 2023; 50(2): 83-85. [[LINK]](https://doi.org/10.1097/olq.0000000000001724)
+
+86. Moug K, Shen S. The Costs of Overcrowding (and Release): Strategic Discharges for Isolated Facilities During Epidemiological Outbreaks. _Social Science Research Network._ 2023; DOI: 10.2139/ssrn.4340528. [[LINK]](http://dx.doi.org/10.2139/ssrn.4340528)
+
+87. de Carvalho TM, Man I, Georges D, Saraswati LR, Bhandari P, Kataria I, Siddiqui M, Muwonge R, Lucas E, Sankaranarayanan R, Basu P, Berkhof J, Bogaards JA, Baussano I. Health and economic effects of introducing single-dose human papillomavirus vaccination in India. _medRxiv._ 2023; DOI: 10.1101/2023.04.14.23288563. [[LINK]](https://doi.org/10.1101/2023.04.14.23288563)
+
+88. Hamilton DT, Hoover KW, Smith DK, Delaney KP, Wang LY, Li J, Hoyte T, Jenness SM, Goodreau SM. Achieving the "Ending the HIV Epidemic in the U.S." incidence reduction goals among at-risk populations in the South. _BMC Public Health._ 2023; 23(1): 716. [[LINK]](https://doi.org/10.1186/s12889-023-15563-5)
+
+89. Hamilton DT, Agutu C, Sirengo M, Chege W, Goodreau SM, Elder A, Sanders EJ, Graham SM. Modeling the impact of different PrEP targeting strategies combined with a clinic-based HIV-1 nucleic acid testing intervention in Kenya. _Epidemics._ 2023; 44:100696. doi: 10.1016/j.epidem.2023.100696. Online ahead of print. [[LINK]](https://doi.org/10.1016/j.epidem.2023.100696)
+
+90. Lu Y, Zheng Z, Tian K, Zhang Y. A novel agent model of heterogeneous risk based on temporal interaction network for stock price simulation. _Physica A: Statistical Mechanics and its Applications._ 2023; DOI: 10.1016/j.physa.2023.128981. [[LINK]](https://doi.org/10.1016/j.physa.2023.128981)
