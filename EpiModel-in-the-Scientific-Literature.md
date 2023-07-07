@@ -78,7 +78,7 @@
 
 40. Bhutta ZA, Harari O, Park JJ, et al. Evaluation of effects of public health interventions on COVID-19 transmission for Pakistan: A mathematical simulation study. _medRxiv._ 2020; DOI: 10.1101/2020.04.30.20086447. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.30.20086447v1)
 
-41. Earnest R, Rönn MM, Bellerose M, Gift TL, Berruti AA, Hsu KK, Testa C, Zhu L, Malyuta Y, Menzies NA, Salomon JA. Population-level Benefits of Extragenital Gonorrhea Screening Among Men Who Have Sex With Men: An Exploratory Modeling Analysis. _Sexually Transmitted Diseases._ 2020; 2020; 47(7): 484-490. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32355108/)
+41. Earnest R, Rönn MM, Bellerose M, Gift TL, Berruti AA, Hsu KK, Testa C, Zhu L, Malyuta Y, Menzies NA, Salomon JA. Population-level Benefits of Extragenital Gonorrhea Screening Among Men Who Have Sex With Men: An Exploratory Modeling Analysis. _Sexually Transmitted Diseases._ 2020; 47(7): 484-490. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32355108/)
 
 42. Nguemdjo UK, Meno F, Dongfack A, Ventelou B. Simulating the progression of the COVID-19 disease in Cameroon using SIR models. _PLOS ONE._ 2020; DOI: 10.1371/journal.pone.0237832. [[LINK]](https://doi.org/10.1371/journal.pone.0237832)
 
@@ -104,76 +104,86 @@
 
 53. Ogunbiyi N, Basukoski A, Chaussalet T. Investigating the Diffusion of Workload-Induced Stress—A Simulation Approach. _Information._ 2020; DOI: 10.3390/info12010011. [[LINK]](https://www.mdpi.com/2078-2489/12/1/11)
 
-54. Lopman B, Liu CY, Le Guillou A, Handel A, Lash TL, Isakov AP, et al. A modeling study to inform screening and testing interventions for the control of SARS-CoV-2 on university campuses. _Scientific Reports._ 2021 Mar 15;11(1):5900. [[LINK]](https://www.nature.com/articles/s41598-021-85252-z)
+54. Gonçalves JNC, Rodrigues HS, Monteiro MTM. Preventing Computer Virus Prevalence using Epidemiological Modeling and Optimal Control. _Discontinuity, Nonlinearity, and Complexity._ 2020; 9(2): 187-197. [[LINK]](https://www.lhscientificpublishing.com/Journals/articles/DOI-10.5890-DNC.2020.06.002.aspx)
 
-55. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2021; 68(3): 488-496. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32798099/)
+55. Lopman B, Liu CY, Le Guillou A, Handel A, Lash TL, Isakov AP, et al. A modeling study to inform screening and testing interventions for the control of SARS-CoV-2 on university campuses. _Scientific Reports._ 2021 Mar 15;11(1):5900. [[LINK]](https://www.nature.com/articles/s41598-021-85252-z)
 
-56. Jenness SM, Willebrand KS, Malik AA, Lopman BA, Omer S. Dynamic Network Strategies for SARS-CoV-2 Control on a Cruise Ship. _Epidemics._ 2021; 37: 100488. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34438256/)
+56. Hamilton DT, Rosenberg ES, Sullivan PS, et al. Modeling the Impact of PrEP Programs for Adolescent Sexual Minority Males Based on Empirical Estimates for the PrEP Continuum of Care. _Journal of Adolescent Health._ 2021; 68(3): 488-496. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32798099/)
 
-57. Jenness SM, Le Guillou A, Chandra C, Mann L, Sanchez T, Westreich D, Marcus JL. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. _Journal of Infectious Diseases._ 2021; 223(6): 1019–28. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33507308/)
+57. Jenness SM, Willebrand KS, Malik AA, Lopman BA, Omer S. Dynamic Network Strategies for SARS-CoV-2 Control on a Cruise Ship. _Epidemics._ 2021; 37: 100488. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34438256/)
 
-58. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. HIV and Sexually Transmitted Infection Epidemic Potential of Networks of Men Who Have Sex with Men in Two Cities. _Epidemiology._ 2021; 32(5):681-9. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34172692/)
+58. Jenness SM, Le Guillou A, Chandra C, Mann L, Sanchez T, Westreich D, Marcus JL. Projected HIV and Bacterial STI Incidence Following COVID-Related Sexual Distancing and Clinical Service Interruption. _Journal of Infectious Diseases._ 2021; 223(6): 1019–28. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33507308/)
 
-59. Stansfield SE, Herbeck JT, Gottlieb GS, Abernethy NF, Murphy JT, Mittler JE, Goodreau SM. Test-and-Treat Coverage and HIV Virulence Evolution among Men who have Sex with Men. _Virus Evolution._ 2021; 7(1): veab011. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33633867/)
+59. Anderson EJ, Weiss KM, Morris MM, Sanchez TH, Prasad P, Jenness SM. HIV and Sexually Transmitted Infection Epidemic Potential of Networks of Men Who Have Sex with Men in Two Cities. _Epidemiology._ 2021; 32(5):681-9. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34172692/)
 
-60. Lee HS, Thakur KK, Pham-Thanh L, Dao TD, Bui AN, Bui VN, et al. A stochastic network-based model to simulate farm-level transmission of African swine fever virus in Vietnam. _PLoS One._ 2021; DOI: 10.1371/journal.pone.0247770. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33657173/)
+60. Stansfield SE, Herbeck JT, Gottlieb GS, Abernethy NF, Murphy JT, Mittler JE, Goodreau SM. Test-and-Treat Coverage and HIV Virulence Evolution among Men who have Sex with Men. _Virus Evolution._ 2021; 7(1): veab011. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33633867/)
 
-61. Le Guillou A, Buchbinder S, Scott H, Liu A, Havlir D, Scheer S, Jenness SM. Population Impact and Efficiency of Improvements to HIV PrEP Under Conditions of High ART Coverage among San Francisco Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndromes._ 2021; 88(4): 340 - 347. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34354011/)
+61. Lee HS, Thakur KK, Pham-Thanh L, Dao TD, Bui AN, Bui VN, et al. A stochastic network-based model to simulate farm-level transmission of African swine fever virus in Vietnam. _PLoS One._ 2021; DOI: 10.1371/journal.pone.0247770. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33657173/)
 
-62. Bhattacharyya R, Banerjee S, Mohammed S, Baladandayuthapani V. Network-based Modeling of COVID-19 Dynamics: Early Pandemic Spread in India. _medRxiv._ 2021 Mar 20;2021.03.16.21253772. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.16.21253772v1)
+62. Le Guillou A, Buchbinder S, Scott H, Liu A, Havlir D, Scheer S, Jenness SM. Population Impact and Efficiency of Improvements to HIV PrEP Under Conditions of High ART Coverage among San Francisco Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndromes._ 2021; 88(4): 340 - 347. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34354011/)
 
-63. Peebles K, Mittler JE, Goodreau SM, Murphy JT, Reid MC, Abernethy N, et al. Risk compensation after HIV-1 vaccination may accelerate viral adaptation and reduce cost-effectiveness: a modeling study. _Sci Rep._ 2021; 11(1): 6798. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33762616/)
+63. Bhattacharyya R, Banerjee S, Mohammed S, Baladandayuthapani V. Network-based Modeling of COVID-19 Dynamics: Early Pandemic Spread in India. _medRxiv._ 2021 Mar 20;2021.03.16.21253772. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.16.21253772v1)
 
-64. Lovick S, Dite GS, Allman R. The health effects in the US of quarantine policies based on predicted individual risk of severe COVID-19 outcomes. _medRxiv._ 2021 Mar 26;2021.03.21.21254065. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.21.21254065v1)
+64. Peebles K, Mittler JE, Goodreau SM, Murphy JT, Reid MC, Abernethy N, et al. Risk compensation after HIV-1 vaccination may accelerate viral adaptation and reduce cost-effectiveness: a modeling study. _Sci Rep._ 2021; 11(1): 6798. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33762616/)
 
-65. Kauk J, Kreysa H, Schweinberger SR. Understanding and countering the spread of conspiracy theories in social networks: Evidence from epidemiological models of Twitter data. _PLoS One._ 2021; 16(8): e0256179. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34383860/)
+65. Lovick S, Dite GS, Allman R. The health effects in the US of quarantine policies based on predicted individual risk of severe COVID-19 outcomes. _medRxiv._ 2021 Mar 26;2021.03.21.21254065. [[LINK]](https://www.medrxiv.org/content/10.1101/2021.03.21.21254065v1)
 
-66. Maloney KM, Driggers R, Sarkar S, Anderson EA, Malik AA, Jenness SM. Projected Impact of Concurrently Available Long-Acting Injectable and Daily-Oral HIV Pre-Exposure Prophylaxis. _Journal of Infectious Diseases._ 2021; 223(1): 72–82. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32882043/)
+66. Kauk J, Kreysa H, Schweinberger SR. Understanding and countering the spread of conspiracy theories in social networks: Evidence from epidemiological models of Twitter data. _PLoS One._ 2021; 16(8): e0256179. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34383860/)
 
-67. Jenness SM, Knowlton G, Smith DK, Marcus JL, Anderson EJ, Siegler AJ, Jones J, Sullivan PS, Enns E. A Decision Analytics Model to Optimize Investment in Interventions Targeting the HIV PrEP Cascade of Care. _AIDS._ 2021; 35(9): 1479–89. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33831910/)
+67. Maloney KM, Driggers R, Sarkar S, Anderson EA, Malik AA, Jenness SM. Projected Impact of Concurrently Available Long-Acting Injectable and Daily-Oral HIV Pre-Exposure Prophylaxis. _Journal of Infectious Diseases._ 2021; 223(1): 72–82. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32882043/)
 
-68. Katz DA, Hamilton DT, Rosenthal EM, Wang LY, Dunville RL, Aslam M, Barrios LC, Zlotorzynska M, Sanchez TH, Sullivan PS, Rosenberg ES, Goodreau SM. Effects of Condom Use on Human Immunodeficiency Virus Transmission Among Adolescent Sexual Minority Males in the United States: A Mixed Epidemiology and Epidemic Modeling Study. _Sexually Transmitted Diseases._ 2021; 48(12): 973-980. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34091584/)
+68. Jenness SM, Knowlton G, Smith DK, Marcus JL, Anderson EJ, Siegler AJ, Jones J, Sullivan PS, Enns E. A Decision Analytics Model to Optimize Investment in Interventions Targeting the HIV PrEP Cascade of Care. _AIDS._ 2021; 35(9): 1479–89. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33831910/)
 
-69. Hu Y, Guo J, Li G, Lu X, Li X, Zhang Y, et al. Role of efficient testing and contact tracing in mitigating the COVID-19 pandemic: a network modeling study. _BMJ Open._ 2021 Jul 7;11(7):e045886. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34233974/)
+69. Katz DA, Hamilton DT, Rosenthal EM, Wang LY, Dunville RL, Aslam M, Barrios LC, Zlotorzynska M, Sanchez TH, Sullivan PS, Rosenberg ES, Goodreau SM. Effects of Condom Use on Human Immunodeficiency Virus Transmission Among Adolescent Sexual Minority Males in the United States: A Mixed Epidemiology and Epidemic Modeling Study. _Sexually Transmitted Diseases._ 2021; 48(12): 973-980. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34091584/)
 
-70. Wheatley MM, Knowlton G, Kao SY, Jenness SM, Enns E. Cost-Effectiveness of Interventions to Improve HIV Pre-Exposure Prophylaxis Initiation, Adherence, and Persistence among Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndromes._ 2022; 90(1): 41-49. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/35090155/)
+70. Hu Y, Guo J, Li G, Lu X, Li X, Zhang Y, et al. Role of efficient testing and contact tracing in mitigating the COVID-19 pandemic: a network modeling study. _BMJ Open._ 2021 Jul 7;11(7):e045886. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34233974/)
 
 71. Earnest R, Rönn MM, Bellerose M, Menon-Johansson AS, Berruti AA, Chesson HW, Gift TL, Hsu KK, Testa C, Zhu L, Malyuta Y, Menzies NA, Salomon JA. Modeling the Cost-Effectiveness of Express Multisite Gonorrhea Screening Among Men Who Have Sex With Men in the United States. _Sex Transm Dis._ 2021; 48(11): 805-812. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/33993161/)
 
 72. Hamilton DT, Katz DA, Luo W, Stekler JD, Rosenberg ES, Sullivan PS, Goodreau SM, Cassels S. Effective strategies to promote HIV self-testing for men who have sex with men: Evidence from a mathematical model. _Epidemics._ 2021; 37: 100518. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34775299/)
 
-73. Tran NK, Goldstein ND, Welles SL. Countering the rise of syphilis: A role for doxycycline post-exposure prophylaxis? _International Journal of STD & AIDS._ 2022; 33(1): 18-30. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34565255/)
+73. Sahnan D, Goel V, Masud S, Jain C, Goyal V, Chakraborty T. DiVA: A Scalable, Interactive and Customizable Visual Analytics Platform for Information Diffusion on Large Networks. _arXiv._ 2021; DOI: 10.48550/arXiv.2112.06267. [[LINK]](https://arxiv.org/abs/2112.06267)
 
-74. Sahnan D, Goel V, Masud S, Jain C, Goyal V, Chakraborty T. DiVA: A Scalable, Interactive and Customizable Visual Analytics Platform for Information Diffusion on Large Networks. _arXiv._ 2021; DOI: 10.48550/arXiv.2112.06267. [[LINK]](https://arxiv.org/abs/2112.06267)
+74. AlJohani NI, Mutai K. Effect of non-pharmacological interventions on the COVID-19 epidemic in Saudi Arabia. _Epidemiology and Infection._ 2021; 149: e252. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34839841/)
 
-75. AlJohani NI, Mutai K. Effect of non-pharmacological interventions on the COVID-19 epidemic in Saudi Arabia. _Epidemiology and Infection._ 2021; 149: e252. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34839841/)
+75. Zeng P. On the Transmission of COVID-19 and Its Prevention and Control Management. _Discrete Dynamics in Nature and Society._ 2021; DOI: 10.1155/2021/9629816. [[LINK]](https://www.hindawi.com/journals/ddns/2021/9629816/)
 
-76. Zeng P. On the Transmission of COVID-19 and Its Prevention and Control Management. _Discrete Dynamics in Nature and Society._ 2021; DOI: 10.1155/2021/9629816. [[LINK]](https://www.hindawi.com/journals/ddns/2021/9629816/)
+76. Chesson HW, Song R, Bingham A, Farnham PG. The Estimated Number and Lifetime Medical Cost of HIV Infections Attributable to Sexually Transmitted Infections Acquired in the United States in 2018: A Compilation of Published Modeling Results. _Sexually Transmitted Diseases._ 2021; 48(4): 292-298. [[LINK]](https://doi.org/10.1097/olq.0000000000001358)
 
-77. Jones J, Le Guillou A, Gift TL, Chesson H, Bernstein K, Delaney K, Lyles C, Berruit A, Sullivan PS, Jenness SM. Effect of Screening and Treatment for Gonorrhea and Chlamydia on HIV Incidence among Men who Have Sex with Men in the United States: A Modeling Analysis. _Sexually Transmitted Diseases._ 2022; 49(10): 663–668. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/35921635/)
+77. Wheatley MM, Knowlton G, Kao SY, Jenness SM, Enns E. Cost-Effectiveness of Interventions to Improve HIV Pre-Exposure Prophylaxis Initiation, Adherence, and Persistence among Men Who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndromes._ 2022; 90(1): 41-49. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/35090155/)
 
-78. Jenness SM, Le Guillou A, Lyles C, Bernstein KT, Krupinsky K, Enns EA, Sullivan PS, Delaney KP. The Role of HIV Partner Services in the Modern Biomedical HIV Prevention Era: A Network Modeling Study. _Pre-Print:_ DOI: 10.1101/2022.05.20.22275395. [[LINK]](https://doi.org/10.1101/2022.05.20.22275395)
+78. Tran NK, Goldstein ND, Welles SL. Countering the rise of syphilis: A role for doxycycline post-exposure prophylaxis? _International Journal of STD & AIDS._ 2022; 33(1): 18-30. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/34565255/)
 
-79. Nguyen D, Wakhare T, Jiao J, Myers K, Udiani O, Fefferman NH. Seasonality in multi-host disease systems. _Ecological Modelling._ 2022; 470:109973. [[LINK]]( https://doi.org/10.1016/j.ecolmodel.2022.109973)
+79. Jones J, Le Guillou A, Gift TL, Chesson H, Bernstein K, Delaney K, Lyles C, Berruit A, Sullivan PS, Jenness SM. Effect of Screening and Treatment for Gonorrhea and Chlamydia on HIV Incidence among Men who Have Sex with Men in the United States: A Modeling Analysis. _Sexually Transmitted Diseases._ 2022; 49(10): 663–668. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/35921635/)
 
-80. Goodreau SM, Stansfield SE, Mittler JE, Murphy JT, Abernethy NF, Gottlieb GS, Reid MC, Burke JC, Pollock ED, Herbeck JT. Why does age at HIV infection correlate with set point viral load? An evolutionary hypothesis. _Epidemics._ 2022; 41:100629. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36162386/)
+80. Jenness SM, Le Guillou A, Lyles C, Bernstein KT, Krupinsky K, Enns EA, Sullivan PS, Delaney KP. The Role of HIV Partner Services in the Modern Biomedical HIV Prevention Era: A Network Modeling Study. _Pre-Print:_ DOI: 10.1101/2022.05.20.22275395. [[LINK]](https://doi.org/10.1101/2022.05.20.22275395)
 
-81. Spicknall IH, Pollock ED, Clay PA, Oster AM, Charniga K, Masters N, Nakazawa YJ, Rainisch G, Bundlapalli AV, Gift TL. Modeling the impact of sexual networks in the transmission of Monkeypox virus among gay, bisexual, and other men who have sex with men—United States, 2022. _MMWR: Morbidity and Mortality Weekly Report._ 2022;71. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36048619/)
+81. Nguyen D, Wakhare T, Jiao J, Myers K, Udiani O, Fefferman NH. Seasonality in multi-host disease systems. _Ecological Modelling._ 2022; 470:109973. [[LINK]]( https://doi.org/10.1016/j.ecolmodel.2022.109973)
 
-82. Higgins SS, Luna AH, Rabelo AM, Dos Santos RO, Ferreira VC. A structural method to assess the course of the SARS-CoV-2 pandemic in school environments. _Pan American Journal of Public Health._ 2022; 46:e117. [[LINK]](https://europepmc.org/article/med/36060203)
+82. Goodreau SM, Stansfield SE, Mittler JE, Murphy JT, Abernethy NF, Gottlieb GS, Reid MC, Burke JC, Pollock ED, Herbeck JT. Why does age at HIV infection correlate with set point viral load? An evolutionary hypothesis. _Epidemics._ 2022; 41:100629. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36162386/)
 
-83. Man I, Georges D, de Carvalho TM, Saraswati LR, Bhandari P, Kataria I, Siddiqui M, Muwonge R, Lucas E, Berkhof J, Sankaranarayanan R, Bogaards JA, Basu P, Baussano I. Evidence-based impact projections of single-dose human papillomavirus vaccination in India: a modelling study. _Lancet Oncol._ 2022; S1470-2045(22)00543-5.  doi: 10.1016/S1470-2045(22)00543-5. Online ahead of print. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36174583/)
+83. Spicknall IH, Pollock ED, Clay PA, Oster AM, Charniga K, Masters N, Nakazawa YJ, Rainisch G, Bundlapalli AV, Gift TL. Modeling the impact of sexual networks in the transmission of Monkeypox virus among gay, bisexual, and other men who have sex with men—United States, 2022. _MMWR: Morbidity and Mortality Weekly Report._ 2022; 71. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36048619/)
 
-84. Scatá M, La Corte A. A Complex Insight for Quality of Service Based on Spreading Dynamics and Multilayer Networks in a 6G Scenario. _Mathematics._ 2023; 11(2): 423. [[LINK]](https://doi.org/10.3390/math11020423)
+84. Higgins SS, Luna AH, Rabelo AM, Dos Santos RO, Ferreira VC. A structural method to assess the course of the SARS-CoV-2 pandemic in school environments. _Pan American Journal of Public Health._ 2022; 46:e117. [[LINK]](https://europepmc.org/article/med/36060203)
 
-85. Jones J, Jenness SM, Le Guillou A, Sullivan PS, Gift TL, Delaney KP, Chesson H. Estimated Number of Incident HIV Infections in Men Who Have Sex With Men Attributable to Gonorrhea and Chlamydia, Per Gonococcal or Chlamydial Infection, in the United States. _Sexually Transmitted Diseases._ 2023; 50(2): 83-85. [[LINK]](https://doi.org/10.1097/olq.0000000000001724)
+85. Man I, Georges D, de Carvalho TM, Saraswati LR, Bhandari P, Kataria I, Siddiqui M, Muwonge R, Lucas E, Berkhof J, Sankaranarayanan R, Bogaards JA, Basu P, Baussano I. Evidence-based impact projections of single-dose human papillomavirus vaccination in India: a modelling study. _Lancet Oncol._ 2022; S1470-2045(22)00543-5.  doi: 10.1016/S1470-2045(22)00543-5. Online ahead of print. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36174583/)
 
-86. Moug K, Shen S. The Costs of Overcrowding (and Release): Strategic Discharges for Isolated Facilities During Epidemiological Outbreaks. _Social Science Research Network._ 2023; DOI: 10.2139/ssrn.4340528. [[LINK]](http://dx.doi.org/10.2139/ssrn.4340528)
+86. Betancourt-Bethencourt J, Aúcar-López J, Cendra-Asencio M. Necesidad de superación en modelos matemáticos de epidemiología. _Archivo Médico Camagüey._ 2022; 26: e8822. [[LINK]](https://revistaamc.sld.cu/index.php/amc/article/view/8822)
 
-87. de Carvalho TM, Man I, Georges D, Saraswati LR, Bhandari P, Kataria I, Siddiqui M, Muwonge R, Lucas E, Sankaranarayanan R, Basu P, Berkhof J, Bogaards JA, Baussano I. Health and economic effects of introducing single-dose human papillomavirus vaccination in India. _medRxiv._ 2023; DOI: 10.1101/2023.04.14.23288563. [[LINK]](https://doi.org/10.1101/2023.04.14.23288563)
+87. Hamilton DT, Agutu C, Babigumira JB, van der Elst E, Hassan A, Gichuru E, Mugo P, Farquhar C, Ndung'u T, Sirengo M, Chege W, Goodreau SM, Elder A, Sanders EJ, Graham SM. Modeling the Impact of HIV-1 Nucleic Acid Testing Among Symptomatic Adult Outpatients in Kenya. _Journal of Acquired Immune Deficiency Syndromes._ 2022; 90(5): 553-561. [[LINK]](https://doi.org/10.1097/qai.0000000000003013)
 
-88. Hamilton DT, Hoover KW, Smith DK, Delaney KP, Wang LY, Li J, Hoyte T, Jenness SM, Goodreau SM. Achieving the "Ending the HIV Epidemic in the U.S." incidence reduction goals among at-risk populations in the South. _BMC Public Health._ 2023; 23(1): 716. [[LINK]](https://doi.org/10.1186/s12889-023-15563-5)
+88. Vermeer W, Gurkan C, Hjorth A, Benbow N, Mustanski BM, Kern D, Brown CH, Wilensky U. Agent-based model projections for reducing HIV infection among MSM: Prevention and care pathways to end the HIV epidemic in Chicago, Illinois. _PLoS ONE._ 2022; 17(10): e0274288. [[LINK]](https://doi.org/10.1371/journal.pone.0274288)
 
-89. Hamilton DT, Agutu C, Sirengo M, Chege W, Goodreau SM, Elder A, Sanders EJ, Graham SM. Modeling the impact of different PrEP targeting strategies combined with a clinic-based HIV-1 nucleic acid testing intervention in Kenya. _Epidemics._ 2023; 44:100696. doi: 10.1016/j.epidem.2023.100696. Online ahead of print. [[LINK]](https://doi.org/10.1016/j.epidem.2023.100696)
+89. Scatá M, La Corte A. A Complex Insight for Quality of Service Based on Spreading Dynamics and Multilayer Networks in a 6G Scenario. _Mathematics._ 2023; 11(2): 423. [[LINK]](https://doi.org/10.3390/math11020423)
 
-90. Lu Y, Zheng Z, Tian K, Zhang Y. A novel agent model of heterogeneous risk based on temporal interaction network for stock price simulation. _Physica A: Statistical Mechanics and its Applications._ 2023; DOI: 10.1016/j.physa.2023.128981. [[LINK]](https://doi.org/10.1016/j.physa.2023.128981)
+90. Jones J, Jenness SM, Le Guillou A, Sullivan PS, Gift TL, Delaney KP, Chesson H. Estimated Number of Incident HIV Infections in Men Who Have Sex With Men Attributable to Gonorrhea and Chlamydia, Per Gonococcal or Chlamydial Infection, in the United States. _Sexually Transmitted Diseases._ 2023; 50(2): 83-85. [[LINK]](https://doi.org/10.1097/olq.0000000000001724)
+
+91. Moug K, Shen S. The Costs of Overcrowding (and Release): Strategic Discharges for Isolated Facilities During Epidemiological Outbreaks. _Social Science Research Network._ 2023; DOI: 10.2139/ssrn.4340528. [[LINK]](http://dx.doi.org/10.2139/ssrn.4340528)
+
+92. de Carvalho TM, Man I, Georges D, Saraswati LR, Bhandari P, Kataria I, Siddiqui M, Muwonge R, Lucas E, Sankaranarayanan R, Basu P, Berkhof J, Bogaards JA, Baussano I. Health and economic effects of introducing single-dose human papillomavirus vaccination in India. _medRxiv._ 2023; DOI: 10.1101/2023.04.14.23288563. [[LINK]](https://doi.org/10.1101/2023.04.14.23288563)
+
+93. Hamilton DT, Hoover KW, Smith DK, Delaney KP, Wang LY, Li J, Hoyte T, Jenness SM, Goodreau SM. Achieving the "Ending the HIV Epidemic in the U.S." incidence reduction goals among at-risk populations in the South. _BMC Public Health._ 2023; 23(1): 716. [[LINK]](https://doi.org/10.1186/s12889-023-15563-5)
+
+94. Hamilton DT, Agutu C, Sirengo M, Chege W, Goodreau SM, Elder A, Sanders EJ, Graham SM. Modeling the impact of different PrEP targeting strategies combined with a clinic-based HIV-1 nucleic acid testing intervention in Kenya. _Epidemics._ 2023; 44:100696. doi: 10.1016/j.epidem.2023.100696. Online ahead of print. [[LINK]](https://doi.org/10.1016/j.epidem.2023.100696)
+
+95. Lu Y, Zheng Z, Tian K, Zhang Y. A novel agent model of heterogeneous risk based on temporal interaction network for stock price simulation. _Physica A: Statistical Mechanics and its Applications._ 2023; DOI: 10.1016/j.physa.2023.128981. [[LINK]](https://doi.org/10.1016/j.physa.2023.128981)
