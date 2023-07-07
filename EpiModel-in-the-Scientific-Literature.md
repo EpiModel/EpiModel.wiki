@@ -94,7 +94,7 @@
  
 48. DeFries R, Agarwala M, Baquie S, et al. Post-lockdown spread of COVID-19 from cities to vulnerable forest-fringe villages in central India. _Current Science._ 2020; 119(1):52-58. DOI: 10.18520/cs/v119/i1/52-58. [[LINK]](https://www.currentscience.ac.in/Volumes/119/01/0052.pdf)
 
-49. Adeiza S, Shuaibu GM, Abdulraheem U, Shuaibu AB. COVID-19 in a Nigerian university: Modelling the Spread of SARS-CoV-2 on an average university Campus. _Microbes and Infectious Diseases. _2020; 1(3): 140-152. [[LINK]](https://doi.org/10.21608/mid.2020.44314.1066) 
+49. Adeiza S, Shuaibu GM, Abdulraheem U, Shuaibu AB. COVID-19 in a Nigerian university: Modelling the Spread of SARS-CoV-2 on an average university Campus. _Microbes and Infectious Diseases._ 2020; 1(3): 140-152. [[LINK]](https://doi.org/10.21608/mid.2020.44314.1066) 
 
 50. Vermeer W, Hjorth A, Jenness SM, Brown CH, Wilensky U. Leveraging Modularity During Replication of High-Fidelity Models: Lessons from Replicating an Agent-Based Model for HIV Prevention. _Journal of Artificial Societies and Social Simulation._ 2020; DOI: 10.18564/jasss.4352. [[LINK]](http://jasss.soc.surrey.ac.uk/23/4/7.html)
 
