@@ -187,3 +187,5 @@
 94. Hamilton DT, Agutu C, Sirengo M, Chege W, Goodreau SM, Elder A, Sanders EJ, Graham SM. Modeling the impact of different PrEP targeting strategies combined with a clinic-based HIV-1 nucleic acid testing intervention in Kenya. _Epidemics._ 2023; 44:100696. doi: 10.1016/j.epidem.2023.100696. Online ahead of print. [[LINK]](https://doi.org/10.1016/j.epidem.2023.100696)
 
 95. Lu Y, Zheng Z, Tian K, Zhang Y. A novel agent model of heterogeneous risk based on temporal interaction network for stock price simulation. _Physica A: Statistical Mechanics and its Applications._ 2023; DOI: 10.1016/j.physa.2023.128981. [[LINK]](https://doi.org/10.1016/j.physa.2023.128981)
+
+96. Man I, Georges D, Sankaranarayanan R, Basu P, Baussano I. Building resilient cervical cancer prevention through gender-neutral HPV vaccination. _eLife._ 2023; 12:e85735. [[LINK]](https://doi.org/10.7554/elife.85735)
