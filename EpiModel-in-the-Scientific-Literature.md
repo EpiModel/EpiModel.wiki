@@ -34,7 +34,7 @@
 
 18. Hamilton DT, Goodreau SM, Jenness SM, Sullivan PS, Wang LY, Dunville RL, Barrios LC, Rosenberg ES. Potential Impact of HIV Preexposure Prophylaxis Among Black and White Adolescent Sexual Minority Males: A Modeling Study. _American Journal of Public Health._ 2018; 108(S4): S284–S291. [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/30383415)
 
-19. Haeussler K, den Hout A van, Baio G. A dynamic Bayesian Markov model for health economic evaluations of interventions in infectious disease. _BMC Medical Research Methodology._ 2018;18(1):82. [[LINK]](https://doi.org/10.1186/s12874-018-0541-7)
+19. Haeussler K, den Hout A van, Baio G. A dynamic Bayesian Markov model for health economic evaluations of interventions in infectious disease. _BMC Medical Research Methodology._ 2018; 18(1): 82. [[LINK]](https://doi.org/10.1186/s12874-018-0541-7)
 
 20. Everton SF, Schroeder R. Plagues, Pagans, and Christians: Differential Survival, Social Networks, and the Rise of Christianity. _Journal for the Scientific Study of Religion._ 2019; DOI: 10.1111/jssr.12631. [[LINK]](https://doi.org/10.1111/jssr.12631)
 
@@ -189,3 +189,7 @@
 95. Lu Y, Zheng Z, Tian K, Zhang Y. A novel agent model of heterogeneous risk based on temporal interaction network for stock price simulation. _Physica A: Statistical Mechanics and its Applications._ 2023; DOI: 10.1016/j.physa.2023.128981. [[LINK]](https://doi.org/10.1016/j.physa.2023.128981)
 
 96. Man I, Georges D, Sankaranarayanan R, Basu P, Baussano I. Building resilient cervical cancer prevention through gender-neutral HPV vaccination. _eLife._ 2023; 12:e85735. [[LINK]](https://doi.org/10.7554/elife.85735)
+
+97. Pando C, Hazel A, Tsang LY, Razafindrina K, Andriamiadanarivo A, Rabetombosoa RM, Ambinintsoa I, Sadananda G, Small PM, Knoblauch AM, Rakotosamimanana N, Lapierre SG. A social network analysis model approach to understand tuberculosis transmission in remote rural Madagascar. _BMC Public Health._ 2023; 23: 1511. [[LINK]](https://doi.org/10.1186/s12889-023-16425-w)
+
+98. Higgins SSS, Luna APH, dos Santos RO, Rabelo AMP, Soalheiro M, Ferreira VC. A study on social contact rates relevant for the spread of infectious diseases in a Brazilian slum. _Revista Brasileira De Estudos De População._ 2023; 40:e0241. [[LINK]](https://doi.org/10.20947/S0102-3098a0241)
