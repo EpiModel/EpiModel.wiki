@@ -193,3 +193,5 @@
 97. Pando C, Hazel A, Tsang LY, Razafindrina K, Andriamiadanarivo A, Rabetombosoa RM, Ambinintsoa I, Sadananda G, Small PM, Knoblauch AM, Rakotosamimanana N, Lapierre SG. A social network analysis model approach to understand tuberculosis transmission in remote rural Madagascar. _BMC Public Health._ 2023; 23: 1511. [[LINK]](https://doi.org/10.1186/s12889-023-16425-w)
 
 98. Higgins SSS, Luna APH, dos Santos RO, Rabelo AMP, Soalheiro M, Ferreira VC. A study on social contact rates relevant for the spread of infectious diseases in a Brazilian slum. _Revista Brasileira De Estudos De População._ 2023; 40:e0241. [[LINK]](https://doi.org/10.20947/S0102-3098a0241)
+
+99. Kraft TS, Seabright E, Alami S, Jenness SM, Hooper P, Beheim B, Davis H, Cummings DK, Rodriguez DE, Cayuba MG, Miner E, de Lamballerie X, Inchauste L, Priet S, Trumble BC, Stieglitz J, Kaplan H, Gurven MD. Metapopulation dynamics of SARS-CoV-2 transmission in a small-scale Amazonian society. _PLoS Biology_. 2023; 21(8): e3002108. [[LINK]](https://doi.org/10.1371/journal.pbio.3002108)
