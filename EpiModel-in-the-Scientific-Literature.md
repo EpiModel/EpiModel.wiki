@@ -195,3 +195,5 @@
 98. Higgins SSS, Luna APH, dos Santos RO, Rabelo AMP, Soalheiro M, Ferreira VC. A study on social contact rates relevant for the spread of infectious diseases in a Brazilian slum. _Revista Brasileira De Estudos De População._ 2023; 40:e0241. [[LINK]](https://doi.org/10.20947/S0102-3098a0241)
 
 99. Kraft TS, Seabright E, Alami S, Jenness SM, Hooper P, Beheim B, Davis H, Cummings DK, Rodriguez DE, Cayuba MG, Miner E, de Lamballerie X, Inchauste L, Priet S, Trumble BC, Stieglitz J, Kaplan H, Gurven MD. Metapopulation dynamics of SARS-CoV-2 transmission in a small-scale Amazonian society. _PLoS Biology_. 2023; 21(8): e3002108. [[LINK]](https://doi.org/10.1371/journal.pbio.3002108)
+
+100. Wallrafen-Sam K, Garcia Quesada M, Lopman BA, Jenness SM. Modelling the Interplay between Responsive Individual Vaccination Decisions and the Spread of SARS-CoV-2. _medRxiv._ 2023; DOI: 10.1101/2023.08.24.23294588. [[LINK]](https://doi.org/10.1101/2023.08.24.23294588)
