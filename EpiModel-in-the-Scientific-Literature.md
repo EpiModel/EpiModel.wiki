@@ -197,3 +197,5 @@
 99. Kraft TS, Seabright E, Alami S, Jenness SM, Hooper P, Beheim B, Davis H, Cummings DK, Rodriguez DE, Cayuba MG, Miner E, de Lamballerie X, Inchauste L, Priet S, Trumble BC, Stieglitz J, Kaplan H, Gurven MD. Metapopulation dynamics of SARS-CoV-2 transmission in a small-scale Amazonian society. _PLoS Biology_. 2023; 21(8): e3002108. [[LINK]](https://doi.org/10.1371/journal.pbio.3002108)
 
 100. Wallrafen-Sam K, Garcia Quesada M, Lopman BA, Jenness SM. Modelling the Interplay between Responsive Individual Vaccination Decisions and the Spread of SARS-CoV-2. _medRxiv._ 2023; DOI: 10.1101/2023.08.24.23294588. [[LINK]](https://doi.org/10.1101/2023.08.24.23294588)
+
+101. Kong L. Epidemic modeling using differential equations with implementation in R. _International Journal of Mathematical Education in Science and Technology_. 2023; DOI: 10.1080/0020739X.2023.2249902. [[LINK]](https://doi.org/10.1080/0020739X.2023.2249902)
