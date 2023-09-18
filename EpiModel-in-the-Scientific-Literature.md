@@ -200,4 +200,4 @@
 
 101. Kong L. Epidemic modeling using differential equations with implementation in R. _International Journal of Mathematical Education in Science and Technology_. 2023; DOI: 10.1080/0020739X.2023.2249902. [[LINK]](https://doi.org/10.1080/0020739X.2023.2249902)
 
-102. Reid MC, Mittler JE, Murphy JT, Stansfield SE, Goodreau SM, Abernethy N, Herbeck JT. Evolution of HIV virulence in response to disease-modifying vaccines: A modeling study. _Vaccine_. 2023; S0264-410X(23)01027-7. [[LINK]](https://doi.org/10.1016/j.vaccine.2023.08.071)).
+102. Reid MC, Mittler JE, Murphy JT, Stansfield SE, Goodreau SM, Abernethy N, Herbeck JT. Evolution of HIV virulence in response to disease-modifying vaccines: A modeling study. _Vaccine_. 2023; S0264-410X(23)01027-7. [[LINK]](https://doi.org/10.1016/j.vaccine.2023.08.071).
