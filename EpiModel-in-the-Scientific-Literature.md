@@ -201,3 +201,9 @@
 101. Kong L. Epidemic modeling using differential equations with implementation in R. _International Journal of Mathematical Education in Science and Technology_. 2023; DOI: 10.1080/0020739X.2023.2249902. [[LINK]](https://doi.org/10.1080/0020739X.2023.2249902)
 
 102. Reid MC, Mittler JE, Murphy JT, Stansfield SE, Goodreau SM, Abernethy N, Herbeck JT. Evolution of HIV virulence in response to disease-modifying vaccines: A modeling study. _Vaccine_. 2023; S0264-410X(23)01027-7. [[LINK]](https://doi.org/10.1016/j.vaccine.2023.08.071)
+
+103. Hamilton DT, Katz DA, Haderxhanaj LT, Copen CE, Spicknall IH, Hogben M. Modeling the impact of changing sexual behaviors with opposite-sex partners and STI testing among women and men ages 15–44 on STI diagnosis rates in the United States 2012–2019. _Infectious Disease Modelling._ 2023. DOI: 10.1016/j.idm.2023.10.005 [[LINK]](https://doi.org/10.1016/j.idm.2023.10.005)
+
+104. de Carvalho TM, Man I, Georges D, Saraswati LR, Bhandari P, Kataria I, Siddiqui M, Muwonge R, Lucas E, Sankaranarayanan R, Basu P. Health and economic effects of introducing single-dose or two-dose human papillomavirus vaccination in India. _BMJ Global Health._ 2023; 8(11): e012580. [[LINK]](http://dx.doi.org/10.1136/bmjgh-2023-012580)
+
+105. Hamilton DT, Wang LY, Hoover KW, Smith DK, Delaney KP, Li J, Hoyte T, Jenness SM, Goodreau SM. Potential contribution of PrEP uptake by adolescents 15-17 years old to achieving the "Ending the HIV Epidemic" incidence reduction goals in the US South. _PLoS One._ 2023; 18(11): e0288588. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/37943869/)
