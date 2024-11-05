@@ -205,3 +205,13 @@
 103. de Carvalho TM, Man I, Georges D, Saraswati LR, Bhandari P, Kataria I, Siddiqui M, Muwonge R, Lucas E, Sankaranarayanan R, Basu P. Health and economic effects of introducing single-dose or two-dose human papillomavirus vaccination in India. _BMJ Global Health._ 2023; 8(11): e012580. [[LINK]](http://dx.doi.org/10.1136/bmjgh-2023-012580)
 
 104. Hamilton DT, Wang LY, Hoover KW, Smith DK, Delaney KP, Li J, Hoyte T, Jenness SM, Goodreau SM. Potential contribution of PrEP uptake by adolescents 15-17 years old to achieving the "Ending the HIV Epidemic" incidence reduction goals in the US South. _PLoS One._ 2023; 18(11): e0288588. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/37943869/)
+
+105. Zhang Y, Wang K, Zhu J, Wu J. A network suspected infectious disease model for the development of syphilis transmission from 2015 to 2021 in Hubei province, China. Journal of Applied Microbiology. 2023 Dec;134(12):lxad311. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/38130214/)
+
+106. Kiti MC, Sacoor C, Aguolu OG, Zelaya A, Chen H, Kim SS, Cavele N, Tchavana C, Jose A, Macicame I, Joaquim O. Characterizing social contact patterns in rural and urban Mozambique: the GlobalMix study, 2021-2022. medRxiv. 2024:2024-06. [[LINK]](https://www.medrxiv.org/content/10.1101/2024.06.04.24308064v1)
+
+107. Rumsey KN, Francom D, Shen A. Generalized Bayesian MARS: Tools for Stochastic Computer Model Emulation. SIAM/ASA Journal on Uncertainty Quantification. 2024 Jun 30;12(2):646-666. [[LINK]](https://arxiv.org/abs/2306.01911)
+
+108. Lasierra Trincado M. The secondary attack rate for small size epidemics (Master's thesis, Universitat Politècnica de Catalunya). [[LINK]](https://upcommons.upc.edu/handle/2117/416762)
+
+109. Sajewski E, Kraay AN, Leon JS, Koelle K, Handel A, Lopman B. Pediatric Norovirus Vaccination: Modeling the Influence of Schedule on Population Health. medRxiv. 2024:2024-04. [[LINK]](https://www.medrxiv.org/content/10.1101/2024.04.26.24305745v1.full-text) 
