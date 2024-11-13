@@ -206,7 +206,7 @@
 
 104. Hamilton DT, Wang LY, Hoover KW, Smith DK, Delaney KP, Li J, Hoyte T, Jenness SM, Goodreau SM. Potential contribution of PrEP uptake by adolescents 15-17 years old to achieving the "Ending the HIV Epidemic" incidence reduction goals in the US South. _PLoS One._ 2023; 18(11): e0288588. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/37943869/)
 
-105. Zhang Y, Wang K, Zhu J, Wu J. A network suspected infectious disease model for the development of syphilis transmission from 2015 to 2021 in Hubei province, China. _Journal of Applied Microbiology._ 2023 Dec;134(12):lxad311. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/38130214/)
+105. Zhang Y, Wang K, Zhu J, Wu J. A network suspected infectious disease model for the development of syphilis transmission from 2015 to 2021 in Hubei province, China. _Journal of Applied Microbiology._ 2023; 134(12):lxad311. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/38130214/)
 
 106. Kiti MC, Sacoor C, Aguolu OG, Zelaya A, Chen H, Kim SS, Cavele N, Tchavana C, Jose A, Macicame I, Joaquim O. Characterizing social contact patterns in rural and urban Mozambique: the GlobalMix study, 2021-2022. _medRxiv._ 2024. [[LINK]](https://www.medrxiv.org/content/10.1101/2024.06.04.24308064v1)
 
