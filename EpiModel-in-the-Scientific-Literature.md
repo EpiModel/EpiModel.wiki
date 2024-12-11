@@ -215,3 +215,5 @@
 108. Lasierra Trincado M. The secondary attack rate for small size epidemics (Master's thesis, Universitat Politècnica de Catalunya). 2024; [[LINK]](https://upcommons.upc.edu/handle/2117/416762)
 
 109. Sajewski E, Kraay AN, Leon JS, Koelle K, Handel A, Lopman B. Pediatric Norovirus Vaccination: Modeling the Influence of Schedule on Population Health. _medRxiv._ 2024; [[LINK]](https://www.medrxiv.org/content/10.1101/2024.04.26.24305745v1.full-text) 
+
+110. Wang J, Genberg BL, Feder K, Kirk GD, Mehta SH, Grantz K, Wesolowski A. Impact of pandemic-induced service disruptions and behavioral changes on HCV and HIV transmission amongst people who inject drugs: a modeling study. The Journal of Infectious Diseases. 2024:jiae599. [[LINK]](https://academic.oup.com/jid/advance-article/doi/10.1093/infdis/jiae599/7918363)
