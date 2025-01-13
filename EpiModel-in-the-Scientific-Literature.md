@@ -217,3 +217,5 @@
 109. Sajewski E, Kraay AN, Leon JS, Koelle K, Handel A, Lopman B. Pediatric Norovirus Vaccination: Modeling the Influence of Schedule on Population Health. _medRxiv._ 2024; [[LINK]](https://www.medrxiv.org/content/10.1101/2024.04.26.24305745v1.full-text) 
 
 110. Wang J, Genberg BL, Feder K, Kirk GD, Mehta SH, Grantz K, Wesolowski A. Impact of pandemic-induced service disruptions and behavioral changes on HCV and HIV transmission amongst people who inject drugs: a modeling study. _The Journal of Infectious Diseases._ 2024:jiae599. [[LINK]](https://academic.oup.com/jid/advance-article/doi/10.1093/infdis/jiae599/7918363)
+
+111. Fraysse J, Anderson SJ, Smith JC, Matthews DD, Sarkar S, de Aragao F, Blissett R. Achieving the state of Georgia 25% HIV incidence reduction target among men who have sex with men in Atlanta through expanded use of multimodal pre-exposure prophylaxis: A mathematical model. PloS one. 2025; 20(1):e0312369. [[LINK]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312369)
