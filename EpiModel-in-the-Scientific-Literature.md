@@ -219,3 +219,13 @@
 110. Wang J, Genberg BL, Feder K, Kirk GD, Mehta SH, Grantz K, Wesolowski A. Impact of pandemic-induced service disruptions and behavioral changes on HCV and HIV transmission amongst people who inject drugs: a modeling study. _The Journal of Infectious Diseases._ 2024:jiae599. [[LINK]](https://academic.oup.com/jid/advance-article/doi/10.1093/infdis/jiae599/7918363)
 
 111. Fraysse J, Anderson SJ, Smith JC, Matthews DD, Sarkar S, de Aragao F, Blissett R. Achieving the state of Georgia 25% HIV incidence reduction target among men who have sex with men in Atlanta through expanded use of multimodal pre-exposure prophylaxis: A mathematical model. PloS one. 2025; 20(1):e0312369. [[LINK]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312369)
+
+112. Schneider I, Wallrafen-Sam K, Kennedy S, Akiyama MJ, Spaulding AC, Jenness SM. Interventions for SARS-CoV-2 prevention among Jailed adults: A network-based modeling analysis. _Infect Dis Model._ 2025 Feb 4;10(2):628-638.[[LINK](https://pubmed.ncbi.nlm.nih.gov/40027595/)
+
+113. Kiti, M. C., Sacoor, C., Aguolu, O. G., Zelaya, A., Chen, H., Kim, S. S., Cavele, N., Jamisse, E., Tchavana, C., Jose, A., Macicame, I., Joaquim, O., Ahmed, N., Liu, C. Y., Yildirim, I., Nelson, K., Jenness, S. M., Maldonado, H., Kazi, M., Srinivasan, R., … Lopman, B. (2025). Social Contact Patterns in Rural and Urban Settings, Mozambique, 2021-2022. _Emerging infectious diseases_, 31(1), 94–103. [[LINK]](https://pmc.ncbi.nlm.nih.gov/articles/PMC11682788/)
+
+114. Wang B, Brazia J, Teixeira AS, Valdano E. Comparing the Cost-Effectiveness of Alternative Policies for Recommending and Providing HIV Pre-exposure Prophylaxis to Men Who Have Sex With Men in the EU. _medRxiv._ 2025:2025-01. [[LINK]](https://www.medrxiv.org/content/10.1101/2025.01.28.25321249v2)
+
+115. M. Hossein Samaei, F. Darabi Sahneh and C. Scoglio, "FastGEMF: Scalable High-Speed Simulation of Stochastic Spreading Processes Over Complex Multilayer Networks," in _IEEE Access_, vol. 13, pp. 27112-27125, 2025 [[LINK]](https://ieeexplore.ieee.org/abstract/document/10876117)
+
+116. Wang J, Genberg BL, Feder KA, Kirk GD, Mehta SH, Grantz K, Wesolowski A. Impact of Pandemic-Induced Service Disruptions and Behavioral Changes on Hepatitis C Virus and HIV Transmission Amongst People Who Inject Drugs: A Modeling Study. The Journal of Infectious Diseases. 2025 Mar 15;231(3):633-42. [[LINK]](https://academic.oup.com/jid/article-abstract/231/3/633/7918363?redirectedFrom=fulltext&casa_token=7S9MkZlHid4AAAAA:p8CFt6W9MxvtdNLb1VJprgpzwIfTDHoOvnGAgemvnLjJUJyNugf1xPz4LX4hUTwU7rpugUxu1ZBB)
