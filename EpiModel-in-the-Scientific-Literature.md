@@ -212,16 +212,26 @@
 
 107. Sajewski E, Kraay AN, Leon JS, Koelle K, Handel A, Lopman B. Pediatric Norovirus Vaccination: Modeling the Influence of Schedule on Population Health. _medRxiv._ 2024; [[LINK]](https://www.medrxiv.org/content/10.1101/2024.04.26.24305745v1.full-text)
 
-108. Wallrafen-Sam K, Garcia Quesada M, Lopman BA, Jenness SM. Modelling the Interplay between Responsive Individual Vaccination Decisions and the Spread of SARS-CoV-2. _Epidemics._ 2025; 51: 100831. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40318563/)
+108. Tsoumanis A, Vanden Berghe W, Hens N, Van Dijck C. Estimating Partnership Duration among MSM in Belgium—A Modeling Study. _Infectious Disease Reports._ 2024; 16(3): 435-447. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/38804442/)
 
-109. Fraysse J, Anderson SJ, Smith JC, Matthews DD, Sarkar S, de Aragao F, Blissett R. Achieving the state of Georgia 25% HIV incidence reduction target among men who have sex with men in Atlanta through expanded use of multimodal pre-exposure prophylaxis: A mathematical model. PloS one. 2025; 20(1):e0312369. [[LINK]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312369)
+109. Wallrafen-Sam K, Garcia Quesada M, Lopman BA, Jenness SM. Modelling the Interplay between Responsive Individual Vaccination Decisions and the Spread of SARS-CoV-2. _Epidemics._ 2025; 51: 100831. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40318563/)
 
-110. Schneider I, Wallrafen-Sam K, Kennedy S, Akiyama MJ, Spaulding AC, Jenness SM. Interventions for SARS-CoV-2 prevention among Jailed adults: A network-based modeling analysis. _Infect Dis Model._ 2025 Feb 4;10(2):628-638. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40027595/)
+110. Fraysse J, Anderson SJ, Smith JC, Matthews DD, Sarkar S, de Aragao F, Blissett R. Achieving the state of Georgia 25% HIV incidence reduction target among men who have sex with men in Atlanta through expanded use of multimodal pre-exposure prophylaxis: A mathematical model. PloS one. 2025; 20(1):e0312369. [[LINK]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312369)
 
-111. Kiti MC, Sacoor C, Aguolu OG, Zelaya A, Chen H, Kim SS, Cavele N, Jamisse E, Tchavana C, Jose A, Macicame I, Joaquim O, Ahmed N, Liu CY, Yildirim I, Nelson K, Jenness SM, Maldonado H, Kazi M, Srinivasan R, Lopman B. Social Contact Patterns in Rural and Urban Settings, Mozambique, 2021-2022. _Emerging Infectious Diseases._ 2025; 31(1): 94-103. [[LINK]](https://pmc.ncbi.nlm.nih.gov/articles/PMC11682788/)
+111. Schneider I, Wallrafen-Sam K, Kennedy S, Akiyama MJ, Spaulding AC, Jenness SM. Interventions for SARS-CoV-2 prevention among Jailed adults: A network-based modeling analysis. _Infectious Disease Modelling._ 2025 Feb 4;10(2):628-638. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40027595/)
 
-112. Wang B, Brazia J, Teixeira AS, Valdano E. Comparing the Cost-Effectiveness of Alternative Policies for Recommending and Providing HIV Pre-exposure Prophylaxis to Men Who Have Sex With Men in the EU. _medRxiv._ 2025:2025-01. [[LINK]](https://www.medrxiv.org/content/10.1101/2025.01.28.25321249v2)
+112. Kiti MC, Sacoor C, Aguolu OG, Zelaya A, Chen H, Kim SS, Cavele N, Jamisse E, Tchavana C, Jose A, Macicame I, Joaquim O, Ahmed N, Liu CY, Yildirim I, Nelson K, Jenness SM, Maldonado H, Kazi M, Srinivasan R, Lopman B. Social Contact Patterns in Rural and Urban Settings, Mozambique, 2021-2022. _Emerging Infectious Diseases._ 2025; 31(1): 94-103. [[LINK]](https://pmc.ncbi.nlm.nih.gov/articles/PMC11682788/)
 
-113. Samaei MH, Darabi Sahneh F, Scoglio C. FastGEMF: Scalable High-Speed Simulation of Stochastic Spreading Processes Over Complex Multilayer Networks. _IEEE Access._ 2025; 13: 27112-27125. [[LINK]](https://ieeexplore.ieee.org/abstract/document/10876117)
+113. Wang B, Brazia J, Teixeira AS, Valdano E. Comparing the Cost-Effectiveness of Alternative Policies for Recommending and Providing HIV Pre-exposure Prophylaxis to Men Who Have Sex With Men in the EU. _medRxiv._ 2025:2025-01. [[LINK]](https://www.medrxiv.org/content/10.1101/2025.01.28.25321249v2)
 
-114. Wang J, Genberg BL, Feder KA, Kirk GD, Mehta SH, Grantz K, Wesolowski A. Impact of Pandemic-Induced Service Disruptions and Behavioral Changes on Hepatitis C Virus and HIV Transmission Amongst People Who Inject Drugs: A Modeling Study. _The Journal of Infectious Diseases._ 2025 Mar 15;231(3):633-42. [[LINK]](https://academic.oup.com/jid/article-abstract/231/3/633/7918363?redirectedFrom=fulltext&casa_token=7S9MkZlHid4AAAAA:p8CFt6W9MxvtdNLb1VJprgpzwIfTDHoOvnGAgemvnLjJUJyNugf1xPz4LX4hUTwU7rpugUxu1ZBB)
+114. Samaei MH, Darabi Sahneh F, Scoglio C. FastGEMF: Scalable High-Speed Simulation of Stochastic Spreading Processes Over Complex Multilayer Networks. _IEEE Access._ 2025; 13: 27112-27125. [[LINK]](https://ieeexplore.ieee.org/abstract/document/10876117)
+
+115. Wang J, Genberg BL, Feder KA, Kirk GD, Mehta SH, Grantz K, Wesolowski A. Impact of Pandemic-Induced Service Disruptions and Behavioral Changes on Hepatitis C Virus and HIV Transmission Amongst People Who Inject Drugs: A Modeling Study. _The Journal of Infectious Diseases._ 2025 Mar 15;231(3):633-42. [[LINK]](https://academic.oup.com/jid/article-abstract/231/3/633/7918363?redirectedFrom=fulltext&casa_token=7S9MkZlHid4AAAAA:p8CFt6W9MxvtdNLb1VJprgpzwIfTDHoOvnGAgemvnLjJUJyNugf1xPz4LX4hUTwU7rpugUxu1ZBB)
+
+116. Li Z, Knowlton GS, Wheatley MM, Jenness SM, Enns EA. Meta-Modeling as a Variance-Reduction Technique for Stochastic Model-Based Cost-Effectiveness Analyses. _Medical Decision Making._ 2025; 45(8): 976-986. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40814193/)
+
+117. Nelson KN, Kiti MC, Shiiba M, Sacoor C, Bardají A, Macicame I, Jamisse E, Tchavana C, José A, Cavele N, Maldonado H. Characterizing Social Behavior Relevant for Infectious Disease Transmission in Four Low- and Middle-Income Countries, 2021-2023. _Nature Communications._ 2025; 16(1): 9586. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/41168147/)
+
+118. Wallrafen-Sam K, Javanmardi J, Schmid N, Schemmerer M, Wenzel JJ, Wieser A, Hasenauer J. Wastewater-Informed Agent-Based Modelling of Hepatitis E Transmission Dynamics. _medRxiv._ 2026; DOI: 10.64898/2026.02.14.26346311. [[LINK]](https://www.medrxiv.org/content/10.64898/2026.02.14.26346311v1)
+
+119. Tsoumanis A, Vanbaelen T, Van Dijck C, Kenyon C, Hens N. Screening for Gonorrhoea and Chlamydia: Identifying Key Target Populations and Intensity—A Modelling Study of MSM in Belgium. _Sexually Transmitted Infections._ 2026; 102(2): 66-73. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40518259/)
