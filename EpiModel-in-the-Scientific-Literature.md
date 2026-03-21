@@ -232,6 +232,14 @@
 
 117. Nelson KN, Kiti MC, Shiiba M, Sacoor C, Bardají A, Macicame I, Jamisse E, Tchavana C, José A, Cavele N, Maldonado H. Characterizing Social Behavior Relevant for Infectious Disease Transmission in Four Low- and Middle-Income Countries, 2021-2023. _Nature Communications._ 2025; 16(1): 9586. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/41168147/)
 
-118. Wallrafen-Sam K, Javanmardi J, Schmid N, Schemmerer M, Wenzel JJ, Wieser A, Hasenauer J. Wastewater-Informed Agent-Based Modelling of Hepatitis E Transmission Dynamics. _medRxiv._ 2026; DOI: 10.64898/2026.02.14.26346311. [[LINK]](https://www.medrxiv.org/content/10.64898/2026.02.14.26346311v1)
+118. Anderle RV, Rubio FA, Scaff P, Bertoni AP, Ordoñez JA, Lua I, Barreix G, Naidoo M, Macinko J, de Souza LE, Dourado MI. Improving Social Determinants of Health Significantly Reduces AIDS Incidence: A Modelling Study of 1.17 Million Individuals in Brazil. _BMJ Global Health._ 2025; 10(7). [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40730419/)
 
-119. Tsoumanis A, Vanbaelen T, Van Dijck C, Kenyon C, Hens N. Screening for Gonorrhoea and Chlamydia: Identifying Key Target Populations and Intensity—A Modelling Study of MSM in Belgium. _Sexually Transmitted Infections._ 2026; 102(2): 66-73. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40518259/)
+119. McHenry LC, Schürch R, Johnson LE, Ohlinger BD, Couvillon MJ. Dancing on the Edge: Honey Bee Recruitment Networks Are Sparse and Affected by Individuality in Waggle Dance Behavior. _Frontiers in Bee Science._ 2025; 3: 1654032. [[LINK]](https://www.frontiersin.org/journals/bee-science/articles/10.3389/frbee.2025.1654032/full)
+
+120. Menon R, Mathew M, Gutjahr G, Nedungadi P, Raman R. Cost-Effectiveness of a Menstrual-Hygiene Health-Education Program for Tribal Adolescent Girls in Rural India. _2025 IEEE Global Humanitarian Technology Conference (GHTC)._ 2025; 01-08. [[LINK]](https://ieeexplore.ieee.org/abstract/document/11266599)
+
+121. Wallrafen-Sam K, Javanmardi J, Schmid N, Schemmerer M, Wenzel JJ, Wieser A, Hasenauer J. Wastewater-Informed Agent-Based Modelling of Hepatitis E Transmission Dynamics. _medRxiv._ 2026; DOI: 10.64898/2026.02.14.26346311. [[LINK]](https://www.medrxiv.org/content/10.64898/2026.02.14.26346311v1)
+
+122. Tsoumanis A, Vanbaelen T, Van Dijck C, Kenyon C, Hens N. Screening for Gonorrhoea and Chlamydia: Identifying Key Target Populations and Intensity—A Modelling Study of MSM in Belgium. _Sexually Transmitted Infections._ 2026; 102(2): 66-73. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40518259/)
+
+123. Wang J, Clipman SJ, Mehta SH, Srikrishnan AK, Mohapatra S, Kumar MS, Lucas GM, Latkin CA, Solomon SS, Wesolowski A. Evaluating Spatially Targeted HIV Interventions and Harm Reduction Services among People Who Inject Drugs in a High-Burden Setting. _Nature Communications._ 2026; 17. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/41730912/)
