@@ -182,7 +182,7 @@
 
 92. Hamilton DT, Hoover KW, Smith DK, Delaney KP, Wang LY, Li J, Hoyte T, Jenness SM, Goodreau SM. Achieving the "Ending the HIV Epidemic in the U.S." incidence reduction goals among at-risk populations in the South. _BMC Public Health._ 2023; 23(1): 716. [[LINK]](https://doi.org/10.1186/s12889-023-15563-5)
 
-93. Hamilton DT, Agutu C, Sirengo M, Chege W, Goodreau SM, Elder A, Sanders EJ, Graham SM. Modeling the impact of different PrEP targeting strategies combined with a clinic-based HIV-1 nucleic acid testing intervention in Kenya. _Epidemics._ 2023; 44:100696. doi: 10.1016/j.epidem.2023.100696. Online ahead of print. [[LINK]](https://doi.org/10.1016/j.epidem.2023.100696)
+93. Hamilton DT, Agutu C, Sirengo M, Chege W, Goodreau SM, Elder A, Sanders EJ, Graham SM. Modeling the impact of different PrEP targeting strategies combined with a clinic-based HIV-1 nucleic acid testing intervention in Kenya. _Epidemics._ 2023; 44: 100696. [[LINK]](https://doi.org/10.1016/j.epidem.2023.100696)
 
 94. Lu Y, Zheng Z, Tian K, Zhang Y. A novel agent model of heterogeneous risk based on temporal interaction network for stock price simulation. _Physica A: Statistical Mechanics and its Applications._ 2023; DOI: 10.1016/j.physa.2023.128981. [[LINK]](https://doi.org/10.1016/j.physa.2023.128981)
 
@@ -194,25 +194,25 @@
 
 98. Kraft TS, Seabright E, Alami S, Jenness SM, Hooper P, Beheim B, Davis H, Cummings DK, Rodriguez DE, Cayuba MG, Miner E, de Lamballerie X, Inchauste L, Priet S, Trumble BC, Stieglitz J, Kaplan H, Gurven MD. Metapopulation dynamics of SARS-CoV-2 transmission in a small-scale Amazonian society. _PLoS Biology_. 2023; 21(8): e3002108. [[LINK]](https://doi.org/10.1371/journal.pbio.3002108)
 
-99. Wallrafen-Sam K, Garcia Quesada M, Lopman BA, Jenness SM. Modelling the Interplay between Responsive Individual Vaccination Decisions and the Spread of SARS-CoV-2. _medRxiv._ 2023; DOI: 10.1101/2023.08.24.23294588. [[LINK]](https://doi.org/10.1101/2023.08.24.23294588)
+99. Kong L. Epidemic modeling using differential equations with implementation in R. _International Journal of Mathematical Education in Science and Technology_. 2023; DOI: 10.1080/0020739X.2023.2249902. [[LINK]](https://doi.org/10.1080/0020739X.2023.2249902)
 
-100. Kong L. Epidemic modeling using differential equations with implementation in R. _International Journal of Mathematical Education in Science and Technology_. 2023; DOI: 10.1080/0020739X.2023.2249902. [[LINK]](https://doi.org/10.1080/0020739X.2023.2249902)
+100. Reid MC, Mittler JE, Murphy JT, Stansfield SE, Goodreau SM, Abernethy N, Herbeck JT. Evolution of HIV virulence in response to disease-modifying vaccines: A modeling study. _Vaccine_. 2023; S0264-410X(23)01027-7. [[LINK]](https://doi.org/10.1016/j.vaccine.2023.08.071)
 
-101. Reid MC, Mittler JE, Murphy JT, Stansfield SE, Goodreau SM, Abernethy N, Herbeck JT. Evolution of HIV virulence in response to disease-modifying vaccines: A modeling study. _Vaccine_. 2023; S0264-410X(23)01027-7. [[LINK]](https://doi.org/10.1016/j.vaccine.2023.08.071)
+101. Hamilton DT, Katz DA, Haderxhanaj LT, Copen CE, Spicknall IH, Hogben M. Modeling the impact of changing sexual behaviors with opposite-sex partners and STI testing among women and men ages 15–44 on STI diagnosis rates in the United States 2012–2019. _Infectious Disease Modelling._ 2023. DOI: 10.1016/j.idm.2023.10.005 [[LINK]](https://doi.org/10.1016/j.idm.2023.10.005)
 
-102. Hamilton DT, Katz DA, Haderxhanaj LT, Copen CE, Spicknall IH, Hogben M. Modeling the impact of changing sexual behaviors with opposite-sex partners and STI testing among women and men ages 15–44 on STI diagnosis rates in the United States 2012–2019. _Infectious Disease Modelling._ 2023. DOI: 10.1016/j.idm.2023.10.005 [[LINK]](https://doi.org/10.1016/j.idm.2023.10.005)
+102. de Carvalho TM, Man I, Georges D, Saraswati LR, Bhandari P, Kataria I, Siddiqui M, Muwonge R, Lucas E, Sankaranarayanan R, Basu P. Health and economic effects of introducing single-dose or two-dose human papillomavirus vaccination in India. _BMJ Global Health._ 2023; 8(11): e012580. [[LINK]](http://dx.doi.org/10.1136/bmjgh-2023-012580)
 
-103. de Carvalho TM, Man I, Georges D, Saraswati LR, Bhandari P, Kataria I, Siddiqui M, Muwonge R, Lucas E, Sankaranarayanan R, Basu P. Health and economic effects of introducing single-dose or two-dose human papillomavirus vaccination in India. _BMJ Global Health._ 2023; 8(11): e012580. [[LINK]](http://dx.doi.org/10.1136/bmjgh-2023-012580)
+103. Hamilton DT, Wang LY, Hoover KW, Smith DK, Delaney KP, Li J, Hoyte T, Jenness SM, Goodreau SM. Potential contribution of PrEP uptake by adolescents 15-17 years old to achieving the "Ending the HIV Epidemic" incidence reduction goals in the US South. _PLoS One._ 2023; 18(11): e0288588. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/37943869/)
 
-104. Hamilton DT, Wang LY, Hoover KW, Smith DK, Delaney KP, Li J, Hoyte T, Jenness SM, Goodreau SM. Potential contribution of PrEP uptake by adolescents 15-17 years old to achieving the "Ending the HIV Epidemic" incidence reduction goals in the US South. _PLoS One._ 2023; 18(11): e0288588. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/37943869/)
+104. Zhang Y, Wang K, Zhu J, Wu J. A network suspected infectious disease model for the development of syphilis transmission from 2015 to 2021 in Hubei province, China. _Journal of Applied Microbiology._ 2023; 134(12):lxad311. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/38130214/)
 
-105. Zhang Y, Wang K, Zhu J, Wu J. A network suspected infectious disease model for the development of syphilis transmission from 2015 to 2021 in Hubei province, China. _Journal of Applied Microbiology._ 2023; 134(12):lxad311. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/38130214/)
+105. Rumsey KN, Francom D, Shen A. Generalized Bayesian MARS: Tools for Stochastic Computer Model Emulation. _SIAM/ASA Journal on Uncertainty Quantification._ 2024; 12(2):646-666. [[LINK]](https://arxiv.org/abs/2306.01911)
 
-106. Rumsey KN, Francom D, Shen A. Generalized Bayesian MARS: Tools for Stochastic Computer Model Emulation. _SIAM/ASA Journal on Uncertainty Quantification._ 2024; 12(2):646-666. [[LINK]](https://arxiv.org/abs/2306.01911)
+106. Lasierra Trincado M. The secondary attack rate for small size epidemics (Master's thesis, Universitat Politècnica de Catalunya). 2024; [[LINK]](https://upcommons.upc.edu/handle/2117/416762)
 
-107. Lasierra Trincado M. The secondary attack rate for small size epidemics (Master's thesis, Universitat Politècnica de Catalunya). 2024; [[LINK]](https://upcommons.upc.edu/handle/2117/416762)
+107. Sajewski E, Kraay AN, Leon JS, Koelle K, Handel A, Lopman B. Pediatric Norovirus Vaccination: Modeling the Influence of Schedule on Population Health. _medRxiv._ 2024; [[LINK]](https://www.medrxiv.org/content/10.1101/2024.04.26.24305745v1.full-text)
 
-108. Sajewski E, Kraay AN, Leon JS, Koelle K, Handel A, Lopman B. Pediatric Norovirus Vaccination: Modeling the Influence of Schedule on Population Health. _medRxiv._ 2024; [[LINK]](https://www.medrxiv.org/content/10.1101/2024.04.26.24305745v1.full-text)
+108. Wallrafen-Sam K, Garcia Quesada M, Lopman BA, Jenness SM. Modelling the Interplay between Responsive Individual Vaccination Decisions and the Spread of SARS-CoV-2. _Epidemics._ 2025; 51: 100831. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40318563/)
 
 109. Fraysse J, Anderson SJ, Smith JC, Matthews DD, Sarkar S, de Aragao F, Blissett R. Achieving the state of Georgia 25% HIV incidence reduction target among men who have sex with men in Atlanta through expanded use of multimodal pre-exposure prophylaxis: A mathematical model. PloS one. 2025; 20(1):e0312369. [[LINK]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312369)
 
