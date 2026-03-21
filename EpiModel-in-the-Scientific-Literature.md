@@ -2,7 +2,7 @@
 
 2. Ezenwa VO, Archie EA, Craft ME, Hawley DM, Martin LB, Moore J, White L. Host behaviour-parasite feedback: an essential link between animal behaviour and disease ecology. _Proc Biol Sci._ 2016; 283(1828). [[LINK]](https://www.ncbi.nlm.nih.gov/pubmed/27053751)
 
-3. Webber QM, Brigham RM, Park AD, Gillam EH, O’Shea TJ, Willis CK. Social network characteristics and predicted pathogen transmission in summer colonies of female big brown bats (Eptesicus fuscus). _Behavioral Ecology and Sociobiology._ 2016;70(5): 701-12. [[LINK]](https://link.springer.com/article/10.1007/s00265-016-2093-3) 
+3. Webber QM, Brigham RM, Park AD, Gillam EH, O’Shea TJ, Willis CK. Social network characteristics and predicted pathogen transmission in summer colonies of female big brown bats (Eptesicus fuscus). _Behavioral Ecology and Sociobiology._ 2016;70(5): 701-12. [[LINK]](https://link.springer.com/article/10.1007/s00265-016-2093-3)
 
 4. Jenness SM, Goodreau SM, Morris M, Cassels S. Effectiveness of Combination Packages for HIV-1 Prevention in Sub-Saharan Africa Depends on Partnership Network Structure. _Sexually Transmitted Infections._ 2016; 92(8): 619-624. [[LINK]](http://sti.bmj.com/content/early/2016/06/09/sextrans-2015-052476.abstract)
 
@@ -68,7 +68,7 @@
 
 35. Jenness SM, Johnson JA, Hoover KW, Smith DK, Delaney K. Modeling an Integrated HIV Prevention and Care Continuum to Achieve the Ending the HIV Epidemic Goals. _AIDS._ 2020; 34(14): 2103–2113. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32910062/)
 
-36. Baker E, Challenor P, Eames M. Predicting the Output From a Stochastic Computer Model When a Deterministic Approximation is Available. _Journal of Computational and Graphical Statistics._ 2020: 1-12. [[LINK]](https://amstat.tandfonline.com/doi/abs/10.1080/10618600.2020.1750416#.XsaEmBNKhTY) 
+36. Baker E, Challenor P, Eames M. Predicting the Output From a Stochastic Computer Model When a Deterministic Approximation is Available. _Journal of Computational and Graphical Statistics._ 2020: 1-12. [[LINK]](https://amstat.tandfonline.com/doi/abs/10.1080/10618600.2020.1750416#.XsaEmBNKhTY)
 
 37. Ghosh P, Basheer S, Paul S, Chakrabarti P, Sarkar J. Increased Detection coupled with Social Distancing and Health Capacity Planning Reduce the Burden of COVID-19 Cases and Fatalities: A Proof of Concept Study using a Stochastic Computational Simulation Model. _medRxiv._ 2020; DOI: 10.1101/2020.04.05.20054775. [[LINK]](https://www.medrxiv.org/content/10.1101/2020.04.05.20054775v1)
 
@@ -91,10 +91,10 @@
 46. Churches T, Jorm L. “COVOID”: A flexible, freely available stochastic individual contact model for exploring COVID-19 intervention and control strategies. _JMIR Public Health Surveill._ 2020; 6(3): e18965. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32568729/)
 
 47. López-Abente J, Valor-Suarez C, López-Abente G. Massive application of the SARS-CoV-2 diagnostic test: Simulation of its effect on the evolution of the epidemic in Spain. _Epidemiology & Infection._ 2020; 148: e233. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/32988429/)
- 
+
 48. DeFries R, Agarwala M, Baquie S, et al. Post-lockdown spread of COVID-19 from cities to vulnerable forest-fringe villages in central India. _Current Science._ 2020; 119(1):52-58. DOI: 10.18520/cs/v119/i1/52-58. [[LINK]](https://www.currentscience.ac.in/Volumes/119/01/0052.pdf)
 
-49. Adeiza S, Shuaibu GM, Abdulraheem U, Shuaibu AB. COVID-19 in a Nigerian university: Modelling the Spread of SARS-CoV-2 on an average university Campus. _Microbes and Infectious Diseases._ 2020; 1(3): 140-152. [[LINK]](https://doi.org/10.21608/mid.2020.44314.1066) 
+49. Adeiza S, Shuaibu GM, Abdulraheem U, Shuaibu AB. COVID-19 in a Nigerian university: Modelling the Spread of SARS-CoV-2 on an average university Campus. _Microbes and Infectious Diseases._ 2020; 1(3): 140-152. [[LINK]](https://doi.org/10.21608/mid.2020.44314.1066)
 
 50. Vermeer W, Hjorth A, Jenness SM, Brown CH, Wilensky U. Leveraging Modularity During Replication of High-Fidelity Models: Lessons from Replicating an Agent-Based Model for HIV Prevention. _Journal of Artificial Societies and Social Simulation._ 2020; DOI: 10.18564/jasss.4352. [[LINK]](http://jasss.soc.surrey.ac.uk/23/4/7.html)
 
@@ -156,7 +156,7 @@
 
 79. Jenness SM, Le Guillou A, Lyles C, Bernstein KT, Krupinsky K, Enns EA, Sullivan PS, Delaney KP. The Role of HIV Partner Services in the Modern Biomedical HIV Prevention Era: A Network Modeling Study. _Sexually Transmitted Diseases._ 2022; 49(12): 801-807. [[LINK]](https://doi.org/10.1097/olq.0000000000001711)
 
-80. Nguyen D, Wakhare T, Jiao J, Myers K, Udiani O, Fefferman NH. Seasonality in multi-host disease systems. _Ecological Modelling._ 2022; 470:109973. [[LINK]]( https://doi.org/10.1016/j.ecolmodel.2022.109973)
+80. Nguyen D, Wakhare T, Jiao J, Myers K, Udiani O, Fefferman NH. Seasonality in multi-host disease systems. _Ecological Modelling._ 2022; 470:109973. [[LINK]](https://doi.org/10.1016/j.ecolmodel.2022.109973)
 
 81. Goodreau SM, Stansfield SE, Mittler JE, Murphy JT, Abernethy NF, Gottlieb GS, Reid MC, Burke JC, Pollock ED, Herbeck JT. Why does age at HIV infection correlate with set point viral load? An evolutionary hypothesis. _Epidemics._ 2022; 41:100629. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/36162386/)
 
@@ -208,24 +208,20 @@
 
 105. Zhang Y, Wang K, Zhu J, Wu J. A network suspected infectious disease model for the development of syphilis transmission from 2015 to 2021 in Hubei province, China. _Journal of Applied Microbiology._ 2023; 134(12):lxad311. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/38130214/)
 
-106. Kiti MC, Sacoor C, Aguolu OG, Zelaya A, Chen H, Kim SS, Cavele N, Tchavana C, Jose A, Macicame I, Joaquim O. Characterizing social contact patterns in rural and urban Mozambique: the GlobalMix study, 2021-2022. _medRxiv._ 2024. [[LINK]](https://www.medrxiv.org/content/10.1101/2024.06.04.24308064v1)
+106. Rumsey KN, Francom D, Shen A. Generalized Bayesian MARS: Tools for Stochastic Computer Model Emulation. _SIAM/ASA Journal on Uncertainty Quantification._ 2024; 12(2):646-666. [[LINK]](https://arxiv.org/abs/2306.01911)
 
-107. Rumsey KN, Francom D, Shen A. Generalized Bayesian MARS: Tools for Stochastic Computer Model Emulation. _SIAM/ASA Journal on Uncertainty Quantification._ 2024; 12(2):646-666. [[LINK]](https://arxiv.org/abs/2306.01911)
+107. Lasierra Trincado M. The secondary attack rate for small size epidemics (Master's thesis, Universitat Politècnica de Catalunya). 2024; [[LINK]](https://upcommons.upc.edu/handle/2117/416762)
 
-108. Lasierra Trincado M. The secondary attack rate for small size epidemics (Master's thesis, Universitat Politècnica de Catalunya). 2024; [[LINK]](https://upcommons.upc.edu/handle/2117/416762)
+108. Sajewski E, Kraay AN, Leon JS, Koelle K, Handel A, Lopman B. Pediatric Norovirus Vaccination: Modeling the Influence of Schedule on Population Health. _medRxiv._ 2024; [[LINK]](https://www.medrxiv.org/content/10.1101/2024.04.26.24305745v1.full-text)
 
-109. Sajewski E, Kraay AN, Leon JS, Koelle K, Handel A, Lopman B. Pediatric Norovirus Vaccination: Modeling the Influence of Schedule on Population Health. _medRxiv._ 2024; [[LINK]](https://www.medrxiv.org/content/10.1101/2024.04.26.24305745v1.full-text) 
+109. Fraysse J, Anderson SJ, Smith JC, Matthews DD, Sarkar S, de Aragao F, Blissett R. Achieving the state of Georgia 25% HIV incidence reduction target among men who have sex with men in Atlanta through expanded use of multimodal pre-exposure prophylaxis: A mathematical model. PloS one. 2025; 20(1):e0312369. [[LINK]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312369)
 
-110. Wang J, Genberg BL, Feder K, Kirk GD, Mehta SH, Grantz K, Wesolowski A. Impact of pandemic-induced service disruptions and behavioral changes on HCV and HIV transmission amongst people who inject drugs: a modeling study. _The Journal of Infectious Diseases._ 2024:jiae599. [[LINK]](https://academic.oup.com/jid/advance-article/doi/10.1093/infdis/jiae599/7918363)
+110. Schneider I, Wallrafen-Sam K, Kennedy S, Akiyama MJ, Spaulding AC, Jenness SM. Interventions for SARS-CoV-2 prevention among Jailed adults: A network-based modeling analysis. _Infect Dis Model._ 2025 Feb 4;10(2):628-638. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40027595/)
 
-111. Fraysse J, Anderson SJ, Smith JC, Matthews DD, Sarkar S, de Aragao F, Blissett R. Achieving the state of Georgia 25% HIV incidence reduction target among men who have sex with men in Atlanta through expanded use of multimodal pre-exposure prophylaxis: A mathematical model. PloS one. 2025; 20(1):e0312369. [[LINK]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312369)
+111. Kiti MC, Sacoor C, Aguolu OG, Zelaya A, Chen H, Kim SS, Cavele N, Jamisse E, Tchavana C, Jose A, Macicame I, Joaquim O, Ahmed N, Liu CY, Yildirim I, Nelson K, Jenness SM, Maldonado H, Kazi M, Srinivasan R, Lopman B. Social Contact Patterns in Rural and Urban Settings, Mozambique, 2021-2022. _Emerging Infectious Diseases._ 2025; 31(1): 94-103. [[LINK]](https://pmc.ncbi.nlm.nih.gov/articles/PMC11682788/)
 
-112. Schneider I, Wallrafen-Sam K, Kennedy S, Akiyama MJ, Spaulding AC, Jenness SM. Interventions for SARS-CoV-2 prevention among Jailed adults: A network-based modeling analysis. _Infect Dis Model._ 2025 Feb 4;10(2):628-638.[[LINK](https://pubmed.ncbi.nlm.nih.gov/40027595/)
+112. Wang B, Brazia J, Teixeira AS, Valdano E. Comparing the Cost-Effectiveness of Alternative Policies for Recommending and Providing HIV Pre-exposure Prophylaxis to Men Who Have Sex With Men in the EU. _medRxiv._ 2025:2025-01. [[LINK]](https://www.medrxiv.org/content/10.1101/2025.01.28.25321249v2)
 
-113. Kiti, M. C., Sacoor, C., Aguolu, O. G., Zelaya, A., Chen, H., Kim, S. S., Cavele, N., Jamisse, E., Tchavana, C., Jose, A., Macicame, I., Joaquim, O., Ahmed, N., Liu, C. Y., Yildirim, I., Nelson, K., Jenness, S. M., Maldonado, H., Kazi, M., Srinivasan, R., … Lopman, B. (2025). Social Contact Patterns in Rural and Urban Settings, Mozambique, 2021-2022. _Emerging infectious diseases_, 31(1), 94–103. [[LINK]](https://pmc.ncbi.nlm.nih.gov/articles/PMC11682788/)
+113. Samaei MH, Darabi Sahneh F, Scoglio C. FastGEMF: Scalable High-Speed Simulation of Stochastic Spreading Processes Over Complex Multilayer Networks. _IEEE Access._ 2025; 13: 27112-27125. [[LINK]](https://ieeexplore.ieee.org/abstract/document/10876117)
 
-114. Wang B, Brazia J, Teixeira AS, Valdano E. Comparing the Cost-Effectiveness of Alternative Policies for Recommending and Providing HIV Pre-exposure Prophylaxis to Men Who Have Sex With Men in the EU. _medRxiv._ 2025:2025-01. [[LINK]](https://www.medrxiv.org/content/10.1101/2025.01.28.25321249v2)
-
-115. M. Hossein Samaei, F. Darabi Sahneh and C. Scoglio, "FastGEMF: Scalable High-Speed Simulation of Stochastic Spreading Processes Over Complex Multilayer Networks," in _IEEE Access_, vol. 13, pp. 27112-27125, 2025 [[LINK]](https://ieeexplore.ieee.org/abstract/document/10876117)
-
-116. Wang J, Genberg BL, Feder KA, Kirk GD, Mehta SH, Grantz K, Wesolowski A. Impact of Pandemic-Induced Service Disruptions and Behavioral Changes on Hepatitis C Virus and HIV Transmission Amongst People Who Inject Drugs: A Modeling Study. _The Journal of Infectious Diseases._ 2025 Mar 15;231(3):633-42. [[LINK]](https://academic.oup.com/jid/article-abstract/231/3/633/7918363?redirectedFrom=fulltext&casa_token=7S9MkZlHid4AAAAA:p8CFt6W9MxvtdNLb1VJprgpzwIfTDHoOvnGAgemvnLjJUJyNugf1xPz4LX4hUTwU7rpugUxu1ZBB)
+114. Wang J, Genberg BL, Feder KA, Kirk GD, Mehta SH, Grantz K, Wesolowski A. Impact of Pandemic-Induced Service Disruptions and Behavioral Changes on Hepatitis C Virus and HIV Transmission Amongst People Who Inject Drugs: A Modeling Study. _The Journal of Infectious Diseases._ 2025 Mar 15;231(3):633-42. [[LINK]](https://academic.oup.com/jid/article-abstract/231/3/633/7918363?redirectedFrom=fulltext&casa_token=7S9MkZlHid4AAAAA:p8CFt6W9MxvtdNLb1VJprgpzwIfTDHoOvnGAgemvnLjJUJyNugf1xPz4LX4hUTwU7rpugUxu1ZBB)
