@@ -204,7 +204,7 @@
 
 103. Zhang Y, Wang K, Zhu J, Wu J. A network suspected infectious disease model for the development of syphilis transmission from 2015 to 2021 in Hubei province, China. _Journal of Applied Microbiology._ 2023; 134(12):lxad311. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/38130214/)
 
-104. Pollock ED, Clay PA, Keen A, Hubert B, Spicknall IH, Herlihy R, Gift TL. Potential for recurrent Mpox outbreaks among gay, bisexual, and other men who have sex with men—United States, 2023. MMWR Morb Mortal Wkly Rep. 2023; 72(21): 568-573. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/37227964/)
+104. Pollock ED, Clay PA, Keen A, Hubert B, Spicknall IH, Herlihy R, Gift TL. Potential for recurrent Mpox outbreaks among gay, bisexual, and other men who have sex with men—United States, 2023. _MMWR Morb Mortal Wkly Rep._ 2023; 72(21): 568-573. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/37227964/)
 
 105. Moug K, Shen S. The Costs of Overcrowding (and Release): Strategic Discharges for Isolated Facilities During Epidemiological Outbreaks. _Computers & Operations Research._ 2024; 168: 106693. [[LINK]](https://www.sciencedirect.com/science/article/abs/pii/S0305054824000509)
 
@@ -218,7 +218,7 @@
 
 110. Kipshidze N, Klein E, Yang W. Understanding the Drivers of Continued Mpox Transmission in the United States: A Modeling Study. _Research Square._ 2024; DOI: 10.21203/rs.3.rs-3817998/v1. [[LINK]](https://doi.org/10.21203/rs.3.rs-3817998/v1)
 
-111. Clay PA, Asher JM, Carnes N, Spicknall IH, Pollock ED, Saldarriaga EM, Gift TL. Modelling the impact of vaccination and sexual behaviour adaptations on mpox cases in the USA during the 2022 outbreak. Sexually Transmitted Infections. 2024; 100(2): 70-76. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/38050171/)
+111. Clay PA, Asher JM, Carnes N, Spicknall IH, Pollock ED, Saldarriaga EM, Gift TL. Modelling the impact of vaccination and sexual behaviour adaptations on mpox cases in the USA during the 2022 outbreak. _Sexually Transmitted Infections._ 2024; 100(2): 70-76. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/38050171/)
 
 112. Wallrafen-Sam K, Garcia Quesada M, Lopman BA, Jenness SM. Modelling the Interplay between Responsive Individual Vaccination Decisions and the Spread of SARS-CoV-2. _Epidemics._ 2025; 51: 100831. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40318563/)
 
@@ -252,4 +252,4 @@
 
 127. Wang J, Clipman SJ, Mehta SH, Srikrishnan AK, Mohapatra S, Kumar MS, Lucas GM, Latkin CA, Solomon SS, Wesolowski A. Evaluating Spatially Targeted HIV Interventions and Harm Reduction Services among People Who Inject Drugs in a High-Burden Setting. _Nature Communications._ 2026; 17. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/41730912/)
 
-128. Clay PA, Pollock ED, Saldarriaga EM, Pathela P, Macaraig M, Zucker JR, Crouch B, Kracalik I, Spicknall IH. Modeling the impact of vaccine dose prioritization strategies during the 2022 mpox outbreak. American Journal of Epidemiology. 2026; 195(4): 948-955. [[LINK]](https://doi.org/10.1093/aje/kwaf054)
+128. Clay PA, Pollock ED, Saldarriaga EM, Pathela P, Macaraig M, Zucker JR, Crouch B, Kracalik I, Spicknall IH. Modeling the impact of vaccine dose prioritization strategies during the 2022 mpox outbreak. _American Journal of Epidemiology._ 2026; 195(4): 948-955. [[LINK]](https://doi.org/10.1093/aje/kwaf054)
