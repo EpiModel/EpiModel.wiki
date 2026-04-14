@@ -253,3 +253,5 @@
 127. Wang J, Clipman SJ, Mehta SH, Srikrishnan AK, Mohapatra S, Kumar MS, Lucas GM, Latkin CA, Solomon SS, Wesolowski A. Evaluating Spatially Targeted HIV Interventions and Harm Reduction Services among People Who Inject Drugs in a High-Burden Setting. _Nature Communications._ 2026; 17. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/41730912/)
 
 128. Clay PA, Pollock ED, Saldarriaga EM, Pathela P, Macaraig M, Zucker JR, Crouch B, Kracalik I, Spicknall IH. Modeling the impact of vaccine dose prioritization strategies during the 2022 mpox outbreak. _American Journal of Epidemiology._ 2026; 195(4): 948-955. [[LINK]](https://doi.org/10.1093/aje/kwaf054)
+
+129. Hod S, Nayak D, Gantenberg JR, Kalemaj I, Trikalinos TA, Smith A. Differentially private modeling of disease transmission within human contact networks. _arXiv_ 2026. arXiv:2604.07493. [[LINK]](https://arxiv.org/abs/2604.07493)
