@@ -255,3 +255,5 @@
 128. Clay PA, Pollock ED, Saldarriaga EM, Pathela P, Macaraig M, Zucker JR, Crouch B, Kracalik I, Spicknall IH. Modeling the impact of vaccine dose prioritization strategies during the 2022 mpox outbreak. _American Journal of Epidemiology._ 2026; 195(4): 948-955. [[LINK]](https://doi.org/10.1093/aje/kwaf054)
 
 129. Hod S, Nayak D, Gantenberg JR, Kalemaj I, Trikalinos TA, Smith A. Differentially private modeling of disease transmission within human contact networks. _arXiv_ 2026. arXiv:2604.07493. [[LINK]](https://arxiv.org/abs/2604.07493)
+
+130. Chen D, Samuel P, Srinivasan R, Le Guillou A, Raghava V, Omer SB, Lopman BA, Jenness SM. Temporal Connectivity of Social Contact Networks in Urban and Rural India. _Epidemiology._ 2026. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/42406882/)
