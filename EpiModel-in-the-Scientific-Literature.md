@@ -236,7 +236,7 @@
 
 119. Li Z, Knowlton GS, Wheatley MM, Jenness SM, Enns EA. Meta-Modeling as a Variance-Reduction Technique for Stochastic Model-Based Cost-Effectiveness Analyses. _Medical Decision Making._ 2025; 45(8): 976-986. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40814193/)
 
-120. Nelson KN, Kiti MC, Shiiba M, Sacoor C, Bardají A, Macicame I, Jamisse E, Tchavana C, José A, Cavele N, Maldonado H. Characterizing Social Behavior Relevant for Infectious Disease Transmission in Four Low- and Middle-Income Countries, 2021-2023. _Nature Communications._ 2025; 16(1): 9586. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/41168147/)
+120. Nelson KN, Kiti MC, Shiiba M, Sacoor C, Bardají A, Macicame I, Jamisse E, Tchavana C, José A, Cavele N, Maldonado H, Jarquin C, Ajsivinac HM, Raghava V, Samuel P, Srinivasan R, Kazi M, Allana R, Kim SS, Prasad PV, Chen D, Liu C, Jenness SM, Ahmed N, Aguolu O, Sundaram MA, Yildirim I, Malik F, Melegaro A, Lopman BA, Omer SB. Characterizing Social Behavior Relevant for Infectious Disease Transmission in Four Low- and Middle-Income Countries, 2021–2023. Nature Communications. 2025; 16(1): 9586. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/41168147/)
 
 121. Anderle RV, Rubio FA, Scaff P, Bertoni AP, Ordoñez JA, Lua I, Barreix G, Naidoo M, Macinko J, de Souza LE, Dourado MI. Improving Social Determinants of Health Significantly Reduces AIDS Incidence: A Modelling Study of 1.17 Million Individuals in Brazil. _BMJ Global Health._ 2025; 10(7). [[LINK]](https://pubmed.ncbi.nlm.nih.gov/40730419/)
 
