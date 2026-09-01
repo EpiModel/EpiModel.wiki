@@ -261,3 +261,7 @@
 131. Le Guillou AV, Marcus JL, Krakower DS, Violette LR, Jenness SM. Potential Risks and Benefits of Low-Barrier Access and Monitoring for HIV Preexposure Prophylaxis: A Modeling Study. _The Journal of Infectious Diseases._ 2026. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/42467629/)
 
 132. Onwubiko UN, Le Guillou A, Chamberlain AT, Benkeser D, Holland DP, Baral SD, Jenness SM. Evaluating Mental Health Integration in PrEP Programs to Reduce HIV Incidence among US Gay and Bisexual Men: A Network Modeling Study. _BMC Health Services Research._ 2026. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/42458454/)
+
+133. Chandra C, Maloney KM, Le Guillou A, Hoover KW, Jenness SM. Modeling the Potential Impact of Scaling Up Event-Driven PrEP among Gay, Bisexual, and Other Men who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndromes._ 2026. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/42664952/)
+
+134. Chandra C, Marcus JL, Jones J, Crawford ND, Galvin HK, Mayer KH, Sinha P, Le Guillou A, Jenness SM. PrEP Reinitiation, Uptake, and Persistence as Targets for Reducing HIV Incidence and Racial and Ethnic Inequities among Men Who Have Sex with Men in Boston, USA: A Network Modeling Study. _Lancet Regional Health - Americas._ 2026. [[LINK]](https://doi.org/10.1016/j.lana.2026.101620)
