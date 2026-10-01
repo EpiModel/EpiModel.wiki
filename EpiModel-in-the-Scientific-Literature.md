@@ -256,7 +256,7 @@
 
 129. Hod S, Nayak D, Gantenberg JR, Kalemaj I, Trikalinos TA, Smith A. Differentially private modeling of disease transmission within human contact networks. _arXiv_ 2026. arXiv:2604.07493. [[LINK]](https://arxiv.org/abs/2604.07493)
 
-130. Chen D, Samuel P, Srinivasan R, Le Guillou A, Raghava V, Omer SB, Lopman BA, Jenness SM. Temporal Connectivity of Social Contact Networks in Urban and Rural India. _Epidemiology._ 2026. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/42406882/)
+130. Chen D, Samuel P, Srinivasan R, Le Guillou A, Mohan VR, Omer SB, Lopman BA, Jenness SM. Temporal Connectivity of Social Contact Networks in Urban and Rural India. _Epidemiology._ 2026. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/42406882/)
 
 131. Le Guillou AV, Marcus JL, Krakower DS, Violette LR, Jenness SM. Potential Risks and Benefits of Low-Barrier Access and Monitoring for HIV Preexposure Prophylaxis: A Modeling Study. _The Journal of Infectious Diseases._ 2026. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/42467629/)
 
