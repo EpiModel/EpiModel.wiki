@@ -265,3 +265,15 @@
 133. Chandra C, Maloney KM, Le Guillou A, Hoover KW, Jenness SM. Modeling the Potential Impact of Scaling Up Event-Driven PrEP among Gay, Bisexual, and Other Men who Have Sex with Men. _Journal of Acquired Immune Deficiency Syndromes._ 2026. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/42664952/)
 
 134. Chandra C, Marcus JL, Jones J, Crawford ND, Galvin HK, Mayer KH, Sinha P, Le Guillou A, Jenness SM. PrEP Reinitiation, Uptake, and Persistence as Targets for Reducing HIV Incidence and Racial and Ethnic Inequities among Men Who Have Sex with Men in Boston, USA: A Network Modeling Study. _Lancet Regional Health - Americas._ 2026. [[LINK]](https://doi.org/10.1016/j.lana.2026.101620)
+
+135. Stadlan JZ, Janulis PF, Wolff T, Risher K, Ozik J, Rimer SP, McConnell EA, Motley D, Phillips G 2nd, Banner K, Melville J, Buckhalt C, Esposito E, Birkett M. Understanding social context in HIV and drug use via community-informed computational modeling: SILOS study protocol. _Front Public Health._ 2025; 13: 1690612. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/41426717/)
+
+136. Clipman SJ, Wang J, Mehta SH, Mohapatra S, Srikrishnan AK, Kumar MS, Lucas GM, Latkin CA, Solomon SS. Geometric deep learning enables high-fidelity network imputation for HIV transmission modeling. _Commun Med (Lond)._ 2026; 6(1): 384. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/42082684/)
+
+137. Pi L, Davis EL, Danon L, Hollingsworth TD. Empirical contact networks reveal heterogeneous outbreak risks in a UK long-term care facility: a modelling study. _medRxiv._ 2026. [[LINK]](https://doi.org/10.64898/2026.07.07.26357238)
+
+138. Garcia Quesada M, Wallrafen-Sam K, Kiti MC, Ahmed F, Aguolu OG, Ahmed N, Omer SB, Lopman BA, Jenness SM. Modeling the impact of adherence to U.S. isolation and masking guidance on SARS-CoV-2 transmission in office workplaces in 2021-2022. _Epidemics._ 2026; 56: 100935. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/42520750/)
+
+139. Lovick S, Sudhanva M, Kennedy AT, Longstaff R, Ciglia E, Mould-Quevedo JF. Clinical and public health economic impact of rapid strain-matched vaccination in influenza pandemic mitigation: A UK-like population dynamic transmission model. _Hum Vaccin Immunother._ 2026; 22(1): 2722837. [[LINK]](https://pubmed.ncbi.nlm.nih.gov/42663142/)
+
+140. Yusuff TA, Iloeje KF, Peteranaba SF, Akinlolu VS, Kassim NO, Hamidu Z. Creating Quantum-Powered Epidemiological Models Enabling Proactive Responses to Pandemics and Emerging Health Threats. _International Journal of Scientific Research and Modern Technology._ 2025; 4(10): 39-58. [[LINK]](https://doi.org/10.38124/ijsrmt.v4i10.921)
